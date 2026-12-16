@@ -1,0 +1,99 @@
+﻿{
+    "id":  "level_00_tutorial_banana",
+    "level_number":  0,
+    "title":  "EÄŸitim Â· Ã–rgÃ¼ Muz",
+    "subtitle":  "HÄ±zlÄ± BaÅŸlangÄ±Ã§",
+    "difficulty":  "EÄŸitim",
+    "is_tutorial":  true,
+    "level_type":  "designed",
+    "artwork_id":  "tutorial_banana",
+    "coin_reward":  25,
+    "gallery_reward":  {
+                           "id":  "gallery_banana",
+                           "title":  "AltÄ±n Ã–rgÃ¼ Muz",
+                           "description":  "Ä°lk eÄŸitim duvar halÄ±nÄ± baÅŸarÄ±yla Ã§Ã¶zdÃ¼n!"
+                       },
+    "rules":  {
+                  "batch_size":  12,
+                  "max_lives":  3,
+                  "storage_slots":  3,
+                  "strict_color_mode":  false,
+                  "move_limit":  0,
+                  "special_mechanics":  [
+
+                                        ]
+              },
+    "color_codes":  {
+                        "P":  "purple",
+                        "Y":  "yellow",
+                        "O":  "orange"
+                    },
+    "colors":  {
+                   "purple":  {
+                                  "name":  "Lavanta Moru",
+                                  "hex":  "#A66CFF",
+                                  "highlight_hex":  "#CEADFF",
+                                  "shadow_hex":  "#7238CC"
+                              },
+                   "yellow":  {
+                                  "name":  "GÃ¼neÅŸ SarÄ±sÄ±",
+                                  "hex":  "#FFD93D",
+                                  "highlight_hex":  "#FFF099",
+                                  "shadow_hex":  "#CC9E0E"
+                              },
+                   "orange":  {
+                                  "name":  "Mandalina",
+                                  "hex":  "#FF8B2E",
+                                  "highlight_hex":  "#FFBE85",
+                                  "shadow_hex":  "#C45B0A"
+                              }
+               },
+    "tapestry_rows":  [
+                          "PPPPPPPPPPPPPPPPPPPP",
+                          "PPPPPPPPPPPPPPPPPPPP",
+                          "PPPPPPPPPPPPOOPPPPPP",
+                          "PPPPPPPPPPPPOOPPPPPP",
+                          "PPPPPPPPPPYYOOPPPPPP",
+                          "PPPPPPPPPPYYOOPPPPPP",
+                          "PPPPPPPPYYYYOOPPPPPP",
+                          "PPPPPPPPYYYYOOPPPPPP",
+                          "PPPPPPYYYYYYOOPPPPPP",
+                          "PPPPPPYYYYYYOOPPPPPP",
+                          "PPPPYYYYYYYYOOPPPPPP",
+                          "PPPPYYYYYYYYOOPPPPPP",
+                          "PPPPYYYYYYYYOOOOPPPP",
+                          "PPPPYYYYYYYYOOOOPPPP",
+                          "PPPPYYYYYYYYOOOOPPPP",
+                          "PPPPYYYYYYYYOOOOPPPP",
+                          "PPPPPPOOOOOOOOOOPPPP",
+                          "PPPPPPOOOOOOOOOOPPPP",
+                          "PPPPPPPPPPPPPPPPPPPP",
+                          "PPPPPPPPPPPPPPPPPPPP"
+                      ],
+    "spool_columns":  [
+                          [
+                              {
+                                  "id":  "tut_0_0",
+                                  "color":  "purple",
+                                  "quantity":  136
+                              },
+                              {
+                                  "id":  "tut_0_1",
+                                  "color":  "orange",
+                                  "quantity":  56
+                              }
+                          ],
+                          [
+                              {
+                                  "id":  "tut_1_0",
+                                  "color":  "yellow",
+                                  "quantity":  72
+                              },
+                              {
+                                  "id":  "tut_1_1",
+                                  "color":  "purple",
+                                  "quantity":  136
+                              }
+                          ]
+                      ]
+}

@@ -1,0 +1,202 @@
+﻿{
+    "id":  "level_01_orange_cat",
+    "level_number":  1,
+    "collection_id":  "col_cozy_paws",
+    "title":  "Sıcacık Turuncu Kedi",
+    "subtitle":  "Sıcacık Patiler · Bölüm 1",
+    "difficulty":  "Orta",
+    "level_type":  "designed",
+    "artwork_id":  "level_01_orange_cat",
+    "coin_reward":  25,
+    "gallery_reward":  {
+                           "title":  "Turuncu Tekir Halısı",
+                           "description":  "40×40 ince örgü turuncu tekir kedi duvar halısı.",
+                           "id":  "gallery_orange_cat"
+                       },
+    "rules":  {
+                  "move_limit":  0,
+                  "strict_color_mode":  false,
+                  "special_mechanics":  [
+
+                                        ],
+                  "batch_size":  16,
+                  "max_lives":  3,
+                  "storage_slots":  3
+              },
+    "color_codes":  {
+                        "O":  "orange",
+                        "T":  "teal",
+                        "C":  "cream",
+                        "A":  "amber",
+                        "R":  "rose"
+                    },
+    "colors":  {
+                   "amber":  {
+                                 "shadow_hex":  "#783108",
+                                 "hex":  "#B85318",
+                                 "name":  "Kehribar",
+                                 "highlight_hex":  "#E07D42"
+                             },
+                   "rose":  {
+                                "shadow_hex":  "#C43B59",
+                                "hex":  "#FF6B8B",
+                                "name":  "Gül Pembe",
+                                "highlight_hex":  "#FFA6BA"
+                            },
+                   "cream":  {
+                                 "shadow_hex":  "#D9BE89",
+                                 "hex":  "#FFF1D0",
+                                 "name":  "Krem",
+                                 "highlight_hex":  "#FFFBF0"
+                             },
+                   "teal":  {
+                                "shadow_hex":  "#17877D",
+                                "hex":  "#2EC4B6",
+                                "name":  "Turkuaz",
+                                "highlight_hex":  "#7AEBE0"
+                            },
+                   "orange":  {
+                                  "shadow_hex":  "#CC6D14",
+                                  "hex":  "#FF9F43",
+                                  "name":  "Turuncu",
+                                  "highlight_hex":  "#FFCA8C"
+                              }
+               },
+    "tapestry_rows":  [
+                          "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+                          "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+                          "TTTTTAATTTTTTTTTTTTTTTTTTTTTTTTTAAATTTTT",
+                          "TTTTTAATTTTTTTTTTTTTTTTTTTTTTTTTAAATTTTT",
+                          "TTTTTAATTTTTTTTTTTTTTTTTTTTTTTTTAAATTTTT",
+                          "TTAAAOOAAATTTTTTTTTTTTTTTTTTTTAAOOOAATTT",
+                          "TTAAAOOAAATTTTTTTTTTTTTTTTTTTTAAOOOAATTT",
+                          "TTAAARROOOAAOOOAAOOOOOAAAOOAAAOORRRAATTT",
+                          "TTAAARROOOAAOOOAAOOOOOAAAOOAAAOORRRAATTT",
+                          "TTAAARROOOAAOOOAAOOOOOAAAOOAAAOORRRAATTT",
+                          "TTAAARROOOOOOOOAAOOOOOAAAOOOOOOORRRAATTT",
+                          "TTAAARROOOOOOOOAAOOOOOAAAOOOOOOORRRAATTT",
+                          "TTTTTAAOOOOOOOOOOOOOOOOOOOOOOOOOAAATTTTT",
+                          "TTTTTAAOOOOOOOOOOOOOOOOOOOOOOOOOAAATTTTT",
+                          "TTTTTAAOOOOOOOOOOOOOOOOOOOOOOOOOAAATTTTT",
+                          "TTTTTAAOOOAAOOOOOOOOOOOOOOOAAAOOAAATTTTT",
+                          "TTTTTAAOOOAAOOOOOOOOOOOOOOOAAAOOAAATTTTT",
+                          "TTAAAOOOOOAAOOOOOCCCCCOOOOOAAAOOOOOAATTT",
+                          "TTAAAOOOOOAAOOOOOCCCCCOOOOOAAAOOOOOAATTT",
+                          "TTAAAOOOOOAAOOOOOCCCCCOOOOOAAAOOOOOAATTT",
+                          "TTAAAOORRROOOOOCCRRRRRCCCOOOOORROOOAATTT",
+                          "TTAAAOORRROOOOOCCRRRRRCCCOOOOORROOOAATTT",
+                          "TTTTTAAOOOOOOOOCCCCCCCCCCOOOOOOOAAATTTTT",
+                          "TTTTTAAOOOOOOOOCCCCCCCCCCOOOOOOOAAATTTTT",
+                          "TTTTTAAOOOOOOOOCCCCCCCCCCOOOOOOOAAATTTTT",
+                          "TTTTTTTAAATTTTTTTTTTTTTTTTTTTTAATTTTTTTT",
+                          "TTTTTTTAAATTTTTTTTTTTTTTTTTTTTAATTTTTTTT",
+                          "TTTTTAAOOOOOOOOCCCCCCCCCCOOOOOOOAAATTTTT",
+                          "TTTTTAAOOOOOOOOCCCCCCCCCCOOOOOOOAAATTTTT",
+                          "TTTTTAAOOOOOOOOCCCCCCCCCCOOOOOOOAAATTTTT",
+                          "TTAAAOOOOOAAOOOCCCCCCCCCCOOAAAOOOOOAATTT",
+                          "TTAAAOOOOOAAOOOCCCCCCCCCCOOAAAOOOOOAATTT",
+                          "TTAAAOOOOOOOOOOCCCCCCCCCCOOOOOOOOOOAATTT",
+                          "TTAAAOOOOOOOOOOCCCCCCCCCCOOOOOOOOOOAATTT",
+                          "TTAAAOOOOOOOOOOCCCCCCCCCCOOOOOOOOOOAATTT",
+                          "TTTTTAACCCCCCCCOOOOOOOOOOCCCCCCCAAATTTTT",
+                          "TTTTTAACCCCCCCCOOOOOOOOOOCCCCCCCAAATTTTT",
+                          "TTTTTTTAAACCCCCTTTTTTTTTTCCCCCAATTTTTTTT",
+                          "TTTTTTTAAACCCCCTTTTTTTTTTCCCCCAATTTTTTTT",
+                          "TTTTTTTAAACCCCCTTTTTTTTTTCCCCCAATTTTTTTT"
+                      ],
+    "spool_columns":  [
+                          [
+                              {
+                                  "color":  "cream",
+                                  "quantity":  98,
+                                  "id":  "cat_0_0"
+                              },
+                              {
+                                  "color":  "orange",
+                                  "quantity":  100,
+                                  "id":  "cat_0_1"
+                              },
+                              {
+                                  "color":  "amber",
+                                  "quantity":  92,
+                                  "id":  "cat_0_2"
+                              },
+                              {
+                                  "color":  "teal",
+                                  "quantity":  98,
+                                  "id":  "cat_0_3"
+                              },
+                              {
+                                  "color":  "rose",
+                                  "quantity":  45,
+                                  "id":  "cat_0_4"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "cream",
+                                  "quantity":  97,
+                                  "id":  "cat_1_0"
+                              },
+                              {
+                                  "color":  "orange",
+                                  "quantity":  100,
+                                  "id":  "cat_1_1"
+                              },
+                              {
+                                  "color":  "amber",
+                                  "quantity":  91,
+                                  "id":  "cat_1_2"
+                              },
+                              {
+                                  "color":  "teal",
+                                  "quantity":  97,
+                                  "id":  "cat_1_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "orange",
+                                  "quantity":  100,
+                                  "id":  "cat_2_0"
+                              },
+                              {
+                                  "color":  "orange",
+                                  "quantity":  100,
+                                  "id":  "cat_2_1"
+                              },
+                              {
+                                  "color":  "teal",
+                                  "quantity":  98,
+                                  "id":  "cat_2_2"
+                              },
+                              {
+                                  "color":  "teal",
+                                  "quantity":  97,
+                                  "id":  "cat_2_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "orange",
+                                  "quantity":  100,
+                                  "id":  "cat_3_0"
+                              },
+                              {
+                                  "color":  "amber",
+                                  "quantity":  92,
+                                  "id":  "cat_3_1"
+                              },
+                              {
+                                  "color":  "teal",
+                                  "quantity":  98,
+                                  "id":  "cat_3_2"
+                              },
+                              {
+                                  "color":  "teal",
+                                  "quantity":  97,
+                                  "id":  "cat_3_3"
+                              }
+                          ]
+                      ]
+}

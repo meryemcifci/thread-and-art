@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://c57r6nohipnyy"]
+
+[ext_resource type="Script" uid="uid://wffb3opmye8h" path="res://scripts/ui/game_over_screen.gd" id="1_gameover"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 44.0
+content_margin_top = 44.0
+content_margin_right = 44.0
+content_margin_bottom = 44.0
+bg_color = Color(1, 0.980392, 0.94902, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.929412, 0.486275, 0.54902, 1)
+corner_radius_top_left = 36
+corner_radius_top_right = 36
+corner_radius_bottom_right = 36
+corner_radius_bottom_left = 36
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_restart"]
+bg_color = Color(1, 0.419608, 0.545098, 1)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+
+[node name="GameOverScreen" type="Control" unique_id=1963343231]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gameover")
+
+[node name="DimBackdrop" type="ColorRect" parent="." unique_id=1429197286]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.24, 0.14, 0.12, 0.58)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=636741462]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="CenterContainer" unique_id=1985019163]
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/Card" unique_id=2121704498]
+layout_mode = 2
+theme_override_constants/separation = 26
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/Card/VBox" unique_id=1749889911]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.784314, 0.243137, 0.301961, 1)
+theme_override_font_sizes/font_size = 52
+text = "İplikler Düğümlendi!"
+horizontal_alignment = 1
+
+[node name="ReasonLabel" type="Label" parent="CenterContainer/Card/VBox" unique_id=1078097835]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.24, 0.18, 1)
+theme_override_font_sizes/font_size = 28
+text = "Canların bitti!"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="TipLabel" type="Label" parent="CenterContainer/Card/VBox" unique_id=1385734026]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.43, 0.34, 1)
+theme_override_font_sizes/font_size = 22
+text = "İpucu: Halının alt kenarındaki açık renkleri önce seç ve 3 yuvayı dengeli kullan."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="GameOverRestartButton" type="Button" parent="CenterContainer/Card/VBox" unique_id=1472748237]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_restart")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_restart")
+theme_override_styles/hover = SubResource("StyleBoxFlat_restart")
+text = "Seviyeyi Yeniden Başlat"

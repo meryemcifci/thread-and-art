@@ -1,0 +1,200 @@
+﻿{
+    "id":  "level_02_cozy_fox",
+    "level_number":  2,
+    "collection_id":  "col_cozy_paws",
+    "title":  "Orman Tilkisi",
+    "subtitle":  "Sıcacık Patiler · Bölüm 2",
+    "difficulty":  "Orta-Zor",
+    "level_type":  "designed",
+    "artwork_id":  "level_02_cozy_fox",
+    "coin_reward":  25,
+    "gallery_reward":  {
+                           "title":  "Orman Tilkisi Halısı",
+                           "description":  "40×40 zümrüt orman fonunda kızıl tilki örgüsü.",
+                           "id":  "gallery_cozy_fox"
+                       },
+    "rules":  {
+                  "move_limit":  0,
+                  "strict_color_mode":  false,
+                  "special_mechanics":  [
+
+                                        ],
+                  "batch_size":  16,
+                  "max_lives":  3,
+                  "storage_slots":  3
+              },
+    "color_codes":  {
+                        "G":  "green",
+                        "C":  "cream",
+                        "D":  "dark",
+                        "O":  "orange"
+                    },
+    "colors":  {
+                   "cream":  {
+                                 "shadow_hex":  "#D9C396",
+                                 "hex":  "#FFF3D9",
+                                 "name":  "Krem",
+                                 "highlight_hex":  "#FFFDF7"
+                             },
+                   "green":  {
+                                 "shadow_hex":  "#2A7A2E",
+                                 "hex":  "#4CAF50",
+                                 "name":  "Orman Yeşili",
+                                 "highlight_hex":  "#8CE08F"
+                             },
+                   "dark":  {
+                                "shadow_hex":  "#261711",
+                                "hex":  "#4A3228",
+                                "name":  "Koyu Kahve",
+                                "highlight_hex":  "#7A5B4E"
+                            },
+                   "orange":  {
+                                  "shadow_hex":  "#B5450B",
+                                  "hex":  "#F3722C",
+                                  "name":  "Kızıl Turuncu",
+                                  "highlight_hex":  "#FFA978"
+                              }
+               },
+    "tapestry_rows":  [
+                          "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+                          "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+                          "GGGGGDDGGGGGGGGGGGGGGGGGGGGGGGGGDDDGGGGG",
+                          "GGGGGDDGGGGGGGGGGGGGGGGGGGGGGGGGDDDGGGGG",
+                          "GGGGGDDGGGGGGGGGGGGGGGGGGGGGGGGGDDDGGGGG",
+                          "GGDDDOOGGGGGGGGGGGGGGGGGGGGGGGGGOOODDGGG",
+                          "GGDDDOOGGGGGGGGGGGGGGGGGGGGGGGGGOOODDGGG",
+                          "GGDDDOOCCCGGGGGGGGGGGGGGGGGGGGCCOOODDGGG",
+                          "GGDDDOOCCCGGGGGGGGGGGGGGGGGGGGCCOOODDGGG",
+                          "GGDDDOOCCCGGGGGGGGGGGGGGGGGGGGCCOOODDGGG",
+                          "GGDDDOOOOODDGGGGGGGGGGGGGGGDDDOOOOODDGGG",
+                          "GGDDDOOOOODDGGGGGGGGGGGGGGGDDDOOOOODDGGG",
+                          "GGDDDOOOOOOODDDDDDDDDDDDDDDOOOOOOOODDGGG",
+                          "GGDDDOOOOOOODDDDDDDDDDDDDDDOOOOOOOODDGGG",
+                          "GGDDDOOOOOOODDDDDDDDDDDDDDDOOOOOOOODDGGG",
+                          "GGGGGDDOOOOOOOOOOOOOOOOOOOOOOOOODDDGGGGG",
+                          "GGGGGDDOOOOOOOOOOOOOOOOOOOOOOOOODDDGGGGG",
+                          "GGGGGDDOOOOODDDDDOOOOODDDDDOOOOODDDGGGGG",
+                          "GGGGGDDOOOOODDDDDOOOOODDDDDOOOOODDDGGGGG",
+                          "GGGGGDDOOOOODDDDDOOOOODDDDDOOOOODDDGGGGG",
+                          "GGGGGDDOOOOOOOOCCOOOOOOOOCCOOOOOOOOGGGGG",
+                          "GGGGGDDOOOOOOOOCCOOOOOOOOCCOOOOOOOOGGGGG",
+                          "GGGGGDDCCCOOOOOCCDDDDDCCCOOOOOCCDDDGGGGG",
+                          "GGGGGDDCCCOOOOOCCDDDDDCCCOOOOOCCDDDGGGGG",
+                          "GGGGGDDCCCOOOOOCCDDDDDCCCOOOOOCCDDDGGGGG",
+                          "GGGGGDDCCCCCCCCOOCCCCCCCCOOCCCCCDDDGGGGG",
+                          "GGGGGDDCCCCCCCCOOCCCCCCCCOOCCCCCDDDGGGGG",
+                          "GGGGGGGDDDDDCCCCCCCCCCCCCCCDDDDDGGGGGGGG",
+                          "GGGGGGGDDDDDCCCCCCCCCCCCCCCDDDDDGGGGGGGG",
+                          "GGGGGGGDDDDDCCCCCCCCCCCCCCCDDDDDGGGGGGGG",
+                          "GGGGGGGGGGDDOOOOOOOOOOOOOOODDDGGGGGGGGGG",
+                          "GGGGGGGGGGDDOOOOOOOOOOOOOOODDDGGGGGGGGGG",
+                          "GGGGGGGDDDOOOOOCCCCCCCCCCOOOOODDGGGGGGGG",
+                          "GGGGGGGDDDOOOOOCCCCCCCCCCOOOOODDGGGGGGGG",
+                          "GGGGGGGDDDOOOOOCCCCCCCCCCOOOOODDGGGGGGGG",
+                          "GGGGGGGDDDOOOOOCCCCCCCCCCOOOOODDGGGGGGGG",
+                          "GGGGGGGDDDOOOOOCCCCCCCCCCOOOOODDGGGGGGGG",
+                          "GGGGGGGGGGDDDDDDDDDDDDDDDDDDDDGGGGGGGGGG",
+                          "GGGGGGGGGGDDDDDDDDDDDDDDDDDDDDGGGGGGGGGG",
+                          "GGGGGGGGGGDDDDDDDDDDDDDDDDDDDDGGGGGGGGGG"
+                      ],
+    "spool_columns":  [
+                          [
+                              {
+                                  "color":  "cream",
+                                  "quantity":  95,
+                                  "id":  "fox_0_0"
+                              },
+                              {
+                                  "color":  "dark",
+                                  "quantity":  86,
+                                  "id":  "fox_0_1"
+                              },
+                              {
+                                  "color":  "orange",
+                                  "quantity":  88,
+                                  "id":  "fox_0_2"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  90,
+                                  "id":  "fox_0_3"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  89,
+                                  "id":  "fox_0_4"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "cream",
+                                  "quantity":  95,
+                                  "id":  "fox_1_0"
+                              },
+                              {
+                                  "color":  "dark",
+                                  "quantity":  86,
+                                  "id":  "fox_1_1"
+                              },
+                              {
+                                  "color":  "orange",
+                                  "quantity":  87,
+                                  "id":  "fox_1_2"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  89,
+                                  "id":  "fox_1_3"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  89,
+                                  "id":  "fox_1_4"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "dark",
+                                  "quantity":  86,
+                                  "id":  "fox_2_0"
+                              },
+                              {
+                                  "color":  "orange",
+                                  "quantity":  88,
+                                  "id":  "fox_2_1"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  90,
+                                  "id":  "fox_2_2"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  89,
+                                  "id":  "fox_2_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "dark",
+                                  "quantity":  86,
+                                  "id":  "fox_3_0"
+                              },
+                              {
+                                  "color":  "orange",
+                                  "quantity":  88,
+                                  "id":  "fox_3_1"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  90,
+                                  "id":  "fox_3_2"
+                              },
+                              {
+                                  "color":  "green",
+                                  "quantity":  89,
+                                  "id":  "fox_3_3"
+                              }
+                          ]
+                      ]
+}

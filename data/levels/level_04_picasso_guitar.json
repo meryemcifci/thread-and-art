@@ -1,0 +1,195 @@
+﻿{
+    "id":  "level_04_picasso_guitar",
+    "level_number":  4,
+    "collection_id":  "col_picasso",
+    "title":  "Mavi Dönem Gitarı",
+    "subtitle":  "Picasso \u0026 Kübizm · Bölüm 2",
+    "difficulty":  "Zor",
+    "level_type":  "designed",
+    "artwork_id":  "level_04_picasso_guitar",
+    "coin_reward":  25,
+    "gallery_reward":  {
+                           "title":  "Mavi Dönem Gitarı",
+                           "description":  "Picasso\u0027nun Mavi Dönem\u0027inden esinlenen örgü gitar.",
+                           "id":  "gallery_picasso_guitar"
+                       },
+    "rules":  {
+                  "move_limit":  0,
+                  "strict_color_mode":  false,
+                  "special_mechanics":  [
+
+                                        ],
+                  "batch_size":  16,
+                  "max_lives":  3,
+                  "storage_slots":  4
+              },
+    "color_codes":  {
+                        "O":  "ochre",
+                        "D":  "espresso",
+                        "C":  "cream",
+                        "B":  "blue"
+                    },
+    "colors":  {
+                   "ochre":  {
+                                 "shadow_hex":  "#944B0D",
+                                 "hex":  "#D97724",
+                                 "name":  "Ahşap Okra",
+                                 "highlight_hex":  "#F5A862"
+                             },
+                   "cream":  {
+                                 "shadow_hex":  "#CDB892",
+                                 "hex":  "#F8ECD4",
+                                 "name":  "Krem",
+                                 "highlight_hex":  "#FFFDF7"
+                             },
+                   "espresso":  {
+                                    "shadow_hex":  "#1E100A",
+                                    "hex":  "#3B241A",
+                                    "name":  "Koyu Abanoz",
+                                    "highlight_hex":  "#6E4C3D"
+                                },
+                   "blue":  {
+                                "shadow_hex":  "#143A8F",
+                                "hex":  "#2563EB",
+                                "name":  "Gece Mavi",
+                                "highlight_hex":  "#6FA0FF"
+                            }
+               },
+    "tapestry_rows":  [
+                          "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBDDDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBDDDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBDDDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBDDDDDDDDDDDDBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBDDDDDDDDDDDDBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBDDDDDDDDBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBDDDDDDDDDDDDDDDBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBDDDDDDDDDDDDDDDBBBBBBBBBBBBB",
+                          "BBBBBBBBBBDDOOOOOOOOOOOOOOODDDBBBBBBBBBB",
+                          "BBBBBBBBBBDDOOOOOOOOOOOOOOODDDBBBBBBBBBB",
+                          "BBBBBBBBBBDDOOOOOOOOOOOOOOODDDBBBBBBBBBB",
+                          "BBBBBBBDDDOOOOOCCCCCCCCCCOOOOODDBBBBBBBB",
+                          "BBBBBBBDDDOOOOOCCCCCCCCCCOOOOODDBBBBBBBB",
+                          "BBBBBBBDDDOOOOOCCDDDDDCCCOOOOODDBBBBBBBB",
+                          "BBBBBBBDDDOOOOOCCDDDDDCCCOOOOODDBBBBBBBB",
+                          "BBBBBBBDDDOOOOOCCDDDDDCCCOOOOODDBBBBBBBB",
+                          "BBBBBBBBBBDDOOOOOOOOOOOOOOODDDBBBBBBBBBB",
+                          "BBBBBBBBBBDDOOOOOOOOOOOOOOODDDBBBBBBBBBB",
+                          "BBBBBBBDDDOOOOOOOOOOOOOOOOOOOODDBBBBBBBB",
+                          "BBBBBBBDDDOOOOOOOOOOOOOOOOOOOODDBBBBBBBB",
+                          "BBBBBBBDDDOOOOOOOOOOOOOOOOOOOODDBBBBBBBB",
+                          "BBBBBDDOOOOOOOOCCCCCCCCCCOOOOOOODDDBBBBB",
+                          "BBBBBDDOOOOOOOOCCCCCCCCCCOOOOOOODDDBBBBB",
+                          "BBBBBDDOOOOOOOOOOOOOOOOOOOOOOOOODDDBBBBB",
+                          "BBBBBDDOOOOOOOOOOOOOOOOOOOOOOOOODDDBBBBB",
+                          "BBBBBDDOOOOOOOOOOOOOOOOOOOOOOOOODDDBBBBB",
+                          "BBBBBBBDDDDDDDDDDDDDDDDDDDDDDDDDBBBBBBBB",
+                          "BBBBBBBDDDDDDDDDDDDDDDDDDDDDDDDDBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+                          "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+                      ],
+    "spool_columns":  [
+                          [
+                              {
+                                  "color":  "ochre",
+                                  "quantity":  97,
+                                  "id":  "gui_0_0"
+                              },
+                              {
+                                  "color":  "espresso",
+                                  "quantity":  101,
+                                  "id":  "gui_0_1"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  96,
+                                  "id":  "gui_0_2"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_0_3"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_0_4"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "ochre",
+                                  "quantity":  97,
+                                  "id":  "gui_1_0"
+                              },
+                              {
+                                  "color":  "espresso",
+                                  "quantity":  101,
+                                  "id":  "gui_1_1"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_1_2"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_1_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "ochre",
+                                  "quantity":  96,
+                                  "id":  "gui_2_0"
+                              },
+                              {
+                                  "color":  "espresso",
+                                  "quantity":  101,
+                                  "id":  "gui_2_1"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_2_2"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_2_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "cream",
+                                  "quantity":  55,
+                                  "id":  "gui_3_0"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  96,
+                                  "id":  "gui_3_1"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_3_2"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  95,
+                                  "id":  "gui_3_3"
+                              }
+                          ]
+                      ]
+}

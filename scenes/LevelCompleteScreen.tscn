@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://c014j17rgivjh"]
+
+[ext_resource type="Script" uid="uid://ba4rit45cw1d" path="res://scripts/ui/level_complete_screen.gd" id="1_complete"]
+[ext_resource type="Script" uid="uid://b73k3si2wb57j" path="res://scripts/artwork/artwork_renderer.gd" id="2_artwork"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 40.0
+content_margin_top = 36.0
+content_margin_right = 40.0
+content_margin_bottom = 36.0
+bg_color = Color(1, 0.980392, 0.94902, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.72549, 0.368627, 1)
+corner_radius_top_left = 36
+corner_radius_top_right = 36
+corner_radius_bottom_right = 36
+corner_radius_bottom_left = 36
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gallery"]
+content_margin_left = 24.0
+content_margin_top = 18.0
+content_margin_right = 24.0
+content_margin_bottom = 18.0
+bg_color = Color(0.972549, 0.92549, 0.858824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.858824, 0.74902, 0.631373, 1)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_next"]
+bg_color = Color(0.180392, 0.768627, 0.713726, 1)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_replay"]
+bg_color = Color(1, 0.623529, 0.262745, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[node name="LevelCompleteScreen" type="Control" unique_id=1890706783]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_complete")
+
+[node name="DimBackdrop" type="ColorRect" parent="." unique_id=237935770]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.24, 0.16, 0.11, 0.56)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1048529025]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="CenterContainer" unique_id=1039852688]
+custom_minimum_size = Vector2(840, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/Card" unique_id=622477486]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/Card/VBox" unique_id=1253364559]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.952941, 0.658824, 0.145098, 1)
+theme_override_font_sizes/font_size = 64
+text = "Harika!"
+horizontal_alignment = 1
+
+[node name="StarsLabel" type="Label" parent="CenterContainer/Card/VBox" unique_id=1888696741]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.952941, 0.658824, 0.145098, 1)
+theme_override_font_sizes/font_size = 64
+text = "★ ★ ★"
+horizontal_alignment = 1
+
+[node name="CompletedArtwork" type="Control" parent="CenterContainer/Card/VBox" unique_id=1988285733]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(380, 380)
+layout_mode = 2
+script = ExtResource("2_artwork")
+
+[node name="GalleryPanel" type="PanelContainer" parent="CenterContainer/Card/VBox" unique_id=1966474223]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gallery")
+
+[node name="GalleryVBox" type="VBoxContainer" parent="CenterContainer/Card/VBox/GalleryPanel" unique_id=1687512842]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RewardTitleLabel" type="Label" parent="CenterContainer/Card/VBox/GalleryPanel/GalleryVBox" unique_id=1618417710]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.290196, 0.180392, 0.117647, 1)
+theme_override_font_sizes/font_size = 26
+text = "Galeri Açıldı: Turuncu Tekir Halısı"
+horizontal_alignment = 1
+
+[node name="RewardDescLabel" type="Label" parent="CenterContainer/Card/VBox/GalleryPanel/GalleryVBox" unique_id=1103180747]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.54902, 0.427451, 0.337255, 1)
+theme_override_font_sizes/font_size = 20
+text = "El emeği 16×16 örgü turuncu tekir kedi duvar halısı."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="NextLevelButton" type="Button" parent="CenterContainer/Card/VBox" unique_id=2055004087]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_next")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_next")
+theme_override_styles/hover = SubResource("StyleBoxFlat_next")
+text = "Sonraki Seviye"
+
+[node name="ReplayButton" type="Button" parent="CenterContainer/Card/VBox" unique_id=393888537]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 76)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_replay")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_replay")
+theme_override_styles/hover = SubResource("StyleBoxFlat_replay")
+text = "Tekrar Oyna"

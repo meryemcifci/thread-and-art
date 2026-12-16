@@ -1,0 +1,202 @@
+﻿{
+    "id":  "level_06_sunflowers",
+    "level_number":  6,
+    "collection_id":  "col_vangogh",
+    "title":  "Ayçiçekleri",
+    "subtitle":  "Van Gogh \u0026 Doğa · Bölüm 2",
+    "difficulty":  "Çok Zor",
+    "level_type":  "designed",
+    "artwork_id":  "level_06_sunflowers",
+    "coin_reward":  25,
+    "gallery_reward":  {
+                           "title":  "Ayçiçekleri Halısı",
+                           "description":  "Parlak sarı yapraklarıyla 40×40 örgü ayçiçeği vazosu.",
+                           "id":  "gallery_sunflowers"
+                       },
+    "rules":  {
+                  "move_limit":  0,
+                  "strict_color_mode":  false,
+                  "special_mechanics":  [
+
+                                        ],
+                  "batch_size":  16,
+                  "max_lives":  3,
+                  "storage_slots":  4
+              },
+    "color_codes":  {
+                        "C":  "cream",
+                        "D":  "brown",
+                        "G":  "green",
+                        "O":  "amber",
+                        "Y":  "yellow"
+                    },
+    "colors":  {
+                   "amber":  {
+                                 "shadow_hex":  "#9E3604",
+                                 "hex":  "#EA580C",
+                                 "name":  "Bal Turuncusu",
+                                 "highlight_hex":  "#FB923C"
+                             },
+                   "cream":  {
+                                 "shadow_hex":  "#D4C285",
+                                 "hex":  "#FEF3C7",
+                                 "name":  "Sıcak Krem",
+                                 "highlight_hex":  "#FFFDF0"
+                             },
+                   "green":  {
+                                 "shadow_hex":  "#12823B",
+                                 "hex":  "#22C55E",
+                                 "name":  "Yaprak Yeşili",
+                                 "highlight_hex":  "#74E89E"
+                             },
+                   "yellow":  {
+                                  "shadow_hex":  "#BA9104",
+                                  "hex":  "#FACC15",
+                                  "name":  "Güneş Sarısı",
+                                  "highlight_hex":  "#FFF08A"
+                              },
+                   "brown":  {
+                                 "shadow_hex":  "#331E0E",
+                                 "hex":  "#5C3A21",
+                                 "name":  "Toprak Kahve",
+                                 "highlight_hex":  "#8C6242"
+                             }
+               },
+    "tapestry_rows":  [
+                          "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCYYYYYYYYYYYYYYYYYYYYCCCCCCCCCC",
+                          "CCCCCCCCCCYYYYYYYYYYYYYYYYYYYYCCCCCCCCCC",
+                          "CCCCCCCCCCYYYYYYYYYYYYYYYYYYYYCCCCCCCCCC",
+                          "CCCCCCCYYYYYOOOOOOOOOOOOOOOYYYYYCCCCCCCC",
+                          "CCCCCCCYYYYYOOOOOOOOOOOOOOOYYYYYCCCCCCCC",
+                          "CCCCCYYYYYOOOOODDDDDDDDDDOOOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOOOOODDDDDDDDDDOOOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOOOOODDDDDDDDDDOOOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOODDDDDDDDDDDDDDDOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOODDDDDDDDDDDDDDDOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOODDDDDDDDDDDDDDDOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOODDDDDDDDDDDDDDDOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOODDDDDDDDDDDDDDDOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOOOOODDDDDDDDDDOOOOOYYYYYCCCCC",
+                          "CCCCCYYYYYOOOOODDDDDDDDDDOOOOOYYYYYCCCCC",
+                          "CCCCCCCYYYYYOOOOOOOOOOOOOOOYYYYYCCCCCCCC",
+                          "CCCCCCCYYYYYOOOOOOOOOOOOOOOYYYYYCCCCCCCC",
+                          "CCCCCCCYYYYYOOOOOOOOOOOOOOOYYYYYCCCCCCCC",
+                          "CCCCCCCCCCYYYYYYYYYYYYYYYYYYYYCCCCCCCCCC",
+                          "CCCCCCCCCCYYYYYYYYYYYYYYYYYYYYCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCGGGGGGGGGGCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCGGGGGGGGGGCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCGGGGGGGGGGCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCGGGGGGGGGGGGGGGGGGGGCCCCCCCCCC",
+                          "CCCCCCCCCCGGGGGGGGGGGGGGGGGGGGCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCGGGGGGGGGGCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCGGGGGGGGGGCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCGGGGGGGGGGCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCOOOOOOOOOOOOOOOOOOOOCCCCCCCCCC",
+                          "CCCCCCCCCCOOOOOOOOOOOOOOOOOOOOCCCCCCCCCC",
+                          "CCCCCCCOOOOOOOOOOOOOOOOOOOOOOOOOCCCCCCCC",
+                          "CCCCCCCOOOOOOOOOOOOOOOOOOOOOOOOOCCCCCCCC",
+                          "CCCCCCCOOOOOOOOOOOOOOOOOOOOOOOOOCCCCCCCC",
+                          "CCCCCCCCCCOOOOOOOOOOOOOOOOOOOOCCCCCCCCCC",
+                          "CCCCCCCCCCOOOOOOOOOOOOOOOOOOOOCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                          "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+                      ],
+    "spool_columns":  [
+                          [
+                              {
+                                  "color":  "green",
+                                  "quantity":  100,
+                                  "id":  "sun_0_0"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  92,
+                                  "id":  "sun_0_1"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_0_2"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_0_3"
+                              },
+                              {
+                                  "color":  "yellow",
+                                  "quantity":  83,
+                                  "id":  "sun_0_4"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "amber",
+                                  "quantity":  102,
+                                  "id":  "sun_1_0"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_1_1"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_1_2"
+                              },
+                              {
+                                  "color":  "brown",
+                                  "quantity":  125,
+                                  "id":  "sun_1_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "amber",
+                                  "quantity":  102,
+                                  "id":  "sun_2_0"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_2_1"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_2_2"
+                              },
+                              {
+                                  "color":  "yellow",
+                                  "quantity":  84,
+                                  "id":  "sun_2_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "amber",
+                                  "quantity":  101,
+                                  "id":  "sun_3_0"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_3_1"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  91,
+                                  "id":  "sun_3_2"
+                              },
+                              {
+                                  "color":  "yellow",
+                                  "quantity":  83,
+                                  "id":  "sun_3_3"
+                              }
+                          ]
+                      ]
+}

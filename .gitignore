@@ -1,0 +1,20 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Godot-specific ignores
+*.translation
+
+# Imported textures and samples are regenerated automatically
+.import/
+
+# Android / build output binaries
+build/*.apk
+build/*.aab
+build/*.idsig
+*.keystore
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

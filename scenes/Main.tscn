@@ -1,0 +1,226 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/main_controller.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/artwork/artwork_renderer.gd" id="2_artwork"]
+[ext_resource type="PackedScene" path="res://scenes/PauseOverlay.tscn" id="3_pause"]
+[ext_resource type="PackedScene" path="res://scenes/GameOverScreen.tscn" id="4_gameover"]
+[ext_resource type="PackedScene" path="res://scenes/LevelCompleteScreen.tscn" id="5_complete"]
+[ext_resource type="Script" path="res://scripts/ui/yarn_ribbon_layer.gd" id="6_ribbons"]
+[ext_resource type="Script" path="res://scripts/ui/hearts_bar.gd" id="7_hearts"]
+[ext_resource type="Script" path="res://scripts/ui/level_pill_bar.gd" id="8_lvlpill"]
+[ext_resource type="Script" path="res://scripts/ui/booster_dock.gd" id="9_boosters"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wood_dock"]
+bg_color = Color(0.768627, 0.564706, 0.356863, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.498039, 0.305882, 0.141176, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+shadow_color = Color(0.25, 0.16, 0.08, 0.22)
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tray"]
+bg_color = Color(0.988235, 0.956863, 0.894118, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.788235, 0.690196, 0.556863, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_color = Color(0.25, 0.16, 0.08, 0.18)
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+content_margin_left = 30.0
+content_margin_top = 18.0
+content_margin_right = 30.0
+content_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gear"]
+bg_color = Color(0.356863, 0.607843, 0.835294, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.207843, 0.423529, 0.639216, 1)
+corner_radius_top_left = 46
+corner_radius_top_right = 46
+corner_radius_bottom_right = 46
+corner_radius_bottom_left = 46
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.956863, 0.898039, 0.807843, 1)
+
+[node name="SafeAreaMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 36
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 0
+
+[node name="RootVBox" type="VBoxContainer" parent="SafeAreaMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderRow" type="HBoxContainer" parent="SafeAreaMargin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="HeartsBar" type="Control" parent="SafeAreaMargin/RootVBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 70)
+layout_mode = 2
+size_flags_vertical = 4
+script = ExtResource("7_hearts")
+
+[node name="CoinsLabel" type="Label" parent="SafeAreaMargin/RootVBox/HeaderRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_colors/font_color = Color(0.321569, 0.192157, 0.0941176, 1)
+theme_override_font_sizes/font_size = 32
+text = "🪙 0"
+
+[node name="RightSpacer" type="Control" parent="SafeAreaMargin/RootVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PauseButton" type="Button" parent="SafeAreaMargin/RootVBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 44
+theme_override_styles/normal = SubResource("StyleBoxFlat_gear")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gear")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_gear")
+text = "⚙"
+
+[node name="LevelPlaqueCenter" type="CenterContainer" parent="SafeAreaMargin/RootVBox"]
+layout_mode = 2
+
+[node name="LevelPillBar" type="Control" parent="SafeAreaMargin/RootVBox/LevelPlaqueCenter"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(460, 124)
+layout_mode = 2
+script = ExtResource("8_lvlpill")
+
+[node name="ArtworkStage" type="Control" parent="SafeAreaMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="StageVBox" type="VBoxContainer" parent="SafeAreaMargin/RootVBox/ArtworkStage"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 2
+
+[node name="ArtworkRenderer" type="Control" parent="SafeAreaMargin/RootVBox/ArtworkStage/StageVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+size_flags_vertical = 3
+script = ExtResource("2_artwork")
+
+[node name="FeedbackToast" type="Label" parent="SafeAreaMargin/RootVBox/ArtworkStage/StageVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.168627, 0.431373, 0.407843, 1)
+theme_override_font_sizes/font_size = 24
+text = "Ön sıradaki bir makaraya dokun, alt ilmekleri çöz!"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="StorageSection" type="PanelContainer" parent="SafeAreaMargin/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wood_dock")
+
+[node name="StorageSlotsRow" type="HBoxContainer" parent="SafeAreaMargin/RootVBox/StorageSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="YarnTraySection" type="PanelContainer" parent="SafeAreaMargin/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tray")
+
+[node name="YarnVBox" type="VBoxContainer" parent="SafeAreaMargin/RootVBox/YarnTraySection"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="YarnBallsGrid" type="GridContainer" parent="SafeAreaMargin/RootVBox/YarnTraySection/YarnVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 22
+theme_override_constants/v_separation = 10
+columns = 4
+
+[node name="BoosterDock" type="PanelContainer" parent="SafeAreaMargin/RootVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("9_boosters")
+
+[node name="YarnRibbonLayer" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("6_ribbons")
+
+[node name="PauseOverlay" parent="." instance=ExtResource("3_pause")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="GameOverScreen" parent="." instance=ExtResource("4_gameover")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="LevelCompleteScreen" parent="." instance=ExtResource("5_complete")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1

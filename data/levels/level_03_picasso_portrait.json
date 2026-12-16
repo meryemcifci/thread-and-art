@@ -1,0 +1,197 @@
+﻿{
+    "id":  "level_03_picasso_portrait",
+    "level_number":  3,
+    "collection_id":  "col_picasso",
+    "title":  "Kübist Portre",
+    "subtitle":  "Picasso \u0026 Kübizm · Bölüm 1",
+    "difficulty":  "Orta-Zor",
+    "level_type":  "designed",
+    "artwork_id":  "level_03_picasso_portrait",
+    "coin_reward":  25,
+    "gallery_reward":  {
+                           "title":  "Kübist Portre Halısı",
+                           "description":  "Picasso esintili 40×40 geometrik örgü portre.",
+                           "id":  "gallery_picasso_portrait"
+                       },
+    "rules":  {
+                  "move_limit":  0,
+                  "strict_color_mode":  false,
+                  "special_mechanics":  [
+
+                                        ],
+                  "batch_size":  16,
+                  "max_lives":  3,
+                  "storage_slots":  4
+              },
+    "color_codes":  {
+                        "Y":  "yellow",
+                        "D":  "charcoal",
+                        "C":  "cream",
+                        "B":  "blue",
+                        "R":  "crimson"
+                    },
+    "colors":  {
+                   "cream":  {
+                                 "shadow_hex":  "#CEB996",
+                                 "hex":  "#F7EBD5",
+                                 "name":  "Fildişi",
+                                 "highlight_hex":  "#FFFDF7"
+                             },
+                   "charcoal":  {
+                                    "shadow_hex":  "#191A1D",
+                                    "hex":  "#33353A",
+                                    "name":  "Antrasit",
+                                    "highlight_hex":  "#62666E"
+                                },
+                   "yellow":  {
+                                  "shadow_hex":  "#B58118",
+                                  "hex":  "#F4B942",
+                                  "name":  "Hardal Sarı",
+                                  "highlight_hex":  "#FFE08A"
+                              },
+                   "blue":  {
+                                "shadow_hex":  "#164E8C",
+                                "hex":  "#2D7DD2",
+                                "name":  "Kobalt Mavi",
+                                "highlight_hex":  "#75B4F5"
+                            },
+                   "crimson":  {
+                                   "shadow_hex":  "#A31823",
+                                   "hex":  "#E63946",
+                                   "name":  "Mercan Kırmızı",
+                                   "highlight_hex":  "#FF8089"
+                               }
+               },
+    "tapestry_rows":  [
+                          "BBBBBBBBBBBBBBBBBBBBYYYYYYYYYYYYYYYYYYYY",
+                          "BBBBBBBBBBBBBBBBBBBBYYYYYYYYYYYYYYYYYYYY",
+                          "BBBBBDDDDDDDDDDDDDDDYYYYYYYYYYYYYYYBBBBB",
+                          "BBBBBDDDDDDDDDDDDDDDYYYYYYYYYYYYYYYBBBBB",
+                          "BBBBBDDDDDDDDDDDDDDDYYYYYYYYYYYYYYYBBBBB",
+                          "BBDDDDDCCCCCCCCCCDDDYYYYYYYYYYYYBBBBBBBB",
+                          "BBDDDDDCCCCCCCCCCDDDYYYYYYYYYYYYBBBBBBBB",
+                          "BBDDDCCCCCDDDDDCCDDDYYRRRRRRRRYYYYYBBBBB",
+                          "BBDDDCCCCCDDDDDCCDDDYYRRRRRRRRYYYYYBBBBB",
+                          "BBDDDCCCCCDDDDDCCDDDYYRRRRRRRRYYYYYBBBBB",
+                          "BBDDDCCDDDBBDDDCCDDDYYRRRRRDDDRRYYYBBBBB",
+                          "BBDDDCCDDDBBDDDCCDDDYYRRRRRDDDRRYYYBBBBB",
+                          "BBDDDCCCCCCCCCCCCDDDYYRRRRRRRRRRYYYBBBBB",
+                          "BBDDDCCCCCCCCCCCCDDDYYRRRRRRRRRRYYYBBBBB",
+                          "BBDDDCCCCCCCCCCCCDDDYYRRRRRRRRRRYYYBBBBB",
+                          "BBDDDDDCCCCCCCCDDDDDYYDDDRRRRRRRYYYBBBBB",
+                          "BBDDDDDCCCCCCCCDDDDDYYDDDRRRRRRRYYYBBBBB",
+                          "BBBBBDDDDDCCCCCDDDDDYYYYYRRRRRYYYYYBBBBB",
+                          "BBBBBDDDDDCCCCCDDDDDYYYYYRRRRRYYYYYBBBBB",
+                          "BBBBBDDDDDCCCCCDDDDDYYYYYRRRRRYYYYYBBBBB",
+                          "BBBBBBBDDDCCCCCDDDDDYYYYYYYYYYYYYYYBBBBB",
+                          "BBBBBBBDDDCCCCCDDDDDYYYYYYYYYYYYYYYBBBBB",
+                          "BBBBBBBDDDCCCCCDDDDDDDDDDDDDDDYYYYYBBBBB",
+                          "BBBBBBBDDDCCCCCDDDDDDDDDDDDDDDYYYYYBBBBB",
+                          "BBBBBBBDDDCCCCCDDDDDDDDDDDDDDDYYYYYBBBBB",
+                          "BBBBBBBDDDRRRRRRRDDDCCCCCCCCCCDDYYYBBBBB",
+                          "BBBBBBBDDDRRRRRRRDDDCCCCCCCCCCDDYYYBBBBB",
+                          "BBBBBDDRRRRRRRRRRDDDCCCCCCCDDDDDYYYBBBBB",
+                          "BBBBBDDRRRRRRRRRRDDDCCCCCCCDDDDDYYYBBBBB",
+                          "BBBBBDDRRRRRRRRRRDDDCCCCCCCDDDDDYYYBBBBB",
+                          "BBBBBDDYYYYYYYYYYDDDCCCCCCCCCCDDYYYBBBBB",
+                          "BBBBBDDYYYYYYYYYYDDDCCCCCCCCCCDDYYYBBBBB",
+                          "BBBBBDDYYYYYYYYYYDDDDDDDDDDDDDDDYYYBBBBB",
+                          "BBBBBDDYYYYYYYYYYDDDDDDDDDDDDDDDYYYBBBBB",
+                          "BBBBBDDYYYYYYYYYYDDDDDDDDDDDDDDDYYYBBBBB",
+                          "BBBBBBBDDDDDDDDDDYYYYYYYYYYYYYYYYYYBBBBB",
+                          "BBBBBBBDDDDDDDDDDYYYYYYYYYYYYYYYYYYBBBBB",
+                          "BBBBBBBBBBBBBBBBBBBBYYYYYYYYYYYYYYYYYYYY",
+                          "BBBBBBBBBBBBBBBBBBBBYYYYYYYYYYYYYYYYYYYY",
+                          "BBBBBBBBBBBBBBBBBBBBYYYYYYYYYYYYYYYYYYYY"
+                      ],
+    "spool_columns":  [
+                          [
+                              {
+                                  "color":  "blue",
+                                  "quantity":  89,
+                                  "id":  "pic_0_0"
+                              },
+                              {
+                                  "color":  "blue",
+                                  "quantity":  88,
+                                  "id":  "pic_0_1"
+                              },
+                              {
+                                  "color":  "yellow",
+                                  "quantity":  104,
+                                  "id":  "pic_0_2"
+                              },
+                              {
+                                  "color":  "charcoal",
+                                  "quantity":  99,
+                                  "id":  "pic_0_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "blue",
+                                  "quantity":  89,
+                                  "id":  "pic_1_0"
+                              },
+                              {
+                                  "color":  "yellow",
+                                  "quantity":  104,
+                                  "id":  "pic_1_1"
+                              },
+                              {
+                                  "color":  "charcoal",
+                                  "quantity":  100,
+                                  "id":  "pic_1_2"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  101,
+                                  "id":  "pic_1_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "blue",
+                                  "quantity":  88,
+                                  "id":  "pic_2_0"
+                              },
+                              {
+                                  "color":  "yellow",
+                                  "quantity":  104,
+                                  "id":  "pic_2_1"
+                              },
+                              {
+                                  "color":  "charcoal",
+                                  "quantity":  100,
+                                  "id":  "pic_2_2"
+                              },
+                              {
+                                  "color":  "cream",
+                                  "quantity":  101,
+                                  "id":  "pic_2_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "blue",
+                                  "quantity":  88,
+                                  "id":  "pic_3_0"
+                              },
+                              {
+                                  "color":  "yellow",
+                                  "quantity":  104,
+                                  "id":  "pic_3_1"
+                              },
+                              {
+                                  "color":  "charcoal",
+                                  "quantity":  100,
+                                  "id":  "pic_3_2"
+                              },
+                              {
+                                  "color":  "crimson",
+                                  "quantity":  141,
+                                  "id":  "pic_3_3"
+                              }
+                          ]
+                      ]
+}

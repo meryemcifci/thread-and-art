@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://ni3pk626qj43"]
+
+[ext_resource type="Script" uid="uid://cfgf4xutdw08j" path="res://scripts/ui/pause_overlay.gd" id="1_pause"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 40.0
+content_margin_top = 40.0
+content_margin_right = 40.0
+content_margin_bottom = 40.0
+bg_color = Color(1, 0.980392, 0.94902, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.858824, 0.74902, 0.631373, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary"]
+bg_color = Color(0.180392, 0.768627, 0.713726, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary"]
+bg_color = Color(1, 0.623529, 0.262745, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[node name="PauseOverlay" type="Control" unique_id=498560249]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pause")
+
+[node name="DimBackdrop" type="ColorRect" parent="." unique_id=398348986]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.24, 0.16, 0.11, 0.52)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1248517512]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="CenterContainer" unique_id=532876285]
+custom_minimum_size = Vector2(720, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/Card" unique_id=2102814652]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/Card/VBox" unique_id=647443287]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.290196, 0.180392, 0.117647, 1)
+theme_override_font_sizes/font_size = 46
+text = "Duraklatıldı"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="CenterContainer/Card/VBox" unique_id=1537187996]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.54902, 0.427451, 0.337255, 1)
+theme_override_font_sizes/font_size = 24
+text = "Kısa bir mola — ipliklerin güvende."
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="CenterContainer/Card/VBox" unique_id=1717416876]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_primary")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_primary")
+theme_override_styles/hover = SubResource("StyleBoxFlat_primary")
+text = "Örmeye Devam Et"
+
+[node name="RestartButton" type="Button" parent="CenterContainer/Card/VBox" unique_id=1220731192]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_secondary")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_secondary")
+theme_override_styles/hover = SubResource("StyleBoxFlat_secondary")
+text = "Seviyeyi Yeniden Başlat"

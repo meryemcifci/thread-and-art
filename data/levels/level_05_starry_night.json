@@ -1,0 +1,202 @@
+﻿{
+    "id":  "level_05_starry_night",
+    "level_number":  5,
+    "collection_id":  "col_vangogh",
+    "title":  "Yıldızlı Gece",
+    "subtitle":  "Van Gogh \u0026 Doğa · Bölüm 1",
+    "difficulty":  "Zor",
+    "level_type":  "designed",
+    "artwork_id":  "level_05_starry_night",
+    "coin_reward":  25,
+    "gallery_reward":  {
+                           "title":  "Yıldızlı Gece Halısı",
+                           "description":  "Van Gogh\u0027un gece gökyüzünü yansıtan 40×40 örgü tablo.",
+                           "id":  "gallery_starry_night"
+                       },
+    "rules":  {
+                  "move_limit":  0,
+                  "strict_color_mode":  false,
+                  "special_mechanics":  [
+
+                                        ],
+                  "batch_size":  16,
+                  "max_lives":  3,
+                  "storage_slots":  4
+              },
+    "color_codes":  {
+                        "C":  "sky",
+                        "D":  "cypress",
+                        "Y":  "gold",
+                        "B":  "cobalt",
+                        "N":  "navy"
+                    },
+    "colors":  {
+                   "gold":  {
+                                "shadow_hex":  "#B58D04",
+                                "hex":  "#FACC15",
+                                "name":  "Yıldız Altını",
+                                "highlight_hex":  "#FFF08A"
+                            },
+                   "cypress":  {
+                                   "shadow_hex":  "#0D121A",
+                                   "hex":  "#1F2937",
+                                   "name":  "Selvi Koyu",
+                                   "highlight_hex":  "#4B5563"
+                               },
+                   "cobalt":  {
+                                  "shadow_hex":  "#1D50A6",
+                                  "hex":  "#3B82F6",
+                                  "name":  "Kobalt",
+                                  "highlight_hex":  "#86B6FF"
+                              },
+                   "navy":  {
+                                "shadow_hex":  "#0F1F4D",
+                                "hex":  "#1E3A8A",
+                                "name":  "Gece Laciverti",
+                                "highlight_hex":  "#4F6FD1"
+                            },
+                   "sky":  {
+                               "shadow_hex":  "#5A92D6",
+                               "hex":  "#93C5FD",
+                               "name":  "Buz Mavi",
+                               "highlight_hex":  "#CCE4FF"
+                           }
+               },
+    "tapestry_rows":  [
+                          "NNNNNNNNNNNNNNNNNNNNNNNNNYYYYYYYNNNNNNNN",
+                          "NNNNNNNNNNNNNNNNNNNNNNNNNYYYYYYYNNNNNNNN",
+                          "NNNNNYYYYYNNNNNNNNNNNNYYYYYYYYYYYYYNNNNN",
+                          "NNNNNYYYYYNNNNNNNNNNNNYYYYYYYYYYYYYNNNNN",
+                          "NNNNNYYYYYNNNNNNNNNNNNYYYYYYYYYYYYYNNNNN",
+                          "NNYYYYYYYYYYNNNNNNNNNNNNNYYYYYYYNNNNNNNN",
+                          "NNYYYYYYYYYYNNNNNNNNNNNNNYYYYYYYNNNNNNNN",
+                          "NNNNNYYYYYNNNNNNNBBBBBBBBBBNNNNNNNNNNNNN",
+                          "NNNNNYYYYYNNNNNNNBBBBBBBBBBNNNNNNNNNNNNN",
+                          "NNNNNYYYYYNNNNNNNBBBBBBBBBBNNNNNNNNNNNNN",
+                          "NNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBNNNNNNNN",
+                          "NNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBNNNNNNNN",
+                          "NNNNNNNBBBBBBBBCCCCCCCCCCCCCCCBBBBBNNNNN",
+                          "NNNNNNNBBBBBBBBCCCCCCCCCCCCCCCBBBBBNNNNN",
+                          "NNNNNNNBBBBBBBBCCCCCCCCCCCCCCCBBBBBNNNNN",
+                          "NNNNNBBBBBCCCCCNNNNNNNNNNNNNNNCCCCCBBNNN",
+                          "NNNNNBBBBBCCCCCNNNNNNNNNNNNNNNCCCCCBBNNN",
+                          "NNNNNNNNNNNNNNNNNNNNYYYYYNNNNNNNNNNNNNNN",
+                          "NNNNNNNNNNNNNNNNNNNNYYYYYNNNNNNNNNNNNNNN",
+                          "NNNNNNNNNNNNNNNNNNNNYYYYYNNNNNNNNNNNNNNN",
+                          "NNNNNBBNNNNNNNNNNYYYYYYYYYYNNNNNNNNNNNNN",
+                          "NNNNNBBNNNNNNNNNNYYYYYYYYYYNNNNNNNNNNNNN",
+                          "NNBBBBBBBBNNNNNNNNNNYYYYYNNNNNNNNNNNNNNN",
+                          "NNBBBBBBBBNNNNNNNNNNYYYYYNNNNNNNNNNNNNNN",
+                          "NNBBBBBBBBNNNNNNNNNNYYYYYNNNNNNNNNNNNNNN",
+                          "NNBBBBBBBBNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+                          "NNBBBBBBBBNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+                          "NNBBBBBBBBBBDDDDDDDDDDDDDDDNNNNNNNNNNNNN",
+                          "NNBBBBBBBBBBDDDDDDDDDDDDDDDNNNNNNNNNNNNN",
+                          "NNBBBBBBBBBBDDDDDDDDDDDDDDDNNNNNNNNNNNNN",
+                          "NNBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDNNNNNNNN",
+                          "NNBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDNNNNNNNN",
+                          "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+                          "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+                          "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+                          "DDDDDDDDDDYYYYYDDDDDYYYYYDDDDDYYYYYDDDDD",
+                          "DDDDDDDDDDYYYYYDDDDDYYYYYDDDDDYYYYYDDDDD",
+                          "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+                          "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+                          "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+                      ],
+    "spool_columns":  [
+                          [
+                              {
+                                  "color":  "cypress",
+                                  "quantity":  94,
+                                  "id":  "str_0_0"
+                              },
+                              {
+                                  "color":  "cobalt",
+                                  "quantity":  109,
+                                  "id":  "str_0_1"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  93,
+                                  "id":  "str_0_2"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  93,
+                                  "id":  "str_0_3"
+                              },
+                              {
+                                  "color":  "gold",
+                                  "quantity":  98,
+                                  "id":  "str_0_4"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "cypress",
+                                  "quantity":  94,
+                                  "id":  "str_1_0"
+                              },
+                              {
+                                  "color":  "cobalt",
+                                  "quantity":  108,
+                                  "id":  "str_1_1"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  93,
+                                  "id":  "str_1_2"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  93,
+                                  "id":  "str_1_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "cypress",
+                                  "quantity":  94,
+                                  "id":  "str_2_0"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  94,
+                                  "id":  "str_2_1"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  93,
+                                  "id":  "str_2_2"
+                              },
+                              {
+                                  "color":  "sky",
+                                  "quantity":  65,
+                                  "id":  "str_2_3"
+                              }
+                          ],
+                          [
+                              {
+                                  "color":  "cypress",
+                                  "quantity":  93,
+                                  "id":  "str_3_0"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  94,
+                                  "id":  "str_3_1"
+                              },
+                              {
+                                  "color":  "navy",
+                                  "quantity":  93,
+                                  "id":  "str_3_2"
+                              },
+                              {
+                                  "color":  "gold",
+                                  "quantity":  99,
+                                  "id":  "str_3_3"
+                              }
+                          ]
+                      ]
+}

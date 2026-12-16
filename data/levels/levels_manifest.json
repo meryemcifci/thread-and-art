@@ -1,0 +1,90 @@
+{
+  "version": "3.0",
+  "tutorial_level": {
+    "id": "level_00_tutorial_banana",
+    "level_number": 0,
+    "title": "Eğitim · Örgü Muz",
+    "difficulty": "Eğitim",
+    "path": "res://data/levels/level_00_tutorial_banana.json"
+  },
+  "collections": [
+    {
+      "id": "col_cozy_paws",
+      "title": "Sıcacık Patiler",
+      "subtitle": "Sevimli örgü hayvan dostları",
+      "unlock_after_levels": 0,
+      "level_ids": ["level_01_orange_cat", "level_02_cozy_fox"]
+    },
+    {
+      "id": "col_picasso",
+      "title": "Picasso & Kübizm",
+      "subtitle": "Modern sanatın örgü yorumları",
+      "unlock_after_levels": 2,
+      "level_ids": ["level_03_picasso_portrait", "level_04_picasso_guitar"]
+    },
+    {
+      "id": "col_vangogh",
+      "title": "Van Gogh & Doğa",
+      "subtitle": "Klasik başyapıtların ince örgüleri",
+      "unlock_after_levels": 4,
+      "level_ids": ["level_05_starry_night", "level_06_sunflowers"]
+    }
+  ],
+  "levels": [
+    {
+      "id": "level_01_orange_cat",
+      "level_number": 1,
+      "collection_id": "col_cozy_paws",
+      "title": "Sıcacık Turuncu Kedi",
+      "difficulty": "Orta",
+      "level_type": "designed",
+      "path": "res://data/levels/level_01_orange_cat.json"
+    },
+    {
+      "id": "level_02_cozy_fox",
+      "level_number": 2,
+      "collection_id": "col_cozy_paws",
+      "title": "Orman Tilkisi",
+      "difficulty": "Orta-Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_02_cozy_fox.json"
+    },
+    {
+      "id": "level_03_picasso_portrait",
+      "level_number": 3,
+      "collection_id": "col_picasso",
+      "title": "Kübist Portre",
+      "difficulty": "Orta-Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_03_picasso_portrait.json"
+    },
+    {
+      "id": "level_04_picasso_guitar",
+      "level_number": 4,
+      "collection_id": "col_picasso",
+      "title": "Mavi Dönem Gitarı",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_04_picasso_guitar.json"
+    },
+    {
+      "id": "level_05_starry_night",
+      "level_number": 5,
+      "collection_id": "col_vangogh",
+      "title": "Yıldızlı Gece",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_05_starry_night.json"
+    },
+    {
+      "id": "level_06_sunflowers",
+      "level_number": 6,
+      "collection_id": "col_vangogh",
+      "title": "Ayçiçekleri",
+      "difficulty": "Çok Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_06_sunflowers.json"
+    }
+  ],
+  "special_challenges": []
+}
