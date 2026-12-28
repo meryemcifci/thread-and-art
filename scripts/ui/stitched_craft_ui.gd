@@ -8,15 +8,28 @@ extends RefCounted
 
 static var _bg_grad_tex: ImageTexture
 static var _game_font: FontVariation
+static var _tex_cache: Dictionary = {}
+
+
+static func get_tex(path: String) -> Texture2D:
+	if _tex_cache.has(path):
+		return _tex_cache[path] as Texture2D
+	var t := ResourceLoader.load(path) as Texture2D
+	_tex_cache[path] = t
+	return t
 
 
 static func get_game_font() -> Font:
 	if _game_font != null:
 		return _game_font
 	var fv := FontVariation.new()
-	fv.base_font = ThemeDB.fallback_font
-	fv.variation_embolden = 0.52
-	fv.spacing_glyph = 1
+	var fredoka := ResourceLoader.load("res://assets/fonts/Fredoka.ttf") as Font
+	if fredoka != null:
+		fv.base_font = fredoka
+		fv.variation_opentype = { 2003265652: 700 } # "wght" = 700 Bold
+	else:
+		fv.base_font = ThemeDB.fallback_font
+		fv.variation_embolden = 0.52
 	_game_font = fv
 	return _game_font
 
@@ -67,19 +80,17 @@ static func attach_bounce(btn: BaseButton) -> void:
 
 
 class LinenBackground extends Control:
-	## Vibrant pastel sky-blue -> turquoise -> lavender gradient backdrop with soft dreamy bokeh orbs.
+	## Pixar / Royal Match style 3D sunlit pastel sky-blue -> cream -> lavender cloud backdrop.
 	func _ready() -> void:
 		set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 	func _draw() -> void:
-		draw_texture_rect(CraftUI.get_linen_tile_texture(), Rect2(Vector2.ZERO, size), false)
-		# Soft dreamy pastel radial glow & floating bokeh bubbles for toy-like depth
-		draw_circle(Vector2(size.x * 0.5, size.y * 0.28), size.x * 0.55, Color(1.0, 1.0, 1.0, 0.16))
-		draw_circle(Vector2(size.x * 0.14, size.y * 0.14), 110.0, Color(1.0, 1.0, 1.0, 0.18))
-		draw_circle(Vector2(size.x * 0.88, size.y * 0.20), 140.0, Color(1.0, 0.96, 1.0, 0.15))
-		draw_circle(Vector2(size.x * 0.84, size.y * 0.78), 160.0, Color(0.95, 0.88, 1.0, 0.18))
-		draw_circle(Vector2(size.x * 0.16, size.y * 0.82), 120.0, Color(0.85, 0.98, 1.0, 0.16))
+		var bg := CraftUI.get_tex("res://assets/ui/bg_toy_3d.png")
+		if bg != null:
+			draw_texture_rect(bg, Rect2(Vector2.ZERO, size), false)
+		else:
+			draw_texture_rect(CraftUI.get_linen_tile_texture(), Rect2(Vector2.ZERO, size), false)
 
 
 class StitchedPanel extends PanelContainer:
@@ -669,12 +680,14 @@ static func draw_key_icon(canvas: CanvasItem, center: Vector2, sc: float = 1.0) 
 
 
 static func draw_coin_icon(canvas: CanvasItem, center: Vector2, r: float) -> void:
+	var tex := CraftUI.get_tex("res://assets/ui/icon_coin_3d.png")
+	if tex != null:
+		var d := r * 2.45
+		canvas.draw_texture_rect(tex, Rect2(center - Vector2(d * 0.5, d * 0.5), Vector2(d, d)), false)
+		return
 	canvas.draw_circle(center + Vector2(0, 2.8), r, Color(0.25, 0.14, 0.02, 0.28))
 	canvas.draw_circle(center, r, Color("#FFC224"))
 	canvas.draw_arc(center, r, 0.0, TAU, 24, Color("#B56900"), 2.8, true)
-	canvas.draw_arc(center, r * 0.72, 0.0, TAU, 20, Color("#FFF0A6"), 2.4, true)
-	# Glossy specular highlight dot on upper-left of coin
-	canvas.draw_circle(center + Vector2(-r * 0.30, -r * 0.30), r * 0.22, Color(1, 1, 1, 0.55))
 
 
 static func draw_palette_icon(canvas: CanvasItem, center: Vector2, r: float) -> void:

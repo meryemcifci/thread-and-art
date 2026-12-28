@@ -111,25 +111,32 @@ class _BoosterBtn extends BaseButton:
 		hi.set_corner_radius_all(20)
 		hi.draw(get_canvas_item(), Rect2(r.position + Vector2(14, 6), Vector2(r.size.x - 28, r.size.y * 0.34)))
 
-		# Crisp custom booster icon centered in upper half
+		# Real 3D rendered booster sprites centered in upper half!
 		var c := Vector2(r.position.x + r.size.x * 0.5, r.position.y + r.size.y * 0.39)
 		if kind == "spool":
-			_draw_3d_purple_spool(c)
+			var y_tex := CraftUI.get_tex("res://assets/ui/toy_spool_yarn.png")
+			var w_tex := CraftUI.get_tex("res://assets/ui/toy_spool_wood.png")
+			if y_tex != null and w_tex != null:
+				var d := 76.0
+				var sr := Rect2(c - Vector2(d * 0.5, d * 0.52), Vector2(d, d))
+				draw_texture_rect(y_tex, sr, false, Color("#E4A8FF"))
+				draw_texture_rect(w_tex, sr, false, Color.WHITE)
+			else:
+				_draw_3d_purple_spool(c)
 		elif kind == "shuffle":
-			draw_polyline(PackedVector2Array([c + Vector2(-24, 12), c + Vector2(-4, 12), c + Vector2(6, -12), c + Vector2(24, -12)]), lip_col, 9.0, true)
-			draw_polyline(PackedVector2Array([c + Vector2(-24, -12), c + Vector2(-4, -12), c + Vector2(6, 12), c + Vector2(24, 12)]), lip_col, 9.0, true)
-			draw_polyline(PackedVector2Array([c + Vector2(-24, 12), c + Vector2(-4, 12), c + Vector2(6, -12), c + Vector2(24, -12)]), Color.WHITE, 6.2, true)
-			draw_polyline(PackedVector2Array([c + Vector2(-24, -12), c + Vector2(-4, -12), c + Vector2(6, 12), c + Vector2(24, 12)]), Color.WHITE, 6.2, true)
-			draw_colored_polygon(PackedVector2Array([c + Vector2(20, -22), c + Vector2(32, -12), c + Vector2(20, -2)]), Color.WHITE)
-			draw_colored_polygon(PackedVector2Array([c + Vector2(20, 2), c + Vector2(32, 12), c + Vector2(20, 22)]), Color.WHITE)
+			var sh_tex := CraftUI.get_tex("res://assets/ui/icon_shuffle_3d.png")
+			if sh_tex != null:
+				var d := 74.0
+				draw_texture_rect(sh_tex, Rect2(c - Vector2(d * 0.5, d * 0.5), Vector2(d, d)), false)
+			else:
+				draw_polyline(PackedVector2Array([c + Vector2(-24, 12), c + Vector2(-4, 12), c + Vector2(6, -12), c + Vector2(24, -12)]), Color.WHITE, 6.2, true)
 		elif kind == "scissors":
-			draw_line(c + Vector2(-14, 10), c + Vector2(22, -20), Color("#E2ECF5"), 7.5, true)
-			draw_line(c + Vector2(-2, 16), c + Vector2(22, -20), Color.WHITE, 6.0, true)
-			draw_circle(c + Vector2(4, -2), 4.0, Color("#4A5568"))
-			draw_arc(c + Vector2(-18, 16), 9.5, 0.0, TAU, 18, Color("#8F2608"), 6.2, true)
-			draw_arc(c + Vector2(-18, 16), 9.5, 0.0, TAU, 18, Color("#FFE066"), 3.6, true)
-			draw_arc(c + Vector2(2, 22), 9.5, 0.0, TAU, 18, Color("#8F2608"), 6.2, true)
-			draw_arc(c + Vector2(2, 22), 9.5, 0.0, TAU, 18, Color("#FFE066"), 3.6, true)
+			var sc_tex := CraftUI.get_tex("res://assets/ui/icon_scissors_3d.png")
+			if sc_tex != null:
+				var d := 76.0
+				draw_texture_rect(sc_tex, Rect2(c - Vector2(d * 0.5, d * 0.5), Vector2(d, d)), false)
+			else:
+				draw_line(c + Vector2(-14, 10), c + Vector2(22, -20), Color.WHITE, 6.0, true)
 
 		# Glossy candy-green cost badge perched at top-right corner
 		var badge_c := Vector2(r.end.x - 16.0, r.position.y + 14.0)

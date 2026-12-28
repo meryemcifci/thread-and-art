@@ -178,6 +178,13 @@ func _draw_3d_pocket_yarn_ball(tile_rect: Rect2) -> void:
 
 	if is_upgraded:
 		draw_circle(c, r + 7.0, Color(1.0, 0.88, 0.25, 0.55))
+	var ball_tex := CraftUI.get_tex("res://assets/ui/toy_ball_white.png")
+	if ball_tex != null:
+		draw_circle(c + Vector2(2, 6), r * 0.90, Color(0.14, 0.22, 0.36, 0.22))
+		var d := minf(tile_rect.size.x, tile_rect.size.y) * 1.06 * squash
+		draw_texture_rect(ball_tex, Rect2(c - Vector2(d * 0.5, d * 0.52), Vector2(d, d)), false, base_color.lightened(0.08))
+		_draw_white_pill_counter(str(remaining), c + Vector2(0, 2.0), 21)
+		return
 	draw_circle(c + Vector2(2, 6), r * 0.96, Color(0.14, 0.22, 0.36, 0.26))
 
 	# Glossy 3D sphere base

@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '20261228-3d-v2';
+const CACHE_VERSION = '1798486185|6153887';
 /** @type {string} */
 const CACHE_PREFIX = 'THREAD & ART-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -31,9 +31,7 @@ self.addEventListener('activate', (event) => {
 			// Remove old caches.
 			return Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME).map((key) => caches.delete(key)));
 		}
-	).then(function () {
-		return self.clients.claim();
-	}).then(function () {
+	).then(function () { return self.clients.claim(); }).then(function () {
 		// Enable navigation preload if available.
 		return ('navigationPreload' in self.registration) ? self.registration.navigationPreload.enable() : Promise.resolve();
 	}));
@@ -107,20 +105,13 @@ self.addEventListener(
 			event.respondWith((async () => {
 				const cache = await caches.open(CACHE_NAME);
 				try {
-					// Network-first so iPhone Safari / PWA always loads the newest Netlify update immediately!
-					const fresh = await self.fetch(event.request, { cache: 'no-store' });
-					if (fresh && fresh.ok && isCacheable) {
-						cache.put(event.request, fresh.clone());
-					}
-					return fresh;
+						const fresh = await self.fetch(event.request, { cache: 'no-store' });
+						if (fresh && fresh.ok && isCacheable) { cache.put(event.request, fresh.clone()); }
+						return fresh;
 				} catch (e) {
 					const cached = await cache.match(event.request);
-					if (cached != null) {
-						return cached;
-					}
-					if (isNavigate) {
-						return caches.match(OFFLINE_URL);
-					}
+					if (cached != null) return cached;
+					if (isNavigate) return caches.match(OFFLINE_URL);
 					throw e;
 				}
 			})());

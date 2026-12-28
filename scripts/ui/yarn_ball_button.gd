@@ -96,6 +96,18 @@ func _draw() -> void:
 
 
 func _draw_glossy_3d_spool(center: Vector2, c_base: Color, c_light: Color, c_shadow: Color) -> void:
+	var yarn_tex := CraftUI.get_tex("res://assets/ui/toy_spool_yarn.png")
+	var wood_tex := CraftUI.get_tex("res://assets/ui/toy_spool_wood.png")
+	if yarn_tex != null and wood_tex != null:
+		# Soft ground drop shadow beneath the 3D wooden spool
+		_draw_ellipse(Vector2(center.x + 2.0, center.y + 42.0), 46.0, 14.0, Color(0.12, 0.20, 0.36, 0.24))
+		var sp_sz := 124.0
+		var sp_rect := Rect2(center - Vector2(sp_sz * 0.5, sp_sz * 0.52), Vector2(sp_sz, sp_sz))
+		var yarn_tint := c_base.lightened(0.08) if is_unlocked else c_base.lerp(Color("#C2CEDB"), 0.28)
+		var wood_tint := Color.WHITE if is_unlocked else Color(0.86, 0.88, 0.92, 0.92)
+		draw_texture_rect(yarn_tex, sp_rect, false, yarn_tint)
+		draw_texture_rect(wood_tex, sp_rect, false, wood_tint)
+		return
 	var top_y := center.y - 30.0
 	var bot_y := center.y + 30.0
 	var rx := 46.0
@@ -141,6 +153,14 @@ func _draw_glossy_3d_spool(center: Vector2, c_base: Color, c_light: Color, c_sha
 
 
 func _draw_glossy_3d_yarn_ball(center: Vector2, c_base: Color, c_light: Color, c_shadow: Color) -> void:
+	var ball_tex := CraftUI.get_tex("res://assets/ui/toy_ball_white.png")
+	if ball_tex != null:
+		_draw_ellipse(Vector2(center.x + 2.0, center.y + 40.0), 44.0, 13.0, Color(0.12, 0.20, 0.36, 0.24))
+		var b_sz := 130.0
+		var b_rect := Rect2(center - Vector2(b_sz * 0.5, b_sz * 0.52), Vector2(b_sz, b_sz))
+		var tint := c_base.lightened(0.08) if is_unlocked else c_base.lerp(Color("#C2CEDB"), 0.28)
+		draw_texture_rect(ball_tex, b_rect, false, tint)
+		return
 	var r := 47.0
 	var deep := c_shadow.darkened(0.26)
 	var outline := Color("#3D2414")

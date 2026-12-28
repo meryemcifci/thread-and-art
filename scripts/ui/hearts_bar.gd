@@ -51,6 +51,12 @@ func _draw() -> void:
 
 
 func _draw_glossy_heart(center: Vector2, r: float, alive: bool) -> void:
+	var tex := CraftUI.get_tex("res://assets/ui/icon_heart_3d.png")
+	if tex != null:
+		var d := r * 2.55
+		var tint := Color.WHITE if alive else Color(0.65, 0.65, 0.68, 0.65)
+		draw_texture_rect(tex, Rect2(center - Vector2(d * 0.5, d * 0.5), Vector2(d, d)), false, tint)
+		return
 	var pts := PackedVector2Array()
 	var steps := 26
 	for i in range(steps):
