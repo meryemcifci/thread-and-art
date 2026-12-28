@@ -11,6 +11,7 @@ signal quest_claimed(reward_coins: int)
 
 const ShopPaneScript = preload("res://scripts/ui/shop_pane.gd")
 const SpinWheelPaneScript = preload("res://scripts/ui/spin_wheel_pane.gd")
+const QuestCatalogScript = preload("res://scripts/core/quest_catalog.gd")
 
 const QUESTS := [
 	{"id": "q_coins_25", "title_tr": "İlk 25 Coin Kazan", "title_en": "Earn Your First 25 Coins", "icon": "coins_small", "type": "coins", "target": 25, "reward": 15},
@@ -306,74 +307,141 @@ func _rebuild_quests() -> void:
 	for child in _quests_vbox.get_children():
 		child.queue_free()
 
-	# Embroidered Ribbon Banner ("Görevler & Coin Ödülleri")
+	var is_tr := (Loc.lang == "tr")
 	var banner := CraftUI.EmbroideredRibbonBanner.new()
 	banner.set_title(Loc.t("quests_title"))
 	_quests_vbox.add_child(banner)
 
-	for q in QUESTS:
+	# Modern Mastery Summary Card at top
+	var summary: Dictionary = QuestCatalogScript.get_summary(_save_manager)
+	var sum_claimed := int(summary["claimed"])
+	var sum_total := maxi(1, int(summary["total"]))
+	var sum_ready := int(summary["ready"])
+
+	var hero := CraftUI.StitchedPanel.new()
+	hero.configure(Color("#FFF7E4"), Color("#D99B26"), Color("#C4871D"), 28, 22, 18)
+	_quests_vbox.add_child(hero)
+
+	var hv := VBoxContainer.new()
+	hv.add_theme_constant_override("separation", 10)
+	hero.add_child(hv)
+
+	var hrow := HBoxContainer.new()
+	hrow.add_theme_constant_override("separation", 12)
+	hv.add_child(hrow)
+
+	var htitle := Label.new()
+	htitle.text = ("🏆 Görev Yolculuğu · %d / %d" % [sum_claimed, sum_total]) if is_tr else ("🏆 Quest Journey · %d / %d" % [sum_claimed, sum_total])
+	htitle.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	htitle.add_theme_font_size_override("font_size", 30)
+	htitle.add_theme_color_override("font_color", Color("#5A2E0E"))
+	hrow.add_child(htitle)
+
+	if sum_ready > 0:
+		var rbadge := Label.new()
+		rbadge.text = ("🎁 %d Hazır!" % sum_ready) if is_tr else ("🎁 %d Ready!" % sum_ready)
+		rbadge.add_theme_font_size_override("font_size", 26)
+		rbadge.add_theme_color_override("font_color", Color("#2E8514"))
+		hrow.add_child(rbadge)
+
+	var hsub := Label.new()
+	hsub.text = "Görevleri tamamladıkça yeni ve daha büyük ödüllü aşamalar açılır!" if is_tr else "Claiming quests automatically unlocks higher-tier rewards!"
+	hsub.add_theme_font_size_override("font_size", 22)
+	hsub.add_theme_color_override("font_color", Color("#8C5D32"))
+	hsub.autowrap_mode = TextServer.AUTOWRAP_WORD
+	hv.add_child(hsub)
+
+	var hbar := CraftUI.CraftProgressBar.new()
+	hbar.set_ratio(float(sum_claimed) / float(sum_total))
+	hv.add_child(hbar)
+
+	# 2-Column Modern Quest Card Grid!
+	var grid := GridContainer.new()
+	grid.columns = 2
+	grid.add_theme_constant_override("h_separation", 18)
+	grid.add_theme_constant_override("v_separation", 18)
+	_quests_vbox.add_child(grid)
+
+	var quests: Array = QuestCatalogScript.get_visible_quests(_save_manager)
+	for q in quests:
 		var qid := String(q["id"])
 		var target := int(q["target"])
 		var reward := int(q["reward"])
-		var current := 0
-		match String(q["type"]):
-			"coins":
-				current = _save_manager.get_total_coins_earned()
-			"levels":
-				current = _save_manager.get_completed_level_count()
-			"merges":
-				current = _save_manager.get_merges_done()
-
-		var claimed := _save_manager.is_quest_claimed(qid)
-		var ready := current >= target and not claimed
+		var current := int(q["current"])
+		var claimed := bool(q["claimed"])
+		var ready := bool(q["ready"])
+		var accent: Color = q["accent"]
 		var ratio := clampf(float(current) / float(maxi(1, target)), 0.0, 1.0)
 
 		var card := CraftUI.StitchedPanel.new()
-		card.configure(Color("#FCF5E7"), Color("#C9B08E"), Color("#BC9F7B"), 28, 22, 20)
-		_quests_vbox.add_child(card)
+		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var bg_col := Color("#FFFDF5") if ready else (Color("#F2E8D8") if claimed else Color("#FCF5E7"))
+		var bd_col := Color("#5EC437") if ready else accent.darkened(0.15)
+		card.configure(bg_col, bd_col, accent.lightened(0.12), 26, 18, 18)
+		grid.add_child(card)
 
-		var row := HBoxContainer.new()
-		row.add_theme_constant_override("separation", 18)
-		row.alignment = BoxContainer.ALIGNMENT_CENTER
-		card.add_child(row)
+		var cv := VBoxContainer.new()
+		cv.add_theme_constant_override("separation", 10)
+		cv.alignment = BoxContainer.ALIGNMENT_CENTER
+		card.add_child(cv)
 
-		# Left bespoke craft icon
+		# Top Category Pill + Tier Counter
+		var top_row := HBoxContainer.new()
+		cv.add_child(top_row)
+
+		var cat_lbl := Label.new()
+		cat_lbl.text = "● %s" % String(q["chain_badge_tr"] if is_tr else q["chain_badge_en"])
+		cat_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		cat_lbl.add_theme_font_size_override("font_size", 20)
+		cat_lbl.add_theme_color_override("font_color", accent.darkened(0.20))
+		top_row.add_child(cat_lbl)
+
+		var tier_lbl := Label.new()
+		tier_lbl.text = "%d/%d" % [int(q["tier_num"]), int(q["tier_total"])]
+		tier_lbl.add_theme_font_size_override("font_size", 20)
+		tier_lbl.add_theme_color_override("font_color", Color("#8C6846"))
+		top_row.add_child(tier_lbl)
+
+		# Centered Icon Medallion
+		var ic_center := CenterContainer.new()
+		cv.add_child(ic_center)
 		var icon := CraftUI.CraftIcon.new(String(q["icon"]))
-		icon.custom_minimum_size = Vector2(96, 96)
-		row.add_child(icon)
+		icon.custom_minimum_size = Vector2(92, 92)
+		ic_center.add_child(icon)
 
-		# Middle title + progress text + craft progress bar
-		var info := VBoxContainer.new()
-		info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		info.add_theme_constant_override("separation", 8)
-		row.add_child(info)
-
+		# Quest Title
 		var t_lbl := Label.new()
-		t_lbl.text = String(q["title_tr"]) if Loc.lang == "tr" else String(q["title_en"])
-		t_lbl.add_theme_font_size_override("font_size", 30)
-		t_lbl.add_theme_color_override("font_color", Color("#523118"))
-		info.add_child(t_lbl)
+		t_lbl.text = String(q["title_tr"]) if is_tr else String(q["title_en"])
+		t_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		t_lbl.add_theme_font_size_override("font_size", 25)
+		t_lbl.add_theme_color_override("font_color", Color("#4D2B12"))
+		t_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD
+		t_lbl.custom_minimum_size = Vector2(0, 62)
+		cv.add_child(t_lbl)
 
+		# Progress Bar + Counter
 		var p_lbl := Label.new()
-		p_lbl.text = Loc.t("progress_fmt") % [mini(current, target), target]
-		p_lbl.add_theme_font_size_override("font_size", 23)
-		p_lbl.add_theme_color_override("font_color", Color("#7A583A"))
-		info.add_child(p_lbl)
+		p_lbl.text = "%d / %d" % [mini(current, target), target]
+		p_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		p_lbl.add_theme_font_size_override("font_size", 22)
+		p_lbl.add_theme_color_override("font_color", Color("#2E8514") if ready else Color("#7A583A"))
+		cv.add_child(p_lbl)
 
 		var pbar := CraftUI.CraftProgressBar.new()
 		pbar.set_ratio(ratio)
-		info.add_child(pbar)
+		cv.add_child(pbar)
 
-		# Right stitched pill reward button
+		# Full-width Action / Reward Pill Button
 		var btn := CraftUI.StitchedPillButton.new()
-		btn.custom_minimum_size = Vector2(204, 82)
-		btn.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		btn.custom_minimum_size = Vector2(0, 74)
+		btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		if claimed:
 			btn.disabled = true
-			btn.configure(Loc.t("claimed"), Color("#DCD0BC"), Color("#B0A08A"), Color("#B0A08A"), Color("#6B5744"), false, 28)
+			btn.configure(Loc.t("claimed"), Color("#DCD0BC"), Color("#B0A08A"), Color("#B0A08A"), Color("#6B5744"), false, 25)
 		elif ready:
 			btn.disabled = false
-			btn.configure("+%d" % reward, Color("#F8C952"), Color("#C88D1E"), Color("#D89E2A"), Color("#543214"), true, 30)
+			var claim_txt := ("AL! +%d" % reward) if is_tr else ("CLAIM +%d" % reward)
+			btn.configure(claim_txt, Color("#5EC437"), Color("#2E7314"), Color("#B8F29A"), Color.WHITE, true, 26)
 			btn.pressed.connect(func() -> void:
 				if _save_manager.claim_quest(qid, reward):
 					quest_claimed.emit(reward)
@@ -381,47 +449,111 @@ func _rebuild_quests() -> void:
 			)
 		else:
 			btn.disabled = true
-			btn.configure("+%d" % reward, Color("#F5D37B"), Color("#C89B42"), Color("#D4A852"), Color("#6E4822"), true, 28)
-		row.add_child(btn)
+			btn.configure("+%d" % reward, Color("#F5D37B"), Color("#C89B42"), Color("#D4A852"), Color("#6E4822"), true, 26)
+		cv.add_child(btn)
 
 
 func _rebuild_collections() -> void:
 	for child in _collections_vbox.get_children():
 		child.queue_free()
 
+	var is_tr := (Loc.lang == "tr")
 	var banner := CraftUI.EmbroideredRibbonBanner.new()
 	banner.set_title(Loc.t("collections_title"), "palette")
 	_collections_vbox.add_child(banner)
 
 	var completed_cnt := _save_manager.get_completed_level_count()
+	var total_stars := _save_manager.get_total_stars()
 	var all_levels := _level_manager.get_all_level_entries()
+	var total_designed := all_levels.size()
+
+	# Top Museum Overview Summary Strip
+	var stat_card := CraftUI.StitchedPanel.new()
+	stat_card.configure(Color("#FFF8EA"), Color("#C9A36B"), Color("#B89158"), 26, 20, 14)
+	_collections_vbox.add_child(stat_card)
+
+	var srow := HBoxContainer.new()
+	srow.alignment = BoxContainer.ALIGNMENT_CENTER
+	srow.add_theme_constant_override("separation", 24)
+	stat_card.add_child(srow)
+
+	var st1 := Label.new()
+	st1.text = ("🎨 %d / %d Tablo" % [mini(completed_cnt, total_designed), total_designed]) if is_tr else ("🎨 %d / %d Artworks" % [mini(completed_cnt, total_designed), total_designed])
+	st1.add_theme_font_size_override("font_size", 26)
+	st1.add_theme_color_override("font_color", Color("#523118"))
+	srow.add_child(st1)
+
+	var st2 := Label.new()
+	st2.text = "★ %d" % total_stars
+	st2.add_theme_font_size_override("font_size", 26)
+	st2.add_theme_color_override("font_color", Color("#D98A00"))
+	srow.add_child(st2)
+
+	var st3 := Label.new()
+	st3.text = "🏆 %d / %d" % [_save_manager.get_completed_challenge_count(), _level_manager.get_special_challenges().size()]
+	st3.add_theme_font_size_override("font_size", 26)
+	st3.add_theme_color_override("font_color", Color("#B5382B"))
+	srow.add_child(st3)
+
+	var chapter_accents := [Color("#2EC4B6"), Color("#4E94D4"), Color("#E69F3E"), Color("#9B6BD6")]
+	var col_idx := 0
 
 	for col in _level_manager.get_collections():
 		var req := int(col.get("unlock_after_levels", 0))
 		var is_unlocked := completed_cnt >= req
+		var accent: Color = chapter_accents[col_idx % chapter_accents.size()]
+		col_idx += 1
+
+		var lvl_ids: Array = col.get("level_ids", [])
+		var col_done := 0
+		for lid in lvl_ids:
+			if _save_manager.is_level_completed(String(lid)):
+				col_done += 1
 
 		var pack_card := CraftUI.StitchedPanel.new()
-		var bg_c := Color("#FCF5E7") if is_unlocked else Color("#EFE3D1")
-		pack_card.configure(bg_c, Color("#C9B08E"), Color("#BA9E7B"), 30, 22, 20)
+		var bg_c := Color("#FCF6EA") if is_unlocked else Color("#EFE3D1")
+		var bd_c := accent.darkened(0.18) if is_unlocked else Color("#B8A58C")
+		pack_card.configure(bg_c, bd_c, accent.lightened(0.10) if is_unlocked else Color("#C4B199"), 30, 20, 18)
 		_collections_vbox.add_child(pack_card)
 
 		var pv := VBoxContainer.new()
-		pv.add_theme_constant_override("separation", 14)
+		pv.add_theme_constant_override("separation", 12)
 		pack_card.add_child(pv)
 
+		# Chapter Header Row with Completion Ratio
+		var hdr_row := HBoxContainer.new()
+		pv.add_child(hdr_row)
+
 		var col_title := Label.new()
-		col_title.text = ("%s %s" % ["🔓" if is_unlocked else "🔒", String(col.get("title", ""))])
-		col_title.add_theme_font_size_override("font_size", 34)
-		col_title.add_theme_color_override("font_color", Color("#523118"))
-		pv.add_child(col_title)
+		col_title.text = "%s %s" % ["🎨" if is_unlocked else "🔒", String(col.get("title", ""))]
+		col_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		col_title.add_theme_font_size_override("font_size", 32)
+		col_title.add_theme_color_override("font_color", Color("#4D2B12") if is_unlocked else Color("#7A6754"))
+		hdr_row.add_child(col_title)
+
+		var col_cnt := Label.new()
+		col_cnt.text = "%d / %d" % [col_done, lvl_ids.size()]
+		col_cnt.add_theme_font_size_override("font_size", 26)
+		col_cnt.add_theme_color_override("font_color", accent.darkened(0.22) if is_unlocked else Color("#8C7A68"))
+		hdr_row.add_child(col_cnt)
 
 		var col_sub := Label.new()
 		col_sub.text = String(col.get("subtitle", "")) if is_unlocked else (Loc.t("locked_fmt") % [req, completed_cnt, req])
-		col_sub.add_theme_font_size_override("font_size", 24)
+		col_sub.add_theme_font_size_override("font_size", 22)
 		col_sub.add_theme_color_override("font_color", Color("#8C6239"))
 		pv.add_child(col_sub)
 
-		var lvl_ids: Array = col.get("level_ids", [])
+		var cbar := CraftUI.CraftProgressBar.new()
+		cbar.set_ratio(float(col_done) / float(maxi(1, lvl_ids.size())))
+		pv.add_child(cbar)
+
+		# 2-Column Framed Artwork Gallery Grid!
+		var art_grid := GridContainer.new()
+		art_grid.columns = 2
+		art_grid.add_theme_constant_override("h_separation", 14)
+		art_grid.add_theme_constant_override("v_separation", 14)
+		pv.add_child(art_grid)
+
 		for lid in lvl_ids:
 			var entry := {}
 			for e in all_levels:
@@ -431,18 +563,40 @@ func _rebuild_collections() -> void:
 			if entry.is_empty():
 				continue
 			var is_done := _save_manager.is_level_completed(String(lid))
+			var stars := _save_manager.get_best_stars(String(lid))
+			var star_txt := ""
+			for s in range(3):
+				star_txt += "★ " if s < stars else "☆ "
 
-			# Nested stitched sub-card for each individual level row (matches mockup!)
-			var row_card := CraftUI.StitchedPanel.new()
-			row_card.configure(Color("#FFFDF7") if is_unlocked else Color("#F5EBDC"), Color("#D6C0A1"), Color("#C5AE8D"), 22, 16, 14)
-			pv.add_child(row_card)
+			var tile := CraftUI.StitchedPanel.new()
+			tile.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			tile.configure(Color("#FFFDF8") if is_unlocked else Color("#F3E8D8"), Color("#D6C0A1"), Color("#C5AE8D"), 22, 14, 14)
+			art_grid.add_child(tile)
 
-			var row := HBoxContainer.new()
-			row.add_theme_constant_override("separation", 18)
-			row.alignment = BoxContainer.ALIGNMENT_CENTER
-			row_card.add_child(row)
+			var tv := VBoxContainer.new()
+			tv.alignment = BoxContainer.ALIGNMENT_CENTER
+			tv.add_theme_constant_override("separation", 8)
+			tile.add_child(tv)
 
-			# Wooden-framed art thumbnail: full vibrant COLOR if completed, faded GRAYSCALE if not yet beaten!
+			# Top Level & Difficulty Row
+			var top_meta := HBoxContainer.new()
+			tv.add_child(top_meta)
+			var lv_lbl := Label.new()
+			lv_lbl.text = "Lv.%d" % int(entry.get("level_number", 1))
+			lv_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			lv_lbl.add_theme_font_size_override("font_size", 22)
+			lv_lbl.add_theme_color_override("font_color", accent.darkened(0.25))
+			top_meta.add_child(lv_lbl)
+
+			var diff_lbl := Label.new()
+			diff_lbl.text = String(entry.get("difficulty", "Orta"))
+			diff_lbl.add_theme_font_size_override("font_size", 20)
+			diff_lbl.add_theme_color_override("font_color", Color("#8C6239"))
+			top_meta.add_child(diff_lbl)
+
+			# Large Framed Square Artwork Preview!
+			var thumb_center := CenterContainer.new()
+			tv.add_child(thumb_center)
 			var thumb_path := "res://assets/ui/thumb_%s%s.png" % [String(lid), "" if is_done else "_gray"]
 			var thumb_tex := ResourceLoader.load(thumb_path) as Texture2D if ResourceLoader.exists(thumb_path) else null
 			if thumb_tex != null:
@@ -450,54 +604,144 @@ func _rebuild_collections() -> void:
 				tr.texture = thumb_tex
 				tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 				tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-				tr.custom_minimum_size = Vector2(118, 118)
-				tr.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-				row.add_child(tr)
+				tr.custom_minimum_size = Vector2(184, 184)
+				thumb_center.add_child(tr)
 			else:
 				var thumb := ArtworkRenderer.new()
-				thumb.custom_minimum_size = Vector2(118, 118)
-				row.add_child(thumb)
+				thumb.custom_minimum_size = Vector2(184, 184)
+				thumb_center.add_child(thumb)
 				var lvl_data := _level_manager.load_level_from_path(String(entry.get("path", "")))
 				if not lvl_data.is_empty():
 					var tmp_solver := PuzzleSolver.new()
 					tmp_solver.setup(lvl_data)
 					thumb.set_completed_preview(lvl_data.get("colors", {}), tmp_solver.get_initial_grid_snapshot(), not is_done, true)
 
-			var stars := _save_manager.get_best_stars(String(lid))
-			var star_txt := ""
-			for s in range(3):
-				star_txt += "★ " if s < stars else "☆ "
-
-			var info_v := VBoxContainer.new()
-			info_v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-			info_v.alignment = BoxContainer.ALIGNMENT_CENTER
-			info_v.add_theme_constant_override("separation", 4)
-			row.add_child(info_v)
-
 			var lbl := Label.new()
-			lbl.text = "%s · %s" % [Loc.t("level_n") % int(entry.get("level_number", 1)), String(entry.get("title", ""))]
-			lbl.add_theme_font_size_override("font_size", 28)
+			lbl.text = String(entry.get("title", ""))
+			lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			lbl.add_theme_font_size_override("font_size", 24)
 			lbl.add_theme_color_override("font_color", Color("#523118") if is_unlocked else Color("#8C7A68"))
 			lbl.autowrap_mode = TextServer.AUTOWRAP_WORD
-			info_v.add_child(lbl)
+			tv.add_child(lbl)
 
-			var meta_lbl := Label.new()
-			meta_lbl.text = "[%s]   %s" % [String(entry.get("difficulty", "Orta")), star_txt.strip_edges()]
-			meta_lbl.add_theme_font_size_override("font_size", 24)
-			meta_lbl.add_theme_color_override("font_color", Color("#D98A00") if stars > 0 else Color("#8C6239"))
-			info_v.add_child(meta_lbl)
+			var st_lbl := Label.new()
+			st_lbl.text = star_txt.strip_edges()
+			st_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			st_lbl.add_theme_font_size_override("font_size", 24)
+			st_lbl.add_theme_color_override("font_color", Color("#E69B00") if stars > 0 else Color("#C4B094"))
+			tv.add_child(st_lbl)
 
 			var pbtn := CraftUI.StitchedPillButton.new()
-			pbtn.custom_minimum_size = Vector2(168, 78)
-			pbtn.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+			pbtn.custom_minimum_size = Vector2(0, 68)
+			pbtn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 			if is_unlocked:
-				pbtn.configure(Loc.t("play_btn"), Color("#F69228"), Color("#C4630E"), Color("#FFB969"), Color.WHITE, false, 28)
+				pbtn.configure(Loc.t("play_btn"), Color("#F69228"), Color("#C4630E"), Color("#FFB969"), Color.WHITE, false, 26)
 				var target_id := String(lid)
 				pbtn.pressed.connect(func() -> void: play_level_requested.emit(target_id))
 			else:
 				pbtn.disabled = true
-				pbtn.configure("🔒", Color("#DCD0BC"), Color("#B0A08A"), Color("#B0A08A"), Color("#6B5744"), false, 28)
-			row.add_child(pbtn)
+				pbtn.configure("🔒", Color("#DCD0BC"), Color("#B0A08A"), Color("#B0A08A"), Color("#6B5744"), false, 24)
+			tv.add_child(pbtn)
+
+	# Special Challenge Modes section (Özel Zorluk Modları — 2-column golden showcase!)
+	var challenges := _level_manager.get_special_challenges()
+	if not challenges.is_empty():
+		var ch_card := CraftUI.StitchedPanel.new()
+		ch_card.configure(Color("#FFF4DC"), Color("#D49B2A"), Color("#C4871D"), 30, 20, 18)
+		_collections_vbox.add_child(ch_card)
+
+		var cv := VBoxContainer.new()
+		cv.add_theme_constant_override("separation", 12)
+		ch_card.add_child(cv)
+
+		var ch_title := Label.new()
+		ch_title.text = "🏆 %s" % Loc.t("special_challenges_title")
+		ch_title.add_theme_font_size_override("font_size", 32)
+		ch_title.add_theme_color_override("font_color", Color("#6B3A0E"))
+		cv.add_child(ch_title)
+
+		var ch_sub := Label.new()
+		ch_sub.text = Loc.t("special_challenges_sub")
+		ch_sub.add_theme_font_size_override("font_size", 22)
+		ch_sub.add_theme_color_override("font_color", Color("#8C5A1E"))
+		ch_sub.autowrap_mode = TextServer.AUTOWRAP_WORD
+		cv.add_child(ch_sub)
+
+		var ch_grid := GridContainer.new()
+		ch_grid.columns = 2
+		ch_grid.add_theme_constant_override("h_separation", 14)
+		ch_grid.add_theme_constant_override("v_separation", 14)
+		cv.add_child(ch_grid)
+
+		for ch in challenges:
+			var cid := String(ch.get("id", ""))
+			var req := int(ch.get("unlock_after_levels", 0))
+			var unlocked := completed_cnt >= req
+			var is_done := _save_manager.is_level_completed(cid)
+			var stars := _save_manager.get_best_stars(cid)
+			var star_txt := ""
+			for s in range(3):
+				star_txt += "★ " if s < stars else "☆ "
+
+			var tile := CraftUI.StitchedPanel.new()
+			tile.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			tile.configure(Color("#FFFDF7") if unlocked else Color("#F5EBDC"), Color("#D9A84E"), Color("#C4943B"), 22, 14, 14)
+			ch_grid.add_child(tile)
+
+			var tv := VBoxContainer.new()
+			tv.alignment = BoxContainer.ALIGNMENT_CENTER
+			tv.add_theme_constant_override("separation", 8)
+			tile.add_child(tv)
+
+			var thumb_center := CenterContainer.new()
+			tv.add_child(thumb_center)
+			var thumb := ArtworkRenderer.new()
+			thumb.custom_minimum_size = Vector2(180, 180)
+			thumb_center.add_child(thumb)
+			var lvl_data := _level_manager.load_level_from_path(String(ch.get("path", "")))
+			if not lvl_data.is_empty():
+				var tmp_solver := PuzzleSolver.new()
+				tmp_solver.setup(lvl_data)
+				thumb.set_completed_preview(lvl_data.get("colors", {}), tmp_solver.get_initial_grid_snapshot(), not is_done, true)
+
+			var lbl := Label.new()
+			lbl.text = "★ %s" % String(ch.get("title", ""))
+			lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			lbl.add_theme_font_size_override("font_size", 24)
+			lbl.add_theme_color_override("font_color", Color("#5A2C0C") if unlocked else Color("#8C7A68"))
+			lbl.autowrap_mode = TextServer.AUTOWRAP_WORD
+			tv.add_child(lbl)
+
+			var tag_key := "tag_tr" if is_tr else "tag_en"
+			var meta_lbl := Label.new()
+			meta_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			if unlocked:
+				meta_lbl.text = String(ch.get(tag_key, ch.get("difficulty", "")))
+			else:
+				meta_lbl.text = "🔒 %d/%d" % [completed_cnt, req]
+			meta_lbl.add_theme_font_size_override("font_size", 20)
+			meta_lbl.add_theme_color_override("font_color", Color("#B56500") if unlocked else Color("#8C6239"))
+			meta_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD
+			tv.add_child(meta_lbl)
+
+			var st_lbl := Label.new()
+			st_lbl.text = star_txt.strip_edges()
+			st_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			st_lbl.add_theme_font_size_override("font_size", 23)
+			st_lbl.add_theme_color_override("font_color", Color("#E69B00") if stars > 0 else Color("#C4B094"))
+			tv.add_child(st_lbl)
+
+			var pbtn := CraftUI.StitchedPillButton.new()
+			pbtn.custom_minimum_size = Vector2(0, 68)
+			pbtn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			if unlocked:
+				pbtn.configure(Loc.t("play_btn"), Color("#D9483B"), Color("#99261C"), Color("#FF8378"), Color.WHITE, false, 26)
+				var target_id := cid
+				pbtn.pressed.connect(func() -> void: play_level_requested.emit(target_id))
+			else:
+				pbtn.disabled = true
+				pbtn.configure("🔒", Color("#DCD0BC"), Color("#B0A08A"), Color("#B0A08A"), Color("#6B5744"), false, 24)
+			tv.add_child(pbtn)
 
 
 func _select_tab(idx: int) -> void:

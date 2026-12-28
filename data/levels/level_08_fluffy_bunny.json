@@ -1,0 +1,225 @@
+{
+  "id": "level_08_fluffy_bunny",
+  "level_number": 4,
+  "collection_id": "col_cozy_paws",
+  "title": "Puf Tavşan",
+  "subtitle": "Sıcacık Patiler · Bölüm 4",
+  "difficulty": "Orta",
+  "level_type": "designed",
+  "artwork_id": "level_08_fluffy_bunny",
+  "coin_reward": 30,
+  "gallery_reward": {
+    "id": "gallery_fluffy_bunny",
+    "title": "Puf Tavşan Halısı",
+    "description": "Havuç tutan uzun kulaklı sıcacık örgü tavşan."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "M": "mint",
+    "C": "cream",
+    "R": "rose",
+    "B": "sky",
+    "O": "orange"
+  },
+  "colors": {
+    "mint": {
+      "name": "Nane Yeşili",
+      "hex": "#52B788",
+      "highlight_hex": "#84D9B0",
+      "shadow_hex": "#2D7D59"
+    },
+    "cream": {
+      "name": "Krem",
+      "hex": "#FFF5E1",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#DEC9A4"
+    },
+    "rose": {
+      "name": "Gül Pembe",
+      "hex": "#FF7597",
+      "highlight_hex": "#FFA8BD",
+      "shadow_hex": "#C94466"
+    },
+    "sky": {
+      "name": "Gök Mavisi",
+      "hex": "#4EA8DE",
+      "highlight_hex": "#87CAF2",
+      "shadow_hex": "#2872A1"
+    },
+    "orange": {
+      "name": "Havuç Turuncu",
+      "hex": "#FF8822",
+      "highlight_hex": "#FFB26B",
+      "shadow_hex": "#C45B08"
+    }
+  },
+  "tapestry_rows": [
+    "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+    "MMMMMMMMMMMMMMCMMMMMMMMMMMCMMMMMMMMMMMMM",
+    "MMMMMMMMMMMMMCCCMMMMMMMMMCCCMMMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCCCMMMMMMMCCCCCMMMMMMMMMMM",
+    "MMMMMMMMMMMMCCRCCMMMMMMMCCRCCMMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCMMMMMCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCMMMMMCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCMMMMMCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCMMMMMCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCMMMMMCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCMMMMMCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCMMMMMCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRRCCCCCCCCCRRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCRRCCCCCCCCCCCRRCCMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCCCCCCCCCCCCCCCMMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCCCCCCCCCCCCCCCMMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCCCCCCCCCCCCCCCMMMMMMMMMMM",
+    "MMMMMMMMMMMCCCCBBCCCCCCCBBCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCCCBBCCCCCCCBBCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMCCCCBBCCCCCCCBBCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMCRRRCCCCRRRCCCCRRRCMMMMMMMMMM",
+    "MMMMMMMMMMMCRRRCCCCRRRCCCCRRRCMMMMMMMMMM",
+    "MMMMMMMMMMMMRRRCCCCCCCCCCCRRRMMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCCCCCCCCCCCCCCCMMMMMMMMMMM",
+    "MMMMMMMMMMMMMCCCCCCCCCCCCCCCMMMMMMMMMMMM",
+    "MMMMMMMMMMMBBBBBBBBBBBBBBBBBBBMMMMMMMMMM",
+    "MMMMMMMMMMMBBBBBBBBBCBBBBBBBBBMMMMMMMMMM",
+    "MMMMMMMMMMMBBBBCCCCCCCCCCCBBBBMMMMMMMMMM",
+    "MMMMMMMMMMMBBBCMMMCCCCCCCCCBBBMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCMMMCCCCCCCCCCCMMMMMMMMMMM",
+    "MMMMMMMMMMMCOCCMMMCCCCCCCCCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMCOOOCCCCCCCCCCCCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMCOOOOOCCCCCCCCCCCCCMMMMMMMMMM",
+    "MMMMMMMMMMCCOOOOOOOCCCCCCCCCCCCMMMMMMMMM",
+    "MMMMMMMMMMMOOOCOOCCCCCCCCCCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMOCCCCCCCCCCCCCCCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMOCCCCCCCCCCCCCCCCCCMMMMMMMMMM",
+    "MMMMMMMMMMOCCCCCCCCCCCCCCCCCCCMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCCCCCCCCCCCCCCCMMMMMMMMMMM",
+    "MMMMMMMMMMMMCCCCCCCCCCCCCCCCCMMMMMMMMMMM"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_08_flu_0_0",
+        "color": "mint",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_0_1",
+        "color": "mint",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_0_2",
+        "color": "mint",
+        "quantity": 61
+      },
+      {
+        "id": "level_08_flu_0_3",
+        "color": "orange",
+        "quantity": 24
+      },
+      {
+        "id": "level_08_flu_0_4",
+        "color": "cream",
+        "quantity": 103
+      },
+      {
+        "id": "level_08_flu_0_5",
+        "color": "rose",
+        "quantity": 8
+      }
+    ],
+    [
+      {
+        "id": "level_08_flu_1_0",
+        "color": "mint",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_1_1",
+        "color": "mint",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_1_2",
+        "color": "cream",
+        "quantity": 67
+      },
+      {
+        "id": "level_08_flu_1_3",
+        "color": "cream",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_1_4",
+        "color": "mint",
+        "quantity": 50
+      },
+      {
+        "id": "level_08_flu_1_5",
+        "color": "cream",
+        "quantity": 3
+      }
+    ],
+    [
+      {
+        "id": "level_08_flu_2_0",
+        "color": "cream",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_2_1",
+        "color": "mint",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_2_2",
+        "color": "sky",
+        "quantity": 47
+      },
+      {
+        "id": "level_08_flu_2_3",
+        "color": "mint",
+        "quantity": 87
+      },
+      {
+        "id": "level_08_flu_2_4",
+        "color": "sky",
+        "quantity": 16
+      }
+    ],
+    [
+      {
+        "id": "level_08_flu_3_0",
+        "color": "mint",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_3_1",
+        "color": "mint",
+        "quantity": 107
+      },
+      {
+        "id": "level_08_flu_3_2",
+        "color": "cream",
+        "quantity": 80
+      },
+      {
+        "id": "level_08_flu_3_3",
+        "color": "rose",
+        "quantity": 70
+      },
+      {
+        "id": "level_08_flu_3_4",
+        "color": "mint",
+        "quantity": 21
+      }
+    ]
+  ]
+}

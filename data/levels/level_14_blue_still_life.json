@@ -1,0 +1,205 @@
+{
+  "id": "level_14_blue_still_life",
+  "level_number": 12,
+  "collection_id": "col_picasso",
+  "title": "Kübist Natürmort",
+  "subtitle": "Picasso & Kübizm · Bölüm 6",
+  "difficulty": "Zor",
+  "level_type": "designed",
+  "artwork_id": "level_14_blue_still_life",
+  "coin_reward": 45,
+  "gallery_reward": {
+    "id": "gallery_blue_still_life",
+    "title": "Kübist Natürmort Halısı",
+    "description": "Mavi masa üzerinde seramik sürahi ve meyve kasesi."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "I": "indigo",
+    "C": "cerulean",
+    "T": "terracotta",
+    "Y": "gold",
+    "G": "emerald"
+  },
+  "colors": {
+    "indigo": {
+      "name": "Çivit",
+      "hex": "#2B3A67",
+      "highlight_hex": "#5065A1",
+      "shadow_hex": "#192342"
+    },
+    "cerulean": {
+      "name": "Gök Mavi",
+      "hex": "#4988C4",
+      "highlight_hex": "#7EB5EB",
+      "shadow_hex": "#2B5B8A"
+    },
+    "terracotta": {
+      "name": "Kiremit",
+      "hex": "#D96B43",
+      "highlight_hex": "#F29674",
+      "shadow_hex": "#9E4322"
+    },
+    "gold": {
+      "name": "Hardal",
+      "hex": "#F2C14E",
+      "highlight_hex": "#FFE08A",
+      "shadow_hex": "#BA8B22"
+    },
+    "emerald": {
+      "name": "Zümrüt",
+      "hex": "#38A169",
+      "highlight_hex": "#68D391",
+      "shadow_hex": "#226942"
+    }
+  },
+  "tapestry_rows": [
+    "CCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCYYYYYYYYYYYIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCYYYYYYYYYYYIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCYYYYYYYYYYYIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCTTTTTTTCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCTTTTTTTCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCCCCCTTTTTTTCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCTTTTTTTTTTTCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCTCCCTTTTTTTCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCTCCCTTTTTTTCCIIIIIIIIIIIIIIIIIIIII",
+    "CCCCCCTCCCTTTTTTTCCIIIIIIIIIIYIIIIIIIIII",
+    "CCCCCCTCCTTTTTTTTTCIIIIIIIIYYYYYIIIIIIII",
+    "CCCCCCTCTTTTTTTTTTTIIIIIIIIYYYYYIIIIIIII",
+    "CCCCCCTCTTTTTTTTTTTIIIIIIIYYYYYYYIIIIIII",
+    "CCCCCCTTTTTTTTTTTTTTIIIIGGGYYYYYTTIIIIII",
+    "CCCCCCTTTTTTTTTTTTTTIIIGGGGYYYYYTTTIIIII",
+    "CCCCCCTTTTTTTTTTTTTTIIGGGGGGGYTTTTTTIIIC",
+    "CCCCCCCTTTTTTTTTTTTTIIGGGGGGGTTTTTTTCCCC",
+    "CCCCCCCTTTTTTTTTTTTTCCGGGGGGGTTTTTTTCCCC",
+    "CCCCCCCTTTTTTTTTTTTTCCCGGGGGCCTTTTTCCCCC",
+    "ICCCCCCTTTTTTTTTTTTTYYYYGGGYYYYTTTYYYYCC",
+    "IIIICCCCTTTTTTTTTTTCCCYYYYYYYYYYYYYYYCCC",
+    "IIIIIIICTTTTTTTTTTTCCCCYYYYYYYYYYYYYCCCC",
+    "IIIIIIIIITTTTTTTTTCCCCCCCYYYYYYYYYYYCCCC",
+    "IIIIIIIIIITTTTTTTCCCCCCCCCYYYYYYYYYCCCCC",
+    "IIIIIIIIIIITTTTTCCCCCCCCCCCCYYYYYYCCCCCC",
+    "IIIIIIIIIIIIIIIIIIICCCCCCCCCCYYYYYCCCCCC",
+    "IIIIIIIIIIIIIIIIIIIIIICCCCCCCCCYYCCCCCCC",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIYYYYYYYYCCCCCCC",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIYYYYYYYCCCCCCCC",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIYYYYYYYCCCCCCCC",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIICCCCCC",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIICCC",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_14_blu_0_0",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_0_1",
+        "color": "cerulean",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_0_2",
+        "color": "terracotta",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_0_3",
+        "color": "cerulean",
+        "quantity": 48
+      },
+      {
+        "id": "level_14_blu_0_4",
+        "color": "indigo",
+        "quantity": 107
+      }
+    ],
+    [
+      {
+        "id": "level_14_blu_1_0",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_1_1",
+        "color": "gold",
+        "quantity": 63
+      },
+      {
+        "id": "level_14_blu_1_2",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_1_3",
+        "color": "terracotta",
+        "quantity": 46
+      },
+      {
+        "id": "level_14_blu_1_4",
+        "color": "indigo",
+        "quantity": 62
+      }
+    ],
+    [
+      {
+        "id": "level_14_blu_2_0",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_2_1",
+        "color": "cerulean",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_2_2",
+        "color": "indigo",
+        "quantity": 99
+      },
+      {
+        "id": "level_14_blu_2_3",
+        "color": "cerulean",
+        "quantity": 82
+      }
+    ],
+    [
+      {
+        "id": "level_14_blu_3_0",
+        "color": "cerulean",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_3_1",
+        "color": "terracotta",
+        "quantity": 107
+      },
+      {
+        "id": "level_14_blu_3_2",
+        "color": "gold",
+        "quantity": 94
+      },
+      {
+        "id": "level_14_blu_3_3",
+        "color": "emerald",
+        "quantity": 36
+      }
+    ]
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "challenge_04_midnight_lighthouse",
+  "level_number": 104,
+  "collection_id": "special_challenges",
+  "title": "Gece Deniz Feneri",
+  "subtitle": "Özel Zorluk · Sadece 2 Yuva",
+  "difficulty": "Özel · 2 Yuva",
+  "level_type": "special_challenge",
+  "artwork_id": "challenge_04_midnight_lighthouse",
+  "coin_reward": 90,
+  "gallery_reward": {
+    "id": "gallery_midnight_lighthouse",
+    "title": "Deniz Feneri Halısı",
+    "description": "Sadece 2 yuvayla çözülen fırtınalı gece feneri."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 2,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": [
+      "two_slots"
+    ]
+  },
+  "color_codes": {
+    "N": "night",
+    "T": "sea",
+    "R": "red",
+    "W": "white",
+    "Y": "beam"
+  },
+  "colors": {
+    "night": {
+      "name": "Fırtına Mavi",
+      "hex": "#1B2A4A",
+      "highlight_hex": "#364F82",
+      "shadow_hex": "#0E172B"
+    },
+    "sea": {
+      "name": "Deniz Yeşil",
+      "hex": "#1D7874",
+      "highlight_hex": "#40A8A3",
+      "shadow_hex": "#0F4D4A"
+    },
+    "red": {
+      "name": "Fener Kırmızı",
+      "hex": "#E63946",
+      "highlight_hex": "#FF707B",
+      "shadow_hex": "#A31B26"
+    },
+    "white": {
+      "name": "Beyaz",
+      "hex": "#FBF9F5",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D4CFC5"
+    },
+    "beam": {
+      "name": "Işık Sarısı",
+      "hex": "#FFE066",
+      "highlight_hex": "#FFF1A8",
+      "shadow_hex": "#CCB035"
+    }
+  },
+  "tapestry_rows": [
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNY",
+    "NNNNNNNNNNNNNNRNNNNNNNNNNNNNNNNNNNNNYYYY",
+    "NNNNNNNNNNNNNRRRNNNNNNNNNNNNNNNNNYYYYYYY",
+    "NNNNNNNNNNNNRRRRRNNNNNNNNNNNNNYYYYYYYYYY",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNYYYYYYYYYYYYYY",
+    "NNNNNNNNNNRRRRRRRRRNNNNYYYYYYYYYYYYYYYYY",
+    "NNNNNNNNNNNNYYYYYNNNYYYYYYYYYYYYYYYYYYYY",
+    "NNNNNNNNNNNNYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "NNNNNNNNNNNNYYYYYNNNYYYYYYYYYYYYYYYYYYYY",
+    "NNNNNNNNNNNNYYYYYNNNNNNYYYYYYYYYYYYYYYYY",
+    "NNNNNNNNNNNWWWWWWWNNNNNNNNYYYYYYYYYYYYYY",
+    "NNNNNNNNNNNWWWWWWWNNNNNNNNNNNNYYYYYYYYYY",
+    "NNNNNNNNNNNWWWWWWWNNNNNNNNNNNNNNNYYYYYYY",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNYYYY",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNNNNY",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNWWWWWWWNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNWWWWWWWNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNWWWWWWWNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNRRRRRRRNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNWWWWWWWNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNWWNWWWWNNNNNNNNNNNNNNNNNNNNNN",
+    "TTTTTTTTTTTWNNNWWWTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTNNNNNWWTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTNNNNNNNTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTNNNNNNNNNNTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTT",
+    "TTTTNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTT",
+    "TTTNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTT",
+    "TTNNNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTT",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTT"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "challenge_04_0_0",
+        "color": "night",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_0_1",
+        "color": "night",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_0_2",
+        "color": "night",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_0_3",
+        "color": "beam",
+        "quantity": 53
+      },
+      {
+        "id": "challenge_04_0_4",
+        "color": "white",
+        "quantity": 21
+      },
+      {
+        "id": "challenge_04_0_5",
+        "color": "red",
+        "quantity": 19
+      },
+      {
+        "id": "challenge_04_0_6",
+        "color": "beam",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "challenge_04_1_0",
+        "color": "sea",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_1_1",
+        "color": "night",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_1_2",
+        "color": "night",
+        "quantity": 87
+      },
+      {
+        "id": "challenge_04_1_3",
+        "color": "night",
+        "quantity": 58
+      },
+      {
+        "id": "challenge_04_1_4",
+        "color": "red",
+        "quantity": 28
+      },
+      {
+        "id": "challenge_04_1_5",
+        "color": "night",
+        "quantity": 55
+      },
+      {
+        "id": "challenge_04_1_6",
+        "color": "night",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "challenge_04_2_0",
+        "color": "sea",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_2_1",
+        "color": "sea",
+        "quantity": 31
+      },
+      {
+        "id": "challenge_04_2_2",
+        "color": "beam",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_2_3",
+        "color": "white",
+        "quantity": 19
+      },
+      {
+        "id": "challenge_04_2_4",
+        "color": "white",
+        "quantity": 21
+      },
+      {
+        "id": "challenge_04_2_5",
+        "color": "red",
+        "quantity": 2
+      },
+      {
+        "id": "challenge_04_2_6",
+        "color": "red",
+        "quantity": 2
+      }
+    ],
+    [
+      {
+        "id": "challenge_04_3_0",
+        "color": "night",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_3_1",
+        "color": "night",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_04_3_2",
+        "color": "night",
+        "quantity": 101
+      },
+      {
+        "id": "challenge_04_3_3",
+        "color": "red",
+        "quantity": 30
+      },
+      {
+        "id": "challenge_04_3_4",
+        "color": "beam",
+        "quantity": 20
+      },
+      {
+        "id": "challenge_04_3_5",
+        "color": "night",
+        "quantity": 8
+      },
+      {
+        "id": "challenge_04_3_6",
+        "color": "night",
+        "quantity": 8
+      }
+    ]
+  ]
+}

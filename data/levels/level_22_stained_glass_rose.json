@@ -1,0 +1,230 @@
+{
+  "id": "level_22_stained_glass_rose",
+  "level_number": 22,
+  "collection_id": "col_world_art",
+  "title": "Vitray Gül Pencere",
+  "subtitle": "Dünya Sanatı · Bölüm 4",
+  "difficulty": "Çok Zor",
+  "level_type": "designed",
+  "artwork_id": "level_22_stained_glass_rose",
+  "coin_reward": 55,
+  "gallery_reward": {
+    "id": "gallery_stained_glass_rose",
+    "title": "Vitray Gül Halısı",
+    "description": "Gotik katedral esintili simetrik renkli vitray."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "D": "lead",
+    "R": "ruby",
+    "B": "sapphire",
+    "Y": "gold",
+    "G": "emerald"
+  },
+  "colors": {
+    "lead": {
+      "name": "Kurşun Siyah",
+      "hex": "#23262E",
+      "highlight_hex": "#464C5C",
+      "shadow_hex": "#101217"
+    },
+    "ruby": {
+      "name": "Yakut",
+      "hex": "#D90429",
+      "highlight_hex": "#FF4D6A",
+      "shadow_hex": "#8F0019"
+    },
+    "sapphire": {
+      "name": "Safir",
+      "hex": "#1D4ED8",
+      "highlight_hex": "#5783FA",
+      "shadow_hex": "#102E85"
+    },
+    "gold": {
+      "name": "Vitray Altın",
+      "hex": "#FFB703",
+      "highlight_hex": "#FFD76B",
+      "shadow_hex": "#C48800"
+    },
+    "emerald": {
+      "name": "Zümrüt",
+      "hex": "#2A9D8F",
+      "highlight_hex": "#5CC9BC",
+      "shadow_hex": "#186B61"
+    }
+  },
+  "tapestry_rows": [
+    "BDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDD",
+    "DDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDB",
+    "DDBDDDBDDDBDDDDDDDDDDDDDDDBDDDBDDDBDDDBD",
+    "DBDDDBDDDBDDDDDDYYYDDGGGDDDDDBDDDBDDDBDD",
+    "BDDDBDDDBDDDDYYYYYYDDGGGGGGDDDDDBDDDBDDD",
+    "DDDBDDDBDDDYYYYYYYYDDGGGGGGGGDDBDDDBDDDB",
+    "DDBDDDBDDDYYYYYYYYYDDGGGGGGGGGDDDDBDDDBD",
+    "DBDDDBDDDYYYYYYYYYDDDDGGGGGGGGGDDDDDDBDD",
+    "BDDDBDDDDDYYYYYDDDDDDDDDDGGGGGDDDDDDBDDD",
+    "DDDBDDDGDDDYYDDDBBBDDRRRDDDGGDDDYDDBDDDB",
+    "DDBDDDGGGDDDDDBBBBBDDRRRRRDDDDDYYYDDDDBD",
+    "DBDDDGGGGGDDDBBBBBBDDRRRRRRDDDYYYYYDDBDD",
+    "BDDDDGGGGGDDDBBBBBBBRRRRRRRDDDYYYYYDDDDD",
+    "DDDDGGGGGDDRRDBBBBBBRRRRRRDBBDDYYYYYDDDB",
+    "DDDDGGGGGDRRRRDBBBBDDRRRRDBBBBDYYYYYDDBD",
+    "DBDDGGGGDDRRRRRDBDDDDDDRDBBBBBDDYYYYDDDD",
+    "BDDGGGGGDRRRRRRRDYYYYYYDBBBBBBBDYYYYYDDD",
+    "DDDGGGGGDRRRRRRDYYYYYYYYDBBBBBBDYYYYYDDB",
+    "DDDGGGGDDRRRRRRDYYYYYYYYDBBBBBBDDYYYYDBD",
+    "DBDDDDDDDDDDRRDDYYYYYYYYDDBBDDDDDDDDDDDD",
+    "BDDDDDDDDDDDBBDDYYYYYYYYDDRRDDDDDDDDDDDD",
+    "DDDYYYYDDBBBBBBDYYYYYYYYDRRRRRRDDGGGGDDB",
+    "DDDYYYYYDBBBBBBDYYYYYYYYDRRRRRRDGGGGGDBD",
+    "DBDYYYYYDBBBBBBBDYYYYYYDRRRRRRRDGGGGGDDD",
+    "BDDDYYYYDDBBBBBDRDDDDDDBDRRRRRDDGGGGDDDD",
+    "DDDDYYYYYDBBBBDRRRRDDBBBBDRRRRDGGGGGDDDB",
+    "DDBDYYYYYDDBBDRRRRRRBBBBBBDRRDDGGGGGDDBD",
+    "DBDDDYYYYYDDDRRRRRRRBBBBBBBDDDGGGGGDDBDD",
+    "BDDDDYYYYYDDDRRRRRRDDBBBBBBDDDGGGGGDBDDD",
+    "DDDBDDYYYDDDDDRRRRRDDBBBBBDDDDDGGGDDDDDB",
+    "DDBDDDDYDDDGGDDDRRRDDBBBDDDYYDDDGDDDDDBD",
+    "DBDDDBDDDDGGGGGDDDDDDDDDDYYYYYDDDDDDDBDD",
+    "BDDDBDDDDGGGGGGGGGDDDDYYYYYYYYYDDDDDBDDD",
+    "DDDBDDDDDDGGGGGGGGGDDYYYYYYYYYDDDDDBDDDB",
+    "DDBDDDBDDDDGGGGGGGGDDYYYYYYYYDDDDDBDDDBD",
+    "DBDDDBDDDBDDDGGGGGGDDYYYYYYDDDDDDBDDDBDD",
+    "BDDDBDDDBDDDDDDDGGGDDYYYDDDDBDDDBDDDBDDD",
+    "DDDBDDDBDDDBDDDDDDDDDDDDDDDBDDDBDDDBDDDB",
+    "DDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBD",
+    "DBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDDDBDD"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_22_sta_0_0",
+        "color": "lead",
+        "quantity": 107
+      },
+      {
+        "id": "level_22_sta_0_1",
+        "color": "gold",
+        "quantity": 90
+      },
+      {
+        "id": "level_22_sta_0_2",
+        "color": "ruby",
+        "quantity": 66
+      },
+      {
+        "id": "level_22_sta_0_3",
+        "color": "ruby",
+        "quantity": 59
+      },
+      {
+        "id": "level_22_sta_0_4",
+        "color": "lead",
+        "quantity": 56
+      },
+      {
+        "id": "level_22_sta_0_5",
+        "color": "emerald",
+        "quantity": 2
+      }
+    ],
+    [
+      {
+        "id": "level_22_sta_1_0",
+        "color": "sapphire",
+        "quantity": 107
+      },
+      {
+        "id": "level_22_sta_1_1",
+        "color": "lead",
+        "quantity": 107
+      },
+      {
+        "id": "level_22_sta_1_2",
+        "color": "sapphire",
+        "quantity": 88
+      },
+      {
+        "id": "level_22_sta_1_3",
+        "color": "lead",
+        "quantity": 70
+      },
+      {
+        "id": "level_22_sta_1_4",
+        "color": "gold",
+        "quantity": 73
+      },
+      {
+        "id": "level_22_sta_1_5",
+        "color": "gold",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "level_22_sta_2_0",
+        "color": "lead",
+        "quantity": 107
+      },
+      {
+        "id": "level_22_sta_2_1",
+        "color": "emerald",
+        "quantity": 107
+      },
+      {
+        "id": "level_22_sta_2_2",
+        "color": "lead",
+        "quantity": 73
+      },
+      {
+        "id": "level_22_sta_2_3",
+        "color": "emerald",
+        "quantity": 59
+      },
+      {
+        "id": "level_22_sta_2_4",
+        "color": "lead",
+        "quantity": 79
+      },
+      {
+        "id": "level_22_sta_2_5",
+        "color": "sapphire",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "level_22_sta_3_0",
+        "color": "lead",
+        "quantity": 107
+      },
+      {
+        "id": "level_22_sta_3_1",
+        "color": "lead",
+        "quantity": 107
+      },
+      {
+        "id": "level_22_sta_3_2",
+        "color": "gold",
+        "quantity": 64
+      },
+      {
+        "id": "level_22_sta_3_3",
+        "color": "sapphire",
+        "quantity": 67
+      },
+      {
+        "id": "level_22_sta_3_4",
+        "color": "ruby",
+        "quantity": 3
+      }
+    ]
+  ]
+}

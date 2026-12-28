@@ -1,0 +1,235 @@
+{
+  "id": "level_09_red_panda",
+  "level_number": 5,
+  "collection_id": "col_cozy_paws",
+  "title": "Kızıl Panda",
+  "subtitle": "Sıcacık Patiler · Bölüm 5",
+  "difficulty": "Orta-Zor",
+  "level_type": "designed",
+  "artwork_id": "level_09_red_panda",
+  "coin_reward": 35,
+  "gallery_reward": {
+    "id": "gallery_red_panda",
+    "title": "Kızıl Panda Halısı",
+    "description": "Bambu ormanında çizgili kuyruklu kızıl panda."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "G": "bamboo",
+    "R": "rust",
+    "C": "cream",
+    "D": "espresso",
+    "A": "amber"
+  },
+  "colors": {
+    "bamboo": {
+      "name": "Bambu Yeşili",
+      "hex": "#40916C",
+      "highlight_hex": "#74C69D",
+      "shadow_hex": "#235940"
+    },
+    "rust": {
+      "name": "Kızıl",
+      "hex": "#D94E28",
+      "highlight_hex": "#F27C5A",
+      "shadow_hex": "#992D11"
+    },
+    "cream": {
+      "name": "Krem",
+      "hex": "#FFF3DC",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#DAC39E"
+    },
+    "espresso": {
+      "name": "Koyu Kahve",
+      "hex": "#3B2314",
+      "highlight_hex": "#63412B",
+      "shadow_hex": "#211108"
+    },
+    "amber": {
+      "name": "Bal Sarısı",
+      "hex": "#F4A261",
+      "highlight_hex": "#FAC596",
+      "shadow_hex": "#BA6F34"
+    }
+  },
+  "tapestry_rows": [
+    "GGAAAGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGCGGGGGGGGGGGGGGGCGGGGGGGAAAGG",
+    "GGAAAGGGGCCCCCGGGGGGGGGGGCCCCCGGGGGAAAGG",
+    "GGAAAGGGCCCCCCCGGGGGGGGGCCCCCCCGGGGAAAGG",
+    "GGDDDGGGCCRRRCCGGGGRGGGGCCRRRCCGGGGAAAGG",
+    "GGAAAGGCCRRRRRRRRRRRRRRRRRRRRRCCGGGAAAGG",
+    "GGAAAGGGCRRRRRRRRRRRRRRRRRRRRRCGGGGAAAGG",
+    "GGAAAGGGCRRRRRRRRRRRRRRRRRRRRRCGGGGDDDGG",
+    "GGAAAGGGGCRRRCCCCRRRRRCCCCRRRCGGGGGAAAGG",
+    "GGAAAGGGGGRRRCCCCRRRRRCCCCRRRGGGGGGAAAGG",
+    "GGAAAGGGGRRRRRRRRRRRRRRRRRRRRRGGGGGAAAGG",
+    "GGAAAGGGGRRRRRDDRRRRRRRDDRRRRRGGGGGAAAGG",
+    "GGAAAGGGGRRRRRDDRRRCRRRDDRRRRRGGGGGAAAGG",
+    "GGAAAGGGGRRCCCRRCCDDDCCRRCCCRRGGGGGAAAGG",
+    "GGDDDGGGGRCCCCCCCCDDDCCCCCCCCRGGGGGAAAGG",
+    "GGAAAGGGGCCCCCCCCCDDDCCCCCCCCCGGGGGAAAGG",
+    "GGAAAGGGGGCCCCCCCCCCCCCCCCCCCGGGGGGAAAGG",
+    "GGAAAGGGGGGCCCRRCCCCCCCRRCCCGGGGGGGDDDGG",
+    "GGAAAGGGGGGGGRRRRRRCRRRRRRGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGGGGRRRRRRRRRRRGGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGGGRRRRRRRRRRRRRGGGGGGGGGAAAGG",
+    "GGAAAGGGGGGGRRRRRRRRRRRRRRRGGGGGGGGAAAGG",
+    "GGAAAGGGGGGRRRRRRRRRRRRRRRRRGGGGGGGAAAGG",
+    "GGAAAGGGGGGRRRRRRRRRRRRRRRRRAARRRGGAAAGG",
+    "GGDDDGGGGGRRRRRRRDDDDDRRRRRRRARRDDDAAAGG",
+    "GGAAAGGGGGRRRRRDDDDDDDDDRRRRRARRDDDRAAGG",
+    "GGAAAGGGGGRRRRDDDDDDDDDDDRRRRARRDDDRAAGG",
+    "GGAAAGGGGGRRRDDDDDDDDDDDDDRRRARRDDDRRDGG",
+    "GGAAAGGGGGRRRDDDDDDDDDDDDDRRRARRDDDRAAGG",
+    "GGAAAGGGGGGRRDDDDDDDDDDDDDRRAARRDDDRAAGG",
+    "GGAAAGGGGGGRRDDDDDDDDDDDDDRRAARRDDDAAAGG",
+    "GGAAAGGGGGGGDDDDDDDDDDDDDDDAAARRRGGAAAGG",
+    "GGAAAGGGGGDDDDDDDDDDDDDDDDDDDGGGGGGAAAGG",
+    "GGAAAGGGGGDDDDDDDDDDDDDDDDDDDGGGGGGAAAGG",
+    "GGAAAGGGGGDDDDDDDDDDDDDDDDDDDGGGGGGAAAGG",
+    "GGAAAGGGGGGGDDDGGGGGGGGGDDDGGGGGGGGAAAGG"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_09_red_0_0",
+        "color": "bamboo",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_0_1",
+        "color": "bamboo",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_0_2",
+        "color": "bamboo",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_0_3",
+        "color": "amber",
+        "quantity": 85
+      },
+      {
+        "id": "level_09_red_0_4",
+        "color": "cream",
+        "quantity": 27
+      },
+      {
+        "id": "level_09_red_0_5",
+        "color": "bamboo",
+        "quantity": 12
+      }
+    ],
+    [
+      {
+        "id": "level_09_red_1_0",
+        "color": "espresso",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_1_1",
+        "color": "rust",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_1_2",
+        "color": "bamboo",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_1_3",
+        "color": "espresso",
+        "quantity": 33
+      },
+      {
+        "id": "level_09_red_1_4",
+        "color": "rust",
+        "quantity": 20
+      },
+      {
+        "id": "level_09_red_1_5",
+        "color": "cream",
+        "quantity": 4
+      }
+    ],
+    [
+      {
+        "id": "level_09_red_2_0",
+        "color": "espresso",
+        "quantity": 69
+      },
+      {
+        "id": "level_09_red_2_1",
+        "color": "bamboo",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_2_2",
+        "color": "rust",
+        "quantity": 62
+      },
+      {
+        "id": "level_09_red_2_3",
+        "color": "amber",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_2_4",
+        "color": "bamboo",
+        "quantity": 75
+      },
+      {
+        "id": "level_09_red_2_5",
+        "color": "rust",
+        "quantity": 3
+      }
+    ],
+    [
+      {
+        "id": "level_09_red_3_0",
+        "color": "rust",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_3_1",
+        "color": "cream",
+        "quantity": 107
+      },
+      {
+        "id": "level_09_red_3_2",
+        "color": "bamboo",
+        "quantity": 70
+      },
+      {
+        "id": "level_09_red_3_3",
+        "color": "amber",
+        "quantity": 40
+      },
+      {
+        "id": "level_09_red_3_4",
+        "color": "rust",
+        "quantity": 24
+      },
+      {
+        "id": "level_09_red_3_5",
+        "color": "bamboo",
+        "quantity": 6
+      }
+    ]
+  ]
+}

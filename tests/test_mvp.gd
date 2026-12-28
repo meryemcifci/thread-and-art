@@ -52,6 +52,17 @@ func _test_all_levels_solvability() -> void:
 			i + 1, String(lvl.get("title", "")), int(v.get("sample_solution_steps", 0))
 		])
 
+	var challenges := lm.get_special_challenges()
+	_assert(challenges.size() >= 5, "Manifest includes %d special challenges" % challenges.size())
+	for ch_entry in challenges:
+		var cid := String(ch_entry.get("id", ""))
+		var ch := lm.load_level_by_id(cid)
+		_assert(lm.is_special_challenge(ch), "Special challenge '%s' loads via load_level_by_id" % cid)
+		var vc := PuzzleSolver.validate_level_solvability(ch)
+		_assert(bool(vc.get("solvable", false)), "Special Challenge (%s) passes solvability check (spools=%d)" % [
+			String(ch.get("title", "")), int(vc.get("sample_solution_steps", 0))
+		])
+
 
 func _test_spool_merge_coins_and_quests(save_path: String) -> void:
 	var sm := StorageManager.new()

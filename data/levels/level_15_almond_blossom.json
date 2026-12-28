@@ -1,0 +1,225 @@
+{
+  "id": "level_15_almond_blossom",
+  "level_number": 15,
+  "collection_id": "col_vangogh",
+  "title": "Badem Çiçekleri",
+  "subtitle": "Van Gogh & Doğa · Bölüm 3",
+  "difficulty": "Zor",
+  "level_type": "designed",
+  "artwork_id": "level_15_almond_blossom",
+  "coin_reward": 45,
+  "gallery_reward": {
+    "id": "gallery_almond_blossom",
+    "title": "Badem Çiçekleri Halısı",
+    "description": "Turkuaz gökyüzünde açan badem dalları."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "T": "turquoise",
+    "B": "branch",
+    "W": "blossom",
+    "P": "blush",
+    "Y": "pollen"
+  },
+  "colors": {
+    "turquoise": {
+      "name": "Turkuaz",
+      "hex": "#2A9D8F",
+      "highlight_hex": "#5EC9BC",
+      "shadow_hex": "#196B61"
+    },
+    "branch": {
+      "name": "Dal Kahve",
+      "hex": "#5C3A21",
+      "highlight_hex": "#8A5E3C",
+      "shadow_hex": "#382110"
+    },
+    "blossom": {
+      "name": "Çiçek Beyazı",
+      "hex": "#FFF9F0",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#DFD2BE"
+    },
+    "blush": {
+      "name": "Bahar Pembe",
+      "hex": "#F4A6B8",
+      "highlight_hex": "#FFC7D4",
+      "shadow_hex": "#C47285"
+    },
+    "pollen": {
+      "name": "Polen Sarı",
+      "hex": "#F6C945",
+      "highlight_hex": "#FFE285",
+      "shadow_hex": "#C2951B"
+    }
+  },
+  "tapestry_rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTPPPTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTPPPTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTWWPYPWWTTTTTTTTTTTTT",
+    "TTTTTTTTPPPTTTTTTTTTWWYYYWWTTTTTTTTTTTTT",
+    "TTTTTTTBPPPTTTTTTTTTWWWYWWWTTTTTTTTTTTTT",
+    "TTTTTTWWPYPWWTTTTTTTTBWWWTTTTTPPPTTTTBTT",
+    "TTTTTTWWYYYWWTTTTTTTBBWWWTTTTTPPPTTBBBBT",
+    "TTTTTTWWWYWWWTTTTTTTBBTTTTTTWWPYPWWBBBTT",
+    "TTTTTTTTWWWTTTTPPPTTBBTTTTTTWWYYYWWBBTTT",
+    "TTTTTTTTWWWTTTTPPPTTBBTTTTPPPWWYWWWTTTTT",
+    "TTTTTTTTTBBTTWWPYPWWBTTTTTPPPBWWWTTTTTTT",
+    "TTTTTTTTTBBTTWWYYYWWBTTTWWPYPWWWWTTTTTTT",
+    "TTTTTTTTTBBTTWWWYWWWBTTTWWYYYWWTTTTTTTTT",
+    "TTTTTTTTTBBBTTTWWWTBBTTTWWWYWWWTTPPPTTTT",
+    "TTTTTTTTTTBBTTTWWWTBTTBBBBWWWTTTTPPPTTTT",
+    "TTTTTTPPPTBBTTTTTTBBTBBBBTWWWTTWWPYPWWTT",
+    "TTTTTTPPPTBBTTTTTTBBBBBBBTTTTTTWWYYYWWTT",
+    "TTTTWWPYPWWBTTTTTBBBBBTTBBBTTTTWWWYWWWTT",
+    "TTTTWWYYYWWBBTTTBBBBBTTTTBBBPPPTTWWWTTTT",
+    "TTTTWWWYWWWBBTTBBBBBTTTTTTBBPPPTTWWWTTTT",
+    "TTTTTTWWWTTBBBBBBBTTTTTTTTWWPYPWWTTTTTTT",
+    "TTTTTTWWWTTBBBBBBTTTPPPTTTWWYYYWWTTTTTTT",
+    "TTTTTTTTTTTBBPPPTTTTPPPTTTWWWYWWWTTTTTTT",
+    "TTTTTTTTTTBBBPPPTTWWPYPWWTTTWWWTBBBTTTTT",
+    "TTTTTTTTBBBWWPYPWWWWYYYWWTTTWWWTTBBBTTTT",
+    "TTTTTTTBBBBWWYYYWWWWWYWWWTTTTTTTTTBTTTTT",
+    "TTTTTTBBBBBWWWYWWWTTWWWTTTTTTTTTTTTTTTTT",
+    "TTTTBBBBBTTTTWWWTTTTWWWTTTTTTTTTTTTTTTTT",
+    "TTTBBBBBTTTTTWWWTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTBBBBBTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TBBBBBTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "BBBBTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "BBBTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "BBTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_15_alm_0_0",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_0_1",
+        "color": "blossom",
+        "quantity": 102
+      },
+      {
+        "id": "level_15_alm_0_2",
+        "color": "blush",
+        "quantity": 45
+      },
+      {
+        "id": "level_15_alm_0_3",
+        "color": "blossom",
+        "quantity": 79
+      },
+      {
+        "id": "level_15_alm_0_4",
+        "color": "turquoise",
+        "quantity": 103
+      },
+      {
+        "id": "level_15_alm_0_5",
+        "color": "pollen",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "level_15_alm_1_0",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_1_1",
+        "color": "branch",
+        "quantity": 74
+      },
+      {
+        "id": "level_15_alm_1_2",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_1_3",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_1_4",
+        "color": "branch",
+        "quantity": 15
+      },
+      {
+        "id": "level_15_alm_1_5",
+        "color": "blush",
+        "quantity": 3
+      }
+    ],
+    [
+      {
+        "id": "level_15_alm_2_0",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_2_1",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_2_2",
+        "color": "branch",
+        "quantity": 64
+      },
+      {
+        "id": "level_15_alm_2_3",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_2_4",
+        "color": "blossom",
+        "quantity": 17
+      }
+    ],
+    [
+      {
+        "id": "level_15_alm_3_0",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_3_1",
+        "color": "pollen",
+        "quantity": 49
+      },
+      {
+        "id": "level_15_alm_3_2",
+        "color": "turquoise",
+        "quantity": 107
+      },
+      {
+        "id": "level_15_alm_3_3",
+        "color": "blush",
+        "quantity": 32
+      },
+      {
+        "id": "level_15_alm_3_4",
+        "color": "turquoise",
+        "quantity": 53
+      }
+    ]
+  ]
+}

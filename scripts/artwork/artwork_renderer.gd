@@ -1,18 +1,18 @@
 class_name ArtworkRenderer
 extends Control
 
-## High-performance 60 FPS 2D knitted tapestry renderer.
-## Pre-bakes plush 3D yarn loop tiles + woven Aida linen into ONE single GPU atlas texture,
-## so all 1,600 stitches (40x40) render in a SINGLE batched draw call while keeping smooth
-## per-column downward sliding animation, thick wooden dowel, and braided hanging cords.
+## High-performance 60 FPS Juicy 3D Toy-Like Knitted Tapestry Renderer.
+## Pre-bakes plump, beveled 3D yarn-bead cushions + recessed grid sockets into ONE
+## single GPU atlas texture, framed inside a thick glossy 3D rounded toy wood frame
+## with bright white specular highlights and soft drop shadow.
 
-const WOOD_HIGHLIGHT := Color("#F7E2BC")
-const WOOD_LIGHT := Color("#E2B982")
-const WOOD_MID := Color("#B88148")
-const WOOD_SHADOW := Color("#7D4E24")
-const WOOD_OUTLINE := Color("#543114")
-const CANVAS_BG := Color("#F6EAD4")
-const TILE_PX := 20
+const WOOD_HIGHLIGHT := Color("#FFF3D6")
+const WOOD_LIGHT := Color("#F7BA68")
+const WOOD_MID := Color("#E08E38")
+const WOOD_SHADOW := Color("#9E5314")
+const WOOD_OUTLINE := Color("#6E3306")
+const CANVAS_BG := Color("#F2F8FF")
+const TILE_PX := 24
 
 var color_palette: Dictionary = {}
 var grid: Array = []
@@ -26,7 +26,7 @@ var _cell_size: float = 16.0
 var _col_slide_offset: Array[float] = []
 
 var _atlas_tex: ImageTexture
-var _atlas_regions: Dictionary = {} # color_id (or "__linen__") -> Rect2
+var _atlas_regions: Dictionary = {}
 var _atlas_dirty: bool = true
 
 
@@ -97,9 +97,9 @@ func get_cell_global_center(row: int, col: int) -> Vector2:
 func _compute_layout() -> void:
 	if grid_w <= 0 or grid_h <= 0:
 		return
-	var pad_x := 8.0 if compact_frame else 58.0
-	var pad_top := 8.0 if compact_frame else 44.0
-	var pad_bot := 8.0 if compact_frame else 22.0
+	var pad_x := 8.0 if compact_frame else 36.0
+	var pad_top := 8.0 if compact_frame else 28.0
+	var pad_bot := 8.0 if compact_frame else 24.0
 	var avail_w := maxf(24.0, size.x - pad_x * 2.0)
 	var avail_h := maxf(24.0, size.y - pad_top - pad_bot)
 	_cell_size = maxf(2.0, floorf(minf(avail_w / float(grid_w), avail_h / float(grid_h))))
@@ -117,16 +117,16 @@ func _get_palette(color_id: String) -> Dictionary:
 	var dark := Color.html(String(info.get("shadow_hex", "#CC6D14")))
 	if grayscale_preview:
 		var lum := base.r * 0.299 + base.g * 0.587 + base.b * 0.114
-		var g := lerpf(0.35, 0.78, lum)
+		var g := lerpf(0.38, 0.80, lum)
 		base = Color(g, g, g, 0.88)
-		light = Color(minf(1.0, g + 0.12), minf(1.0, g + 0.12), minf(1.0, g + 0.12), 0.88)
-		dark = Color(maxf(0.15, g - 0.14), maxf(0.15, g - 0.14), maxf(0.15, g - 0.14), 0.88)
+		light = Color(minf(1.0, g + 0.14), minf(1.0, g + 0.14), minf(1.0, g + 0.14), 0.88)
+		dark = Color(maxf(0.18, g - 0.14), maxf(0.18, g - 0.14), maxf(0.18, g - 0.14), 0.88)
 	return {
 		"base": base,
-		"light": light,
+		"light": light.lightened(0.18),
 		"dark": dark,
 		"deep": dark.darkened(0.32),
-		"fuzz": light.lightened(0.24)
+		"spec": Color.WHITE
 	}
 
 
@@ -143,79 +143,80 @@ func _ensure_atlas() -> void:
 	var atlas_w := keys.size() * TILE_PX
 	var img := Image.create(atlas_w, TILE_PX, false, Image.FORMAT_RGBA8)
 
-	# Tile 0: Woven Aida linen backing cell
-	_bake_linen_tile(img, 0)
+	_bake_socket_tile(img, 0)
 	_atlas_regions["__linen__"] = Rect2(0, 0, TILE_PX, TILE_PX)
 
-	# Tiles 1..N: Soft plush 3D rounded yarn loops per color
 	for i in range(1, keys.size()):
 		var cid := keys[i]
 		var pal := _get_palette(cid)
 		var ox := i * TILE_PX
-		_bake_plush_yarn_tile(img, ox, pal)
+		_bake_beveled_3d_bead_tile(img, ox, pal)
 		_atlas_regions[cid] = Rect2(ox, 0, TILE_PX, TILE_PX)
 
 	_atlas_tex = ImageTexture.create_from_image(img)
 
 
-func _bake_linen_tile(img: Image, ox: int) -> void:
-	var bg := CANVAS_BG
-	var light := Color("#FFF9EE")
-	var dark := Color("#E2D0B3")
-	var hole := Color("#C9B290")
+func _bake_socket_tile(img: Image, ox: int) -> void:
+	## Soft recessed pastel canvas socket shown where stitches have been unraveled.
+	var bg := Color("#EAF4FF")
+	var edge := Color("#D3E6FA")
+	var dot := Color("#C2DAF5")
 	for y in range(TILE_PX):
 		for x in range(TILE_PX):
 			var c := bg
-			if y == 9 or y == 10:
-				c = light
-			elif x == 9 or x == 10:
-				c = dark
-			if (x <= 2 and y <= 2) or (x >= TILE_PX - 2 and y >= TILE_PX - 2):
-				c = hole
+			if x == 0 or y == 0:
+				c = edge
+			elif absf(float(x) - 11.5) < 2.2 and absf(float(y) - 11.5) < 2.2:
+				c = dot
 			img.set_pixel(ox + x, y, c)
 
 
-func _bake_plush_yarn_tile(img: Image, ox: int, pal: Dictionary) -> void:
+func _bake_beveled_3d_bead_tile(img: Image, ox: int, pal: Dictionary) -> void:
+	## Plump beveled 3D toy yarn/bead cushion with inner top-left glossy highlight
+	## and warm bottom-right 3D drop shadow!
 	var deep: Color = pal["deep"]
 	var dark: Color = pal["dark"]
 	var base: Color = pal["base"]
 	var light: Color = pal["light"]
-	var fuzz: Color = pal["fuzz"]
+	var spec: Color = pal["spec"]
 
 	var inv := 1.0 / float(TILE_PX)
-	# Twin plump rounded 3D yarn lobes + lower rounded knit tuck
-	var l_c := Vector2(0.30, 0.36)
-	var r_c := Vector2(0.70, 0.36)
-	var b_c := Vector2(0.50, 0.72)
-
 	for y in range(TILE_PX):
 		var ny := (float(y) + 0.5) * inv
 		for x in range(TILE_PX):
 			var nx := (float(x) + 0.5) * inv
-			var p := Vector2(nx, ny)
-			var dl := p.distance_to(l_c) / 0.33
-			var dr := p.distance_to(r_c) / 0.33
-			var db := p.distance_to(b_c) / 0.28
-			var d := minf(minf(dl, dr), db)
+			# Rounded squircle distance from center (0.5, 0.5)
+			var dx := absf(nx - 0.5) * 2.0
+			var dy := absf(ny - 0.5) * 2.0
+			var sq_d := pow(pow(dx, 3.4) + pow(dy, 3.4), 1.0 / 3.4)
 
 			var col := deep
-			if d < 1.0:
-				# Smooth 3D spherical lighting across the plump yarn loop
-				var shade := 1.0 - d * d
-				if shade > 0.62:
-					col = base.lerp(light, clampf((shade - 0.62) / 0.38, 0.0, 1.0))
-				elif shade > 0.24:
-					col = dark.lerp(base, (shade - 0.24) / 0.38)
+			if sq_d < 0.96:
+				# 3D directional dome shading (light from top-left)
+				var dome := clampf(1.0 - sq_d * sq_d * 0.72, 0.0, 1.0)
+				var dir_light := clampf((1.0 - nx) * 0.55 + (1.0 - ny) * 0.65, 0.0, 1.0)
+				var lum := dome * 0.58 + dir_light * 0.42
+				if lum > 0.68:
+					col = base.lerp(light, clampf((lum - 0.68) / 0.32, 0.0, 1.0))
+				elif lum > 0.34:
+					col = dark.lerp(base, (lum - 0.34) / 0.34)
 				else:
-					col = deep.lerp(dark, shade / 0.24)
-				# Extra upper-left soft wool specular catchlight on each lobe
-				if p.distance_to(l_c + Vector2(-0.07, -0.09)) < 0.13:
-					col = col.lerp(fuzz, 0.55)
-				elif p.distance_to(r_c + Vector2(-0.05, -0.09)) < 0.11:
-					col = col.lerp(fuzz, 0.42)
-				# Subtle center stitch crease between left & right yarn puffs
-				if absf(nx - 0.50) < 0.055 and ny < 0.58:
-					col = col.lerp(deep, 0.45)
+					col = deep.lerp(dark, lum / 0.34)
+
+				# Subtle woven knit diagonal V-groove in center for yarn identity
+				var v_dist := absf((ny - 0.24) - absf(nx - 0.5) * 1.15)
+				if v_dist < 0.08 and sq_d < 0.76:
+					col = col.lerp(dark, 0.24)
+
+				# Crisp glossy white toy specular highlight in upper-left corner!
+				var hl_d := Vector2(nx - 0.30, ny - 0.27).length()
+				if hl_d < 0.16:
+					var st := clampf(1.0 - hl_d / 0.16, 0.0, 1.0)
+					col = col.lerp(spec, st * 0.68)
+
+				# Bottom-right inner bevel rim shadow
+				if sq_d > 0.80 and (nx > 0.45 or ny > 0.45):
+					col = col.lerp(deep, 0.42)
 			img.set_pixel(ox + x, y, col)
 
 
@@ -225,22 +226,18 @@ func _draw() -> void:
 	_compute_layout()
 	_ensure_atlas()
 
-	var hem := 0.0 if compact_frame else 16.0
-	var canvas_rect := Rect2(
-		_grid_rect.position - Vector2(hem, hem * 0.75),
-		_grid_rect.size + Vector2(hem * 2.0, hem * 1.5)
+	var pad := 0.0 if compact_frame else 20.0
+	var frame_rect := Rect2(
+		_grid_rect.position - Vector2(pad, pad),
+		_grid_rect.size + Vector2(pad * 2.0, pad * 2.0)
 	)
 
-	# Soft drop shadow beneath hanging fabric canvas
-	draw_rect(Rect2(canvas_rect.position + Vector2(6.0, 9.0), canvas_rect.size), Color(0.30, 0.20, 0.10, 0.15), true)
-
-	# Cream woven linen canvas backing with stitched outer hem
-	draw_rect(canvas_rect, CANVAS_BG, true)
 	if not compact_frame:
-		draw_rect(canvas_rect, Color("#C4A982"), false, 2.8)
-		CraftUI.draw_dashed_rounded_rect(self, Rect2(canvas_rect.position + Vector2(6, 6), canvas_rect.size - Vector2(12, 12)), 6.0, Color("#B8986E"), 1.9)
+		_draw_glossy_3d_toy_frame(frame_rect)
+	else:
+		draw_rect(_grid_rect, CANVAS_BG, true)
 
-	# Single-atlas batched draw for ALL 1,600 stitches + empty woven linen cells!
+	# Single-atlas batched draw for ALL 1,600 plump 3D beveled stitches!
 	var linen_reg: Rect2 = _atlas_regions["__linen__"]
 	var cs_vec := Vector2(_cell_size, _cell_size)
 	var min_y := _grid_rect.position.y
@@ -262,63 +259,38 @@ func _draw() -> void:
 				var reg: Rect2 = _atlas_regions.get(cid, linen_reg)
 				draw_texture_rect_region(_atlas_tex, Rect2(Vector2(x, y), cs_vec), reg)
 
-	# Subtle top shadow cast by the wooden hanging dowel
-	draw_rect(Rect2(canvas_rect.position, Vector2(canvas_rect.size.x, 8.0)), Color(0.28, 0.18, 0.08, 0.14), true)
-
+	# Crisp inner recessed shadow along top of artwork cavity
 	if not compact_frame:
-		_draw_wooden_dowel_and_cords(canvas_rect)
+		draw_rect(Rect2(_grid_rect.position, Vector2(_grid_rect.size.x, 6.0)), Color(0.18, 0.24, 0.36, 0.16), true)
+		draw_rect(_grid_rect, Color("#9E5314"), false, 3.0)
 
 
-func _draw_wooden_dowel_and_cords(canvas_rect: Rect2) -> void:
-	var rod_h := 26.0
-	var overhang := 46.0
-	var rod_x := canvas_rect.position.x - overhang
-	var rod_w := canvas_rect.size.x + overhang * 2.0
-	var rod_y := canvas_rect.position.y - rod_h - 8.0
-	var rod_rect := Rect2(Vector2(rod_x, rod_y), Vector2(rod_w, rod_h))
+func _draw_glossy_3d_toy_frame(frame_rect: Rect2) -> void:
+	## Thick, glossy, rounded-corner 3D toy wood/caramel frame with specular white highlights
+	## and soft bottom drop shadow.
+	var outer := StyleBoxFlat.new()
+	outer.bg_color = WOOD_MID
+	outer.border_color = WOOD_OUTLINE
+	outer.set_border_width_all(4)
+	outer.border_width_bottom = 12
+	outer.set_corner_radius_all(32)
+	outer.shadow_color = Color(0.12, 0.22, 0.40, 0.28)
+	outer.shadow_size = 16
+	outer.shadow_offset = Vector2(0, 8)
+	outer.draw(get_canvas_item(), frame_rect)
 
-	for side: float in [-1.0, 1.0]:
-		var cord_x := (rod_x + 22.0) if side < 0.0 else (rod_rect.end.x - 22.0)
-		var cord_top := rod_y + rod_h - 4.0
-		var cord_len := minf(148.0, canvas_rect.size.y * 0.42)
-		var sway := side * 12.0
-		var pts := PackedVector2Array()
-		for i in range(8):
-			var t := float(i) / 7.0
-			pts.append(Vector2(cord_x + sin(t * PI * 1.4) * sway * 0.45 + side * t * 6.0, cord_top + t * cord_len))
-		draw_polyline(pts, Color("#7A522E"), 7.0, true)
-		draw_polyline(pts, Color("#D6B180"), 4.2, true)
-		var tip := pts[pts.size() - 1]
-		draw_circle(tip, 5.5, Color("#8F5D32"))
-		for j in range(-2, 3):
-			draw_line(tip + Vector2(0, 3), tip + Vector2(float(j) * 3.8, 22.0), Color("#C99E67"), 2.6, true)
+	# Inner bright caramel bevel band
+	var bevel := StyleBoxFlat.new()
+	bevel.bg_color = WOOD_LIGHT
+	bevel.set_corner_radius_all(26)
+	bevel.draw(get_canvas_item(), Rect2(frame_rect.position + Vector2(6, 5), frame_rect.size - Vector2(12, 18)))
 
-	draw_rect(Rect2(rod_rect.position + Vector2(3, 6), rod_rect.size), Color(0.24, 0.14, 0.06, 0.22), true)
-	var dowel_s := StyleBoxFlat.new()
-	dowel_s.bg_color = WOOD_MID
-	dowel_s.border_color = WOOD_OUTLINE
-	dowel_s.set_border_width_all(3)
-	dowel_s.set_corner_radius_all(12)
-	dowel_s.draw(get_canvas_item(), rod_rect)
+	# Glossy white specular highlight streak along top edge & left edge
+	var top_shine := StyleBoxFlat.new()
+	top_shine.bg_color = Color(1.0, 0.98, 0.92, 0.58)
+	top_shine.set_corner_radius_all(10)
+	top_shine.draw(get_canvas_item(), Rect2(frame_rect.position + Vector2(24, 7), Vector2(frame_rect.size.x - 48, 7.0)))
+	draw_rect(Rect2(frame_rect.position + Vector2(8, 28), Vector2(5.0, frame_rect.size.y - 68)), Color(1.0, 0.97, 0.90, 0.36), true)
 
-	draw_rect(Rect2(rod_rect.position + Vector2(8, 3), Vector2(rod_rect.size.x - 16, 7.0)), WOOD_LIGHT, true)
-	draw_rect(Rect2(rod_rect.position + Vector2(12, 4), Vector2(rod_rect.size.x - 24, 3.0)), WOOD_HIGHLIGHT, true)
-	draw_rect(Rect2(rod_rect.position + Vector2(8, rod_h - 7.0), Vector2(rod_rect.size.x - 16, 5.0)), WOOD_SHADOW, true)
-	CraftUI.draw_wood_grain(self, Rect2(rod_rect.position + Vector2(14, 6), Vector2(rod_rect.size.x - 28, rod_h - 12)), Color(0.38, 0.21, 0.09, 0.26), Color(1.0, 0.90, 0.72, 0.20))
-
-	for kx: float in [rod_rect.position.x - 2.0, rod_rect.end.x + 2.0]:
-		var kc := Vector2(kx, rod_y + rod_h * 0.5)
-		draw_circle(kc + Vector2(2, 4), 16.0, Color(0.24, 0.14, 0.06, 0.22))
-		draw_circle(kc, 16.0, WOOD_MID)
-		draw_circle(kc + Vector2(-4.0, -4.0), 7.0, WOOD_HIGHLIGHT)
-		draw_arc(kc, 16.0, 0.0, TAU, 20, WOOD_OUTLINE, 2.8, true)
-
-	for gx: float in [canvas_rect.position.x + 30.0, canvas_rect.end.x - 30.0]:
-		var grommet := Vector2(gx, canvas_rect.position.y + 18.0)
-		draw_line(Vector2(gx - 4.0, rod_y - 2.0), grommet + Vector2(-2.0, -4.0), Color("#7A522E"), 7.5, true)
-		draw_line(Vector2(gx - 4.0, rod_y - 2.0), grommet + Vector2(-2.0, -4.0), Color("#DEC092"), 4.0, true)
-		draw_line(Vector2(gx + 4.0, rod_y - 2.0), grommet + Vector2(2.0, -4.0), Color("#7A522E"), 7.5, true)
-		draw_line(Vector2(gx + 4.0, rod_y - 2.0), grommet + Vector2(2.0, -4.0), Color("#DEC092"), 4.0, true)
-		draw_circle(grommet, 9.5, Color("#8D96A0"))
-		draw_arc(grommet, 9.5, 0.0, TAU, 16, Color("#4A525A"), 2.2, true)
-		draw_circle(grommet, 4.5, Color("#5D422A"))
+	# Recessed pastel canvas well behind the knitted grid
+	draw_rect(_grid_rect, CANVAS_BG, true)

@@ -1,0 +1,235 @@
+{
+  "id": "level_16_cafe_terrace",
+  "level_number": 16,
+  "collection_id": "col_vangogh",
+  "title": "Gece Kafe Terası",
+  "subtitle": "Van Gogh & Doğa · Bölüm 4",
+  "difficulty": "Çok Zor",
+  "level_type": "designed",
+  "artwork_id": "level_16_cafe_terrace",
+  "coin_reward": 50,
+  "gallery_reward": {
+    "id": "gallery_cafe_terrace",
+    "title": "Gece Kafe Terası Halısı",
+    "description": "Yıldızlı gece altında sıcak ışıklı kafe terası."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "N": "night",
+    "B": "blue",
+    "Y": "lamp",
+    "O": "amber",
+    "V": "cobble"
+  },
+  "colors": {
+    "night": {
+      "name": "Gece Lacivert",
+      "hex": "#1B2A4A",
+      "highlight_hex": "#364F82",
+      "shadow_hex": "#0E172B"
+    },
+    "blue": {
+      "name": "Gece Mavi",
+      "hex": "#325A96",
+      "highlight_hex": "#5D87C7",
+      "shadow_hex": "#1E3A66"
+    },
+    "lamp": {
+      "name": "Lamba Sarısı",
+      "hex": "#FFD23F",
+      "highlight_hex": "#FFE88A",
+      "shadow_hex": "#CCA019"
+    },
+    "amber": {
+      "name": "Sıcak Kehribar",
+      "hex": "#E07A22",
+      "highlight_hex": "#F7A559",
+      "shadow_hex": "#A34F0B"
+    },
+    "cobble": {
+      "name": "Kaldırım Mor",
+      "hex": "#5E548E",
+      "highlight_hex": "#8C81BF",
+      "shadow_hex": "#3B3361"
+    }
+  },
+  "tapestry_rows": [
+    "OOOOOOOOOOOOOOOOOOBBBBBBBBBBBBBBBBBBBBBB",
+    "OOOOOOOOOOOOOOOOOOBBBBBBBBBBBBBBBBBBBBBB",
+    "OOOOOOOOOOOOOOOOOOBBBBBBBBBBBBBBBBBBBBBB",
+    "OOOONNNNNOONNNNNOOBBBBBBYBBBBBBBBBBBBBBB",
+    "OOOONNNNNOONNNNNOOBBBBBYYYBBBBBBBBBBBBBB",
+    "OOOONNNNNOONNNNNOOBBBBBBYBBBBBBBBYBBBBBB",
+    "OOOONNNNNOONNNNNOOBBBBBBBBBBBBBBYYYBBBBB",
+    "OOOONNNNNOONNNNNOOBBBBBBBBBBBBBBBYBBBBBB",
+    "OOOONNNNNOONNNNNOOBBBBBBBBBBBBBBBBBBBBBB",
+    "OOOONNNNNOONNNNNOOBBBBBBBBBBBBBBBBBBBBBB",
+    "OOOOOOOOOOOOOOOOOOBBBBBBBBBBBBBBBBBBBBBB",
+    "OOOOOOOOOOOOOOOOOOBBBBBBBBBBYBBBBBBBBBBB",
+    "YYYYYYYYYYYYYYYYYYYYYYYBBBBYYYBBBBBBBBBB",
+    "YYYYYYYYYYYYYYYYYYYYYYYBBBBBYBBBBBBBBBBB",
+    "YYYYYYYYYYYYYYYYYYYYYYYBBBBBBNNNNNNNNNNN",
+    "YYYYYYYYYYYYYYYYYYYYYYYBBBBBBNNNNNNNNNNN",
+    "YYYYYYYYYYYYYYYYYYYYYYYYBBBBBNNNNNNNNNNN",
+    "OOOYYYYYYYYYYYYYYYYYBBYBBBBBBNNNNNNNNNNN",
+    "OOOYYYYYYYYYYYYYYYYYBBBBBBBBBNNNOOOONNNN",
+    "OOOYYYYYYYYYYYYYYYYYBBBBBBBBBNNNOOOONNNN",
+    "OOOYYYYYYYYYYYYYYYYYBBBBBBBBBNNNOOOONNNN",
+    "OOOYYYYYYYYYYYYYYYYYNNNNNNNNNNNNOOOONNNN",
+    "OOOYYYNNNNYYYNNNNYYYNNNNNNNNNNNNOOOONNNN",
+    "OOOYYYNNNNYYYNNNNYYYNNNNNNNNNNNNNNNNNNNN",
+    "OOOYYYNNNNYYYNNNNYYYNNNNNNNNNNNNNNNNNNNN",
+    "OOOYYYNNNNYYYNNNNYYYNNNNNNNNNNNNNNNNNNNN",
+    "OOOYYYNNNNYYYNNNNYYYNNNNNNNNNNNNNNNNNNNN",
+    "YYYYYYYYYYYYYYYYYYYYYYYYBBBBBBBBBBBBBBBB",
+    "VVYYYYYYYYYYYYYYYYYYYYYYVVBBBBBBBBBBBBBB",
+    "VVOYYYYYOYYYYYOYYYYYOYYVVVOBBBBBOBBBBBBB",
+    "VVVVYYYYYYYYYYYYYYYYYYVVVVVVBBBBBBBBBBBB",
+    "VVVVVYYYYYYYYYYYYYYYYVVVVVVVVBBBBBBBBBBB",
+    "VVOVVVYYOYYYYYOYYYYYOVVVVVOVVVVBOBBBBBBB",
+    "VVVVVVVYYYYYYYYYYYYYVVVVVVVVVVVVBBBBBBBB",
+    "VVVVVVVVVYYYYYYYYYYVVVVVVVVVVVVVVBBBBBBB",
+    "VVOVVVVVOVYYYYOYYYVVOVVVVVOVVVVVOVBBBBBB",
+    "VVVVVVVVVVVYYYYYYVVVVVVVVVVVVVVVVVVVBBBB",
+    "VVVVVVVVVVVVYYYYVVVVVVVVVVVVVVVVVVVVVBBB",
+    "VVOVVVVVOVVVVYOVVVVVOVVVVVOVVVVVOVVVVVBB",
+    "VVVVVVVVVVVVVVYVVVVVVVVVVVVVVVVVVVVVVVVB"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_16_caf_0_0",
+        "color": "cobble",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_0_1",
+        "color": "blue",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_0_2",
+        "color": "night",
+        "quantity": 83
+      },
+      {
+        "id": "level_16_caf_0_3",
+        "color": "amber",
+        "quantity": 61
+      },
+      {
+        "id": "level_16_caf_0_4",
+        "color": "blue",
+        "quantity": 30
+      },
+      {
+        "id": "level_16_caf_0_5",
+        "color": "blue",
+        "quantity": 63
+      }
+    ],
+    [
+      {
+        "id": "level_16_caf_1_0",
+        "color": "cobble",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_1_1",
+        "color": "night",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_1_2",
+        "color": "blue",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_1_3",
+        "color": "cobble",
+        "quantity": 27
+      },
+      {
+        "id": "level_16_caf_1_4",
+        "color": "lamp",
+        "quantity": 28
+      },
+      {
+        "id": "level_16_caf_1_5",
+        "color": "lamp",
+        "quantity": 20
+      }
+    ],
+    [
+      {
+        "id": "level_16_caf_2_0",
+        "color": "lamp",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_2_1",
+        "color": "lamp",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_2_2",
+        "color": "lamp",
+        "quantity": 44
+      },
+      {
+        "id": "level_16_caf_2_3",
+        "color": "night",
+        "quantity": 46
+      },
+      {
+        "id": "level_16_caf_2_4",
+        "color": "amber",
+        "quantity": 40
+      },
+      {
+        "id": "level_16_caf_2_5",
+        "color": "blue",
+        "quantity": 25
+      }
+    ],
+    [
+      {
+        "id": "level_16_caf_3_0",
+        "color": "lamp",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_3_1",
+        "color": "amber",
+        "quantity": 92
+      },
+      {
+        "id": "level_16_caf_3_2",
+        "color": "blue",
+        "quantity": 107
+      },
+      {
+        "id": "level_16_caf_3_3",
+        "color": "amber",
+        "quantity": 27
+      },
+      {
+        "id": "level_16_caf_3_4",
+        "color": "night",
+        "quantity": 44
+      },
+      {
+        "id": "level_16_caf_3_5",
+        "color": "night",
+        "quantity": 7
+      }
+    ]
+  ]
+}

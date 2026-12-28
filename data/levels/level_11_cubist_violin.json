@@ -1,0 +1,205 @@
+{
+  "id": "level_11_cubist_violin",
+  "level_number": 9,
+  "collection_id": "col_picasso",
+  "title": "Kübist Keman",
+  "subtitle": "Picasso & Kübizm · Bölüm 3",
+  "difficulty": "Zor",
+  "level_type": "designed",
+  "artwork_id": "level_11_cubist_violin",
+  "coin_reward": 40,
+  "gallery_reward": {
+    "id": "gallery_cubist_violin",
+    "title": "Kübist Keman Halısı",
+    "description": "Geometrik düzlemlerle parçalanmış klasik keman."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "S": "slate",
+    "O": "ochre",
+    "M": "mahogany",
+    "C": "cream",
+    "D": "charcoal"
+  },
+  "colors": {
+    "slate": {
+      "name": "Arduvaz",
+      "hex": "#4A6FA5",
+      "highlight_hex": "#7B9ED1",
+      "shadow_hex": "#2C4973"
+    },
+    "ochre": {
+      "name": "Toprak Sarı",
+      "hex": "#D99B38",
+      "highlight_hex": "#F5C469",
+      "shadow_hex": "#9E6A1A"
+    },
+    "mahogany": {
+      "name": "Maun",
+      "hex": "#9E3B24",
+      "highlight_hex": "#CC6349",
+      "shadow_hex": "#692110"
+    },
+    "cream": {
+      "name": "Parşömen",
+      "hex": "#F6E8CC",
+      "highlight_hex": "#FFF9ED",
+      "shadow_hex": "#CCB791"
+    },
+    "charcoal": {
+      "name": "Kömür",
+      "hex": "#262626",
+      "highlight_hex": "#4D4D4D",
+      "shadow_hex": "#121212"
+    }
+  },
+  "tapestry_rows": [
+    "OOOOOOOOOOOOOOOOOOOODDDDDDDDDDDDDDDDDDDD",
+    "SOOOOOOOOOOOOOOOOOOOMODDDDDDDDDDDDDDDDDD",
+    "SOOOOOOOOOOOOOOOOODMMMSDDDDDDDDDDDDDDDDD",
+    "SSOOOOOOOOOOOOOOOOMMMMMSDDDDDDDDDDDDDDDD",
+    "SSOOOOOOOOOOOOOOOODCMCSSSDDDDDDDDDDDDDDD",
+    "SSOOOOOOOOOOOOOOOODCMCSSSSDDDDDDDDDDDDDD",
+    "SSSOOOOOOOOOOOOOOODCDCSSSSSDDDDDDDDDDDDD",
+    "SSSOOOOOOOOOOOOOOODCDCSSSSSSDDDDDDDDDDDD",
+    "SSSOOOOOOOOOOOOOOODCDCSSSSSSSDDDDDDDDDDD",
+    "SSSSOOOOOOOOOOOOOODCDCSSSSSSSSDDDDDDDDDD",
+    "SSSSOOOOOOOOOOOOOODCDCOOOSSSSSSDDDDDDDDD",
+    "SSSSOOOOOOOOOOOOOMDCDCOOOOOSSSSSDDDDDDDD",
+    "SSSSSOOOOOOOOOOMMMDCDCOOOOOSSSSSSDDDDDDD",
+    "SSSSSOOOOOOOOOMMMMDCDCOOOOOOSSSSSSDDDDDD",
+    "SSSSSSOOOOOOOMMMMMDCDCOOOOOOSSSSSSSDDDDD",
+    "SSSSSSOOOOOOOMMMMMDCDCOOOOOOSSSSSSSSDDDD",
+    "SSSSSSOOOOOOOMMMMMDCDCOOOOOOSSSSSSSSSDDD",
+    "SSSSSSSOOOOOMMMMMMMCOCOOOOOOSSSSSSSSSSDD",
+    "SSSSSSSOOOOOOMMMMMMCOCOOOOOSSSSSSSSSSSSD",
+    "SSSSSSSOOOOOOMMMMMMCOCOOOOOOSSSSSSSSSSSS",
+    "SSSSSSSSOOOOOMMMMMOCOCOOOOOOOSSSSSSSSSSS",
+    "SSSSSSSSOOOOMMMMMMOCOCOOODDOOSSSSSSSSSSS",
+    "SSSSSSSSOOOOMMMMMOOCOCOOODDOOOSSSSSSSSSS",
+    "SSSSSSSSSOOMMMDDMOOCOCOOODDOOOSSSSSSSSSS",
+    "SSSSSSSSSOOMMMDDMOOCOCOOODDOOOCCCCCCCCCC",
+    "SSSSSSSSSOOMMMDDMOOCOCOOODDOOOCCCCCCCCCC",
+    "SSSSSSSSSSOMMMDDMOOCOCOOODDOOOCCCCCCCCCC",
+    "SSSSSSSSSSMMMMDDMOOCOCOOODDOOOCCCCCCCCCC",
+    "SSSSSSSSSSSMMMDDMOOCOCOOOOOOOOCCCCCCCCCC",
+    "SSSSSSSSSSSMMMDDMMOCOCOOOOOODDDDDDDDDCCC",
+    "SSSSSSSSSSSMMMMMMMOCOCOOOOOODDDDDDDDDCCC",
+    "SSSSSSSSSSSMMMMMMMMCOCOOOOOOCCCCCCCCCCCC",
+    "SSSSSSSSSSSSMMMMMMMCOCOOOOOCCCCCCCCCCCCC",
+    "SSSSSSSSSSSSMMMMMMMCMCOOOOCCDDDDDDDDDCCC",
+    "SSSSSSSSSSSSSMMMMMMCMCSSCCCCDDDDDDDDDCCC",
+    "SSSSSSSSSSSSSOMMMMMMMSSSCCCCCCCCCCCCCCCC",
+    "SSSSSSSSSSSSSOOSSMSSSSSSCCCCCCCCCCCCCCCC",
+    "SSSSSSSSSSSSSSOSSSSSSSSSCCCCCCCCCCCCCCCC",
+    "SSSSSSSSSSSSSSOSSSSSSSSSCCCCCCCCCCCCCCCC",
+    "SSSSSSSSSSSSSSOSSSSSSSSSCCCCCCCCCCCCCCCC"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_11_cub_0_0",
+        "color": "slate",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_0_1",
+        "color": "ochre",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_0_2",
+        "color": "charcoal",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_0_3",
+        "color": "mahogany",
+        "quantity": 37
+      },
+      {
+        "id": "level_11_cub_0_4",
+        "color": "charcoal",
+        "quantity": 66
+      }
+    ],
+    [
+      {
+        "id": "level_11_cub_1_0",
+        "color": "cream",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_1_1",
+        "color": "mahogany",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_1_2",
+        "color": "cream",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_1_3",
+        "color": "charcoal",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_1_4",
+        "color": "ochre",
+        "quantity": 17
+      }
+    ],
+    [
+      {
+        "id": "level_11_cub_2_0",
+        "color": "slate",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_2_1",
+        "color": "ochre",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_2_2",
+        "color": "slate",
+        "quantity": 97
+      },
+      {
+        "id": "level_11_cub_2_3",
+        "color": "cream",
+        "quantity": 21
+      }
+    ],
+    [
+      {
+        "id": "level_11_cub_3_0",
+        "color": "slate",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_3_1",
+        "color": "ochre",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_3_2",
+        "color": "ochre",
+        "quantity": 107
+      },
+      {
+        "id": "level_11_cub_3_3",
+        "color": "slate",
+        "quantity": 78
+      }
+    ]
+  ]
+}

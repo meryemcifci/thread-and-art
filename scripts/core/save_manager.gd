@@ -142,6 +142,23 @@ func get_best_stars(level_id: String) -> int:
 	return int(completed.get(level_id, 0))
 
 
+func get_total_stars() -> int:
+	var completed: Dictionary = data.get("completed_levels", {})
+	var total := 0
+	for k in completed.keys():
+		total += int(completed[k])
+	return total
+
+
+func get_completed_challenge_count() -> int:
+	var completed: Dictionary = data.get("completed_levels", {})
+	var cnt := 0
+	for k in completed.keys():
+		if String(k).begins_with("challenge_") and int(completed[k]) > 0:
+			cnt += 1
+	return cnt
+
+
 func is_gallery_unlocked(gallery_reward_id: String) -> bool:
 	var gallery: Array = data.get("unlocked_gallery", [])
 	return gallery.has(gallery_reward_id)

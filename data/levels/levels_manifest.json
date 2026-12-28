@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "4.0",
   "tutorial_level": {
     "id": "level_00_tutorial_banana",
     "level_number": 0,
@@ -11,23 +11,58 @@
     {
       "id": "col_cozy_paws",
       "title": "Sıcacık Patiler",
-      "subtitle": "Sevimli örgü hayvan dostları",
+      "subtitle": "Sevimli örgü hayvan dostları (6 Bölüm)",
       "unlock_after_levels": 0,
-      "level_ids": ["level_01_orange_cat", "level_02_cozy_fox"]
+      "level_ids": [
+        "level_01_orange_cat",
+        "level_02_cozy_fox",
+        "level_07_sleepy_owl",
+        "level_08_fluffy_bunny",
+        "level_09_red_panda",
+        "level_10_cozy_corgi"
+      ]
     },
     {
       "id": "col_picasso",
       "title": "Picasso & Kübizm",
-      "subtitle": "Modern sanatın örgü yorumları",
-      "unlock_after_levels": 2,
-      "level_ids": ["level_03_picasso_portrait", "level_04_picasso_guitar"]
+      "subtitle": "Modern sanatın örgü yorumları (6 Bölüm)",
+      "unlock_after_levels": 4,
+      "level_ids": [
+        "level_03_picasso_portrait",
+        "level_04_picasso_guitar",
+        "level_11_cubist_violin",
+        "level_12_harlequin_mask",
+        "level_13_peace_dove",
+        "level_14_blue_still_life"
+      ]
     },
     {
       "id": "col_vangogh",
       "title": "Van Gogh & Doğa",
-      "subtitle": "Klasik başyapıtların ince örgüleri",
-      "unlock_after_levels": 4,
-      "level_ids": ["level_05_starry_night", "level_06_sunflowers"]
+      "subtitle": "Klasik başyapıtların ince örgüleri (6 Bölüm)",
+      "unlock_after_levels": 10,
+      "level_ids": [
+        "level_05_starry_night",
+        "level_06_sunflowers",
+        "level_15_almond_blossom",
+        "level_16_cafe_terrace",
+        "level_17_irises_garden",
+        "level_18_wheatfield_cypress"
+      ]
+    },
+    {
+      "id": "col_world_art",
+      "title": "Dünya Harikaları & Japon Sanatı",
+      "subtitle": "Uzak Doğu, vitray ve Anadolu motifleri (6 Bölüm)",
+      "unlock_after_levels": 16,
+      "level_ids": [
+        "level_19_great_wave",
+        "level_20_mount_fuji",
+        "level_21_koi_pond",
+        "level_22_stained_glass_rose",
+        "level_23_anatolian_kilim",
+        "level_24_northern_lights"
+      ]
     }
   ],
   "levels": [
@@ -50,8 +85,44 @@
       "path": "res://data/levels/level_02_cozy_fox.json"
     },
     {
-      "id": "level_03_picasso_portrait",
+      "id": "level_07_sleepy_owl",
       "level_number": 3,
+      "collection_id": "col_cozy_paws",
+      "title": "Uykucu Baykuş",
+      "difficulty": "Orta",
+      "level_type": "designed",
+      "path": "res://data/levels/level_07_sleepy_owl.json"
+    },
+    {
+      "id": "level_08_fluffy_bunny",
+      "level_number": 4,
+      "collection_id": "col_cozy_paws",
+      "title": "Puf Tavşan",
+      "difficulty": "Orta",
+      "level_type": "designed",
+      "path": "res://data/levels/level_08_fluffy_bunny.json"
+    },
+    {
+      "id": "level_09_red_panda",
+      "level_number": 5,
+      "collection_id": "col_cozy_paws",
+      "title": "Kızıl Panda",
+      "difficulty": "Orta-Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_09_red_panda.json"
+    },
+    {
+      "id": "level_10_cozy_corgi",
+      "level_number": 6,
+      "collection_id": "col_cozy_paws",
+      "title": "Neşeli Corgi",
+      "difficulty": "Orta-Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_10_cozy_corgi.json"
+    },
+    {
+      "id": "level_03_picasso_portrait",
+      "level_number": 7,
       "collection_id": "col_picasso",
       "title": "Kübist Portre",
       "difficulty": "Orta-Zor",
@@ -60,7 +131,7 @@
     },
     {
       "id": "level_04_picasso_guitar",
-      "level_number": 4,
+      "level_number": 8,
       "collection_id": "col_picasso",
       "title": "Mavi Dönem Gitarı",
       "difficulty": "Zor",
@@ -68,8 +139,44 @@
       "path": "res://data/levels/level_04_picasso_guitar.json"
     },
     {
+      "id": "level_11_cubist_violin",
+      "level_number": 9,
+      "collection_id": "col_picasso",
+      "title": "Kübist Keman",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_11_cubist_violin.json"
+    },
+    {
+      "id": "level_12_harlequin_mask",
+      "level_number": 10,
+      "collection_id": "col_picasso",
+      "title": "Soytarı Maskesi",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_12_harlequin_mask.json"
+    },
+    {
+      "id": "level_13_peace_dove",
+      "level_number": 11,
+      "collection_id": "col_picasso",
+      "title": "Barış Güvercini",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_13_peace_dove.json"
+    },
+    {
+      "id": "level_14_blue_still_life",
+      "level_number": 12,
+      "collection_id": "col_picasso",
+      "title": "Kübist Natürmort",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_14_blue_still_life.json"
+    },
+    {
       "id": "level_05_starry_night",
-      "level_number": 5,
+      "level_number": 13,
       "collection_id": "col_vangogh",
       "title": "Yıldızlı Gece",
       "difficulty": "Zor",
@@ -78,13 +185,164 @@
     },
     {
       "id": "level_06_sunflowers",
-      "level_number": 6,
+      "level_number": 14,
       "collection_id": "col_vangogh",
       "title": "Ayçiçekleri",
       "difficulty": "Çok Zor",
       "level_type": "designed",
       "path": "res://data/levels/level_06_sunflowers.json"
+    },
+    {
+      "id": "level_15_almond_blossom",
+      "level_number": 15,
+      "collection_id": "col_vangogh",
+      "title": "Badem Çiçekleri",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_15_almond_blossom.json"
+    },
+    {
+      "id": "level_16_cafe_terrace",
+      "level_number": 16,
+      "collection_id": "col_vangogh",
+      "title": "Gece Kafe Terası",
+      "difficulty": "Çok Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_16_cafe_terrace.json"
+    },
+    {
+      "id": "level_17_irises_garden",
+      "level_number": 17,
+      "collection_id": "col_vangogh",
+      "title": "İris Bahçesi",
+      "difficulty": "Çok Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_17_irises_garden.json"
+    },
+    {
+      "id": "level_18_wheatfield_cypress",
+      "level_number": 18,
+      "collection_id": "col_vangogh",
+      "title": "Selvili Buğday Tarlası",
+      "difficulty": "Çok Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_18_wheatfield_cypress.json"
+    },
+    {
+      "id": "level_19_great_wave",
+      "level_number": 19,
+      "collection_id": "col_world_art",
+      "title": "Büyük Dalga",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_19_great_wave.json"
+    },
+    {
+      "id": "level_20_mount_fuji",
+      "level_number": 20,
+      "collection_id": "col_world_art",
+      "title": "Fuji ve Kiraz Çiçeği",
+      "difficulty": "Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_20_mount_fuji.json"
+    },
+    {
+      "id": "level_21_koi_pond",
+      "level_number": 21,
+      "collection_id": "col_world_art",
+      "title": "Koi Balığı Göleti",
+      "difficulty": "Çok Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_21_koi_pond.json"
+    },
+    {
+      "id": "level_22_stained_glass_rose",
+      "level_number": 22,
+      "collection_id": "col_world_art",
+      "title": "Vitray Gül Pencere",
+      "difficulty": "Çok Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_22_stained_glass_rose.json"
+    },
+    {
+      "id": "level_23_anatolian_kilim",
+      "level_number": 23,
+      "collection_id": "col_world_art",
+      "title": "Anadolu Kilim Motifi",
+      "difficulty": "Çok Zor",
+      "level_type": "designed",
+      "path": "res://data/levels/level_23_anatolian_kilim.json"
+    },
+    {
+      "id": "level_24_northern_lights",
+      "level_number": 24,
+      "collection_id": "col_world_art",
+      "title": "Kuzey Işıkları",
+      "difficulty": "Usta",
+      "level_type": "designed",
+      "path": "res://data/levels/level_24_northern_lights.json"
     }
   ],
-  "special_challenges": []
+  "special_challenges": [
+    {
+      "id": "challenge_01_golden_butterfly",
+      "level_number": 101,
+      "title": "Altın Kelebek",
+      "difficulty": "⚡ Sıkı Mod",
+      "tag_tr": "⚡ Sıkı Mod · +55 Coin",
+      "tag_en": "⚡ Strict Mode · +55 Coins",
+      "unlock_after_levels": 2,
+      "coin_reward": 55,
+      "level_type": "special_challenge",
+      "path": "res://data/levels/challenge_01_golden_butterfly.json"
+    },
+    {
+      "id": "challenge_02_emerald_scarab",
+      "level_number": 102,
+      "title": "Zümrüt Böceği",
+      "difficulty": "🎯 24 Hamle",
+      "tag_tr": "🎯 24 Hamle Limiti · +65 Coin",
+      "tag_en": "🎯 24 Move Limit · +65 Coins",
+      "unlock_after_levels": 4,
+      "coin_reward": 65,
+      "level_type": "special_challenge",
+      "path": "res://data/levels/challenge_02_emerald_scarab.json"
+    },
+    {
+      "id": "challenge_03_crimson_phoenix",
+      "level_number": 103,
+      "title": "Kızıl Anka",
+      "difficulty": "❤️ Tek Can",
+      "tag_tr": "❤️ Tek Can · ⚡ Sıkı · +80 Coin",
+      "tag_en": "❤️ 1 Life · ⚡ Strict · +80 Coins",
+      "unlock_after_levels": 6,
+      "coin_reward": 80,
+      "level_type": "special_challenge",
+      "path": "res://data/levels/challenge_03_crimson_phoenix.json"
+    },
+    {
+      "id": "challenge_04_midnight_lighthouse",
+      "level_number": 104,
+      "title": "Gece Deniz Feneri",
+      "difficulty": "📦 2 Yuva",
+      "tag_tr": "📦 2 Yuva Modu · +90 Coin",
+      "tag_en": "📦 2-Slot Mode · +90 Coins",
+      "unlock_after_levels": 8,
+      "coin_reward": 90,
+      "level_type": "special_challenge",
+      "path": "res://data/levels/challenge_04_midnight_lighthouse.json"
+    },
+    {
+      "id": "challenge_05_royal_peacock",
+      "level_number": 105,
+      "title": "Kraliyet Tavus Kuşu",
+      "difficulty": "👑 Usta Modu",
+      "tag_tr": "👑 2 Yuva · ⚡ Sıkı · ❤️ 2 Can · +110 Coin",
+      "tag_en": "👑 2 Slots · ⚡ Strict · ❤️ 2 Lives · +110 Coins",
+      "unlock_after_levels": 12,
+      "coin_reward": 110,
+      "level_type": "special_challenge",
+      "path": "res://data/levels/challenge_05_royal_peacock.json"
+    }
+  ]
 }

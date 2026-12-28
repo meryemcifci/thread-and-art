@@ -151,12 +151,16 @@ func use_booster_spool(cost: int = 20) -> Dictionary:
 	var exposed := puzzle_solver.get_exposed_colors()
 	if exposed.is_empty():
 		return {"ok": false}
-	if not save_manager.spend_coins(cost):
+	var used_free := save_manager.consume_booster("spool")
+	if not used_free and not save_manager.spend_coins(cost):
 		move_feedback.emit(false, ("Makara için %d Coin gerekli!" % cost) if Loc.lang == "tr" else ("Need %d Coins!" % cost), "", 0)
 		return {"ok": false}
 	var sp := yarn_manager.pop_matching_any_row(exposed)
 	if sp.is_empty():
-		save_manager.add_coins(cost)
+		if used_free:
+			save_manager.add_booster("spool", 1)
+		else:
+			save_manager.add_coins(cost)
 		return {"ok": false}
 	sp["upgraded"] = true
 	var idx := storage_manager.place_spool(sp)
@@ -169,7 +173,7 @@ func use_booster_shuffle(cost: int = 15) -> Dictionary:
 	## Karıştır booster: shuffles tray spools so exposed colors come to the front!
 	if state != GameState.PLAYING:
 		return {"ok": false}
-	if not save_manager.spend_coins(cost):
+	if not save_manager.consume_booster("shuffle") and not save_manager.spend_coins(cost):
 		move_feedback.emit(false, ("Karıştırmak için %d Coin gerekli!" % cost) if Loc.lang == "tr" else ("Need %d Coins!" % cost), "", 0)
 		return {"ok": false}
 	yarn_manager.shuffle_spools(puzzle_solver.get_exposed_colors())
@@ -181,7 +185,7 @@ func use_booster_scissors(cost: int = 20) -> Dictionary:
 	## Makas booster: instantly snips & unravels a batch of stitches across exposed colors!
 	if state != GameState.PLAYING:
 		return {"ok": false}
-	if not save_manager.spend_coins(cost):
+	if not save_manager.consume_booster("scissors") and not save_manager.spend_coins(cost):
 		move_feedback.emit(false, ("Makas için %d Coin gerekli!" % cost) if Loc.lang == "tr" else ("Need %d Coins!" % cost), "", 0)
 		return {"ok": false}
 	var total_cut := 0

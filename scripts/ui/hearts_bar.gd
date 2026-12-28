@@ -1,15 +1,15 @@
 class_name HeartsBar
 extends Control
 
-## Stitched cream pill-shaped energy/life badge ("3/3" or "2/3") with a plush
-## stitched vector heart icon, matching the Coin badge in the craft top bar.
+## Juicy 3D glossy capsule heart/energy HUD badge ("3/3" or "2/3") with thick 3D lip,
+## white top specular shine, and plump glossy 3D vector heart icon.
 
 var max_lives: int = 3
 var current_lives: int = 3
 
 
 func _ready() -> void:
-	custom_minimum_size = Vector2(176, 74)
+	custom_minimum_size = Vector2(180, 76)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 
@@ -22,28 +22,35 @@ func set_lives(cur: int, max_val: int = 3) -> void:
 func _draw() -> void:
 	var r := Rect2(Vector2(0, 3), Vector2(size.x, size.y - 6))
 	var s := StyleBoxFlat.new()
-	s.bg_color = Color("#FCF4E4")
-	s.border_color = Color("#C9B08E")
-	s.set_border_width_all(3)
-	s.border_width_bottom = 5
-	s.set_corner_radius_all(32)
-	s.shadow_color = Color(0.28, 0.18, 0.08, 0.18)
-	s.shadow_size = 7
-	s.shadow_offset = Vector2(0, 3)
+	s.bg_color = Color("#FFF4F7")
+	s.border_color = Color("#D95B7A")
+	s.set_border_width_all(4)
+	s.border_width_bottom = 8
+	s.set_corner_radius_all(34)
+	s.shadow_color = Color(0.14, 0.24, 0.42, 0.22)
+	s.shadow_size = 8
+	s.shadow_offset = Vector2(0, 4)
 	s.draw(get_canvas_item(), r)
-	CraftUI.draw_dashed_rounded_rect(self, Rect2(r.position + Vector2(6, 6), r.size - Vector2(12, 14)), 26.0, Color("#BA9E7B"), 1.9)
 
-	var cy := r.position.y + r.size.y * 0.49
-	_draw_plush_heart(Vector2(40.0, cy), 21.0, current_lives > 0)
+	# Bright white candy top highlight pill
+	var hi := StyleBoxFlat.new()
+	hi.bg_color = Color(1, 1, 1, 0.58)
+	hi.set_corner_radius_all(20)
+	hi.draw(get_canvas_item(), Rect2(r.position + Vector2(16, 5), Vector2(r.size.x - 32, 12.0)))
 
-	var font := ThemeDB.fallback_font
+	var cy := r.position.y + r.size.y * 0.48
+	_draw_glossy_heart(Vector2(42.0, cy), 22.0, current_lives > 0)
+
+	var font := CraftUI.get_game_font()
 	var txt := "%d/%d" % [current_lives, max_lives]
 	var sz := font.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 33)
-	var col := Color("#523118") if current_lives > 0 else Color("#A63A48")
-	draw_string(font, Vector2(74.0, cy + sz.y * 0.30), txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 33, col)
+	var col := Color("#8C1D3A") if current_lives > 0 else Color("#9C8890")
+	var tp := Vector2(76.0, cy + sz.y * 0.30)
+	draw_string(font, tp + Vector2(0, 2), txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 33, Color(1, 1, 1, 0.85))
+	draw_string(font, tp, txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 33, col)
 
 
-func _draw_plush_heart(center: Vector2, r: float, alive: bool) -> void:
+func _draw_glossy_heart(center: Vector2, r: float, alive: bool) -> void:
 	var pts := PackedVector2Array()
 	var steps := 26
 	for i in range(steps):
@@ -54,19 +61,18 @@ func _draw_plush_heart(center: Vector2, r: float, alive: bool) -> void:
 
 	var sh_pts := PackedVector2Array()
 	for p in pts:
-		sh_pts.append(p + Vector2(0.0, 2.5))
-	draw_colored_polygon(sh_pts, Color(0.24, 0.10, 0.08, 0.22))
+		sh_pts.append(p + Vector2(0.0, 3.0))
+	draw_colored_polygon(sh_pts, Color(0.32, 0.08, 0.14, 0.24))
 
-	var fill_c := Color("#EA4C66") if alive else Color("#B8A594")
-	var border_c := Color("#9E1C36") if alive else Color("#7A6858")
+	var fill_c := Color("#FF3B6B") if alive else Color("#B8A5AC")
+	var border_c := Color("#A81238") if alive else Color("#7A686E")
 	draw_colored_polygon(pts, fill_c)
 
 	var closed := PackedVector2Array(pts)
 	closed.append(pts[0])
-	draw_polyline(closed, border_c, 2.8, true)
+	draw_polyline(closed, border_c, 3.0, true)
 
 	if alive:
-		# Glossy plush highlight & subtle stitched dash accents inside heart
-		draw_circle(center + Vector2(-r * 0.36, -r * 0.26), r * 0.22, Color(1.0, 1.0, 1.0, 0.45))
-		draw_line(center + Vector2(r * 0.22, -r * 0.16), center + Vector2(r * 0.38, 0.02), Color(1, 0.88, 0.90, 0.65), 1.8, true)
-		draw_line(center + Vector2(r * 0.16, r * 0.22), center + Vector2(r * 0.02, r * 0.38), Color(1, 0.88, 0.90, 0.65), 1.8, true)
+		# Juicy specular white shine blobs on upper-left lobe
+		draw_circle(center + Vector2(-r * 0.38, -r * 0.28), r * 0.24, Color(1.0, 1.0, 1.0, 0.65))
+		draw_circle(center + Vector2(-r * 0.12, -r * 0.44), r * 0.10, Color(1.0, 1.0, 1.0, 0.70))

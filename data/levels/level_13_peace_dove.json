@@ -1,0 +1,210 @@
+{
+  "id": "level_13_peace_dove",
+  "level_number": 11,
+  "collection_id": "col_picasso",
+  "title": "Barış Güvercini",
+  "subtitle": "Picasso & Kübizm · Bölüm 5",
+  "difficulty": "Zor",
+  "level_type": "designed",
+  "artwork_id": "level_13_peace_dove",
+  "coin_reward": 45,
+  "gallery_reward": {
+    "id": "gallery_peace_dove",
+    "title": "Barış Güvercini Halısı",
+    "description": "Zeytin dalı taşıyan kübist beyaz güvercin."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "B": "cobalt",
+    "T": "teal",
+    "W": "white",
+    "G": "olive",
+    "Y": "sun"
+  },
+  "colors": {
+    "cobalt": {
+      "name": "Kobalt",
+      "hex": "#234E9E",
+      "highlight_hex": "#4E7CD1",
+      "shadow_hex": "#143066"
+    },
+    "teal": {
+      "name": "Turkuaz",
+      "hex": "#2A9D8F",
+      "highlight_hex": "#5CC9BC",
+      "shadow_hex": "#18695F"
+    },
+    "white": {
+      "name": "Kar Beyazı",
+      "hex": "#FBF7EE",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D6CEBE"
+    },
+    "olive": {
+      "name": "Zeytin Yeşili",
+      "hex": "#588157",
+      "highlight_hex": "#84B082",
+      "shadow_hex": "#365435"
+    },
+    "sun": {
+      "name": "Güneş Sarısı",
+      "hex": "#F9C74F",
+      "highlight_hex": "#FFE08A",
+      "shadow_hex": "#C79320"
+    }
+  },
+  "tapestry_rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTBBBBBBBBBBBBB",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTBBBBBBBBBBBBBB",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTBBBBBBBBBBBBBBB",
+    "TTTTTTTTTTTTTTTTTTTTTTTTBBBBBBBBYBBBBBBB",
+    "TTTTTTTTTTTTTTTTTTTTTTTBBBBBBYYYYYYYBBBB",
+    "TTTTTTTTTTTTTTTTTTTTTTBBBBBBYYYYYYYYYBBB",
+    "TTTTTTTTTTTTTTTTWTTTTBBBBBBBYYYYYYYYYBBB",
+    "TTTTTTTTTTTTTTTTTTTTBBBBBBBBYYYYYYYYYBBB",
+    "TTTTTTTTTTTTTTTTTWTTBBBBBBBYYYYYYYYYYYBB",
+    "TTTTTTTTTTTTTTTTTWWBBBBBBBBBYYYYYYYYYBBB",
+    "TTTTTTTTTTTTTTTTTWWWBBBBBBBBYYYYYYYYYBBB",
+    "TTTTTTTTTTTTTTTTTWWWWBBBBBBBYYYYYYYYYBBB",
+    "TTTTTTWTTTTTTTTTBWWWWWBBBBBBBYYYYYYYBBBT",
+    "TTTTTTTWWWWTTTTBBWWWWWBBBBBBBBBBYBBBBBBT",
+    "TTTTTTTTWWWWWWWBBWWWWWWBBBBBBBBBBBBBBBTT",
+    "TTTTTTTTTWWWWWWWWWWWWWWWBBBBBBBBBBBBBTTT",
+    "TTTTTTTTTWWWWWWWWWWWWWWWWBBBBBBBBBBBTTTT",
+    "TTTTTTTTTTWWWWWWWWWWWWWWWWBBBBBBBBBTTTTT",
+    "TTTTTTTTTTTWWWWWWWWWWWWWWWWWWWWBBBTTTTTT",
+    "TTTTTTTTTTBWWWWWWWWWWWBBBWWWWWWWBBTTTTTT",
+    "TTTTTTTTTBBBWWWWWWWWWWWWWWWWWBWYBTTTTTTT",
+    "TTTTTTTTBBBBBWWWWWWWWWWWWWWWWWWYYYYYTTTT",
+    "TTTTTTTBBBBBWWWWWWWWWWWWWWWWWWWYYGTTTTTT",
+    "TTTTTTTBBBBBWWWWWWWWWWWWWWWWWWWYTGGTTTTT",
+    "TTTTTTBBBBWWWWWWWWWWWWWWWWWWWWWTTTGTTTTT",
+    "TTTTTBBBWWWWWWWWWWWWWWWWWWWWWTTGGGGGTTTT",
+    "TTTTBBWWWWWWWWWWWWWWWWWWWWWWWTTGGGGGGGTT",
+    "TTTBBBBWWWWWWWWWWWWWWWWWWWWWTTTGGGTGGGTT",
+    "TTBBBBBBWWWWWBBWWWWWWWWWWWTTTTTTTTTGGGTT",
+    "TBBBBBBBBWWWWBBBBBBBWBBBBTTTTTTTTGGGGTTT",
+    "TBBBBBBBBBWWWBBBBBBBBBBBTTTTTTTTTGGGGGTT",
+    "BBBBBBBBBBBWWBBBBBBBBBBTTTTTTTTTTGGGTGTT",
+    "BBBBBBBBBBBBWBBBBBBBBBTTTTTTTTTTTTTTTTTT",
+    "BBBBBBBBBBBBBBBBBBBBBBTTTTTTTTTTTTTTTTTT",
+    "BBBBBBBBBBBBBBBBBBBBBTTTTTTTTTTTTTTTTTTT",
+    "BBBBBBBBBBBBBBBBBBBBTTTTTTTTTTTTTTTTTTTT",
+    "BBBBBBBBBBBBBBBBBBBTTTTTTTTTTTTTTTTTTTTT",
+    "BBBBBBBBBBBBBBBBBBTTTTTTTTTTTTTTTTTTTTTT",
+    "BBBBBBBBBBBBBBBBBTTTTTTTTTTTTTTTTTTTTTTT",
+    "BBBBBBBBBBBBBBBBTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_13_pea_0_0",
+        "color": "teal",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_0_1",
+        "color": "white",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_0_2",
+        "color": "teal",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_0_3",
+        "color": "cobalt",
+        "quantity": 69
+      },
+      {
+        "id": "level_13_pea_0_4",
+        "color": "cobalt",
+        "quantity": 82
+      }
+    ],
+    [
+      {
+        "id": "level_13_pea_1_0",
+        "color": "cobalt",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_1_1",
+        "color": "teal",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_1_2",
+        "color": "white",
+        "quantity": 96
+      },
+      {
+        "id": "level_13_pea_1_3",
+        "color": "olive",
+        "quantity": 38
+      },
+      {
+        "id": "level_13_pea_1_4",
+        "color": "white",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "level_13_pea_2_0",
+        "color": "cobalt",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_2_1",
+        "color": "white",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_2_2",
+        "color": "teal",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_2_3",
+        "color": "teal",
+        "quantity": 41
+      },
+      {
+        "id": "level_13_pea_2_4",
+        "color": "cobalt",
+        "quantity": 10
+      }
+    ],
+    [
+      {
+        "id": "level_13_pea_3_0",
+        "color": "teal",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_3_1",
+        "color": "cobalt",
+        "quantity": 107
+      },
+      {
+        "id": "level_13_pea_3_2",
+        "color": "teal",
+        "quantity": 103
+      },
+      {
+        "id": "level_13_pea_3_3",
+        "color": "sun",
+        "quantity": 90
+      }
+    ]
+  ]
+}

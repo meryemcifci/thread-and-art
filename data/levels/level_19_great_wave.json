@@ -1,0 +1,205 @@
+{
+  "id": "level_19_great_wave",
+  "level_number": 19,
+  "collection_id": "col_world_art",
+  "title": "Büyük Dalga",
+  "subtitle": "Dünya Sanatı · Bölüm 1",
+  "difficulty": "Zor",
+  "level_type": "designed",
+  "artwork_id": "level_19_great_wave",
+  "coin_reward": 50,
+  "gallery_reward": {
+    "id": "gallery_great_wave",
+    "title": "Büyük Dalga Halısı",
+    "description": "Köpüklü okyanus dalgası ve ufukta Fuji Dağı."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "P": "parchment",
+    "N": "prussian",
+    "T": "wave",
+    "W": "foam",
+    "O": "ochre"
+  },
+  "colors": {
+    "parchment": {
+      "name": "Parşömen",
+      "hex": "#F3E5C8",
+      "highlight_hex": "#FFF8EA",
+      "shadow_hex": "#CBB894"
+    },
+    "prussian": {
+      "name": "Prusya Mavi",
+      "hex": "#1B3B6F",
+      "highlight_hex": "#3962A3",
+      "shadow_hex": "#0E2242"
+    },
+    "wave": {
+      "name": "Dalga Mavi",
+      "hex": "#2D7DD2",
+      "highlight_hex": "#63A8F2",
+      "shadow_hex": "#1A5291"
+    },
+    "foam": {
+      "name": "Köpük Beyaz",
+      "hex": "#FCFBF7",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D6D3C9"
+    },
+    "ochre": {
+      "name": "Güneş Sarı",
+      "hex": "#E09F3E",
+      "highlight_hex": "#F7C472",
+      "shadow_hex": "#A86E1D"
+    }
+  },
+  "tapestry_rows": [
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPWWWWWWWPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPPPWWWWWWWWWWWWWWWPPPPPPPPPPPPPPPP",
+    "PPPPPPPWWWWWWWWWWWWWWWWWWWPPPPPPPPPPPPPP",
+    "PPPPPPWWWWWWWWWWWWWWWWWWWWWWPPPPPPPPPPPP",
+    "PPPPPPPWWWWWWWWWWWWWWWWWWWWWWPPPPPPPPPPP",
+    "PPPPPNNNNWWWWWWWWWWWWWWWWWWWWPPPPPPPPPPP",
+    "PPPNNNNNNNNTTWWWWWWWTTPPWWWWWPPPPPPPPPPP",
+    "PPNNNNNNNNTTTTTTTTTTTTTPPWWWPPPPPPPPPPPP",
+    "PNNNNNNNTTTTTTTTTTTTTTTTTPPWWWPPPPPPPPPP",
+    "NNNNNNNTTTTTTTTTTPPPPPTTTTPWWWPPPPPPPPPP",
+    "NNNNNNNTTTTTTTTTPPPPPPPTTTPWWWPPPPPPPPPP",
+    "NNNNNNTTTTTTTTTPPPPPPPPPTTTPPPPPPPPPPPPP",
+    "NNNNNNTTTTTTTTPPPPPPPPPPPTTPWPPPPPPPPPPP",
+    "NNNNNNTTTTTTTTPPPPPPPPPPPTTPWPPPPPPPPPPP",
+    "NNNNNTTTTTTTTTPPPPPPPPPPPTTTWWPPPPPPPPPP",
+    "NNNNNNTTTTTTTTPPPPPPPPPPPTTWWWWPPPPPPPPP",
+    "NNNNNNTTTTTTTTPPPPPPPPPPPTTNWWWWPPPPPPPP",
+    "NNNNNNTTTTTTTTTPPPPPPPPPTTTNNNNNPPPPPPPP",
+    "NNNNNNNTTTTTTTTTPPPPPPPTTTNNNNNNNPPPPPPP",
+    "NNNNNNNTTTTTTTTTTPPPPPTTTTNNNNNNNNPPPPPP",
+    "NNNNNNNNTTTTTTTTTTTTTTTTTNNNNNNNNNNPPPPP",
+    "NNNNNNNNNNTTTTTTTTTTTTTNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNTTTTTTTTTTTNNNNNNNNTNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNTNNNNNWWWWWWWWWWWWWWWNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTN",
+    "NNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTT",
+    "NNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTT",
+    "NNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTTT",
+    "NNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTT",
+    "NNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTT",
+    "NNNNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNTTTTTTTTTTTTTNNN"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_19_gre_0_0",
+        "color": "prussian",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_0_1",
+        "color": "foam",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_0_2",
+        "color": "parchment",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_0_3",
+        "color": "prussian",
+        "quantity": 65
+      },
+      {
+        "id": "level_19_gre_0_4",
+        "color": "parchment",
+        "quantity": 47
+      }
+    ],
+    [
+      {
+        "id": "level_19_gre_1_0",
+        "color": "wave",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_1_1",
+        "color": "prussian",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_1_2",
+        "color": "parchment",
+        "quantity": 103
+      },
+      {
+        "id": "level_19_gre_1_3",
+        "color": "parchment",
+        "quantity": 61
+      },
+      {
+        "id": "level_19_gre_1_4",
+        "color": "ochre",
+        "quantity": 77
+      }
+    ],
+    [
+      {
+        "id": "level_19_gre_2_0",
+        "color": "prussian",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_2_1",
+        "color": "parchment",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_2_2",
+        "color": "ochre",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_2_3",
+        "color": "ochre",
+        "quantity": 96
+      }
+    ],
+    [
+      {
+        "id": "level_19_gre_3_0",
+        "color": "wave",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_3_1",
+        "color": "wave",
+        "quantity": 107
+      },
+      {
+        "id": "level_19_gre_3_2",
+        "color": "wave",
+        "quantity": 32
+      },
+      {
+        "id": "level_19_gre_3_3",
+        "color": "foam",
+        "quantity": 49
+      }
+    ]
+  ]
+}

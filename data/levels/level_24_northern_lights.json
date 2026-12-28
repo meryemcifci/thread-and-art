@@ -1,0 +1,210 @@
+{
+  "id": "level_24_northern_lights",
+  "level_number": 24,
+  "collection_id": "col_world_art",
+  "title": "Kuzey Işıkları",
+  "subtitle": "Dünya Sanatı · Bölüm 6",
+  "difficulty": "Usta",
+  "level_type": "designed",
+  "artwork_id": "level_24_northern_lights",
+  "coin_reward": 65,
+  "gallery_reward": {
+    "id": "gallery_northern_lights",
+    "title": "Kuzey Işıkları Halısı",
+    "description": "Arktik çam ormanı üzerinde parlayan aurora borealis."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "N": "arctic",
+    "A": "aurora",
+    "V": "violet",
+    "W": "snow",
+    "D": "pine"
+  },
+  "colors": {
+    "arctic": {
+      "name": "Gece Lacivert",
+      "hex": "#14213D",
+      "highlight_hex": "#2C4273",
+      "shadow_hex": "#091021"
+    },
+    "aurora": {
+      "name": "Aurora Yeşil",
+      "hex": "#2EE59D",
+      "highlight_hex": "#80FFCC",
+      "shadow_hex": "#14A36B"
+    },
+    "violet": {
+      "name": "Aurora Mor",
+      "hex": "#9D4EDD",
+      "highlight_hex": "#C785FA",
+      "shadow_hex": "#67289E"
+    },
+    "snow": {
+      "name": "Kar Beyaz",
+      "hex": "#EDF6F9",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#C0D6DE"
+    },
+    "pine": {
+      "name": "Çam Koyu",
+      "hex": "#0F2E28",
+      "highlight_hex": "#22594F",
+      "shadow_hex": "#061714"
+    }
+  },
+  "tapestry_rows": [
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNWNNNNNNNNNNNNNNNNAAAAAAWNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNWNNNAAAAAAAAAANNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNAAAAAAAAAAAAANNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNAAAAAAAAAAAAAAANNWNNNN",
+    "ANNNNNNNNNNNNNNNAAAAAAAAAAAAAAAAAANNNNNN",
+    "AANNNNNNNNNNNNNAAAAAAAAAAAAAAAAAAAANNNNN",
+    "AAAANNNNNNNNNNAAAAAAAANNNNNNNAAAAAAAANNN",
+    "AAAAANNNNNNNAAAAAAAANNNNNNNNNNAAAAAAAANN",
+    "AAAAAAAAAAAAAAAVVVVVVVVVVNNNNNNNAAAAAAAA",
+    "AAAAAAAAAAAAAVVVVVVVVVVVVVVNNNNNNAAAAAAA",
+    "NAAAAAAAAAAVVVVVVVVVVVVVVVVVVNNNNNAAAAAA",
+    "NNAAAAAAAVVVVVVVVVVVVVVVVVVVVVVNNNNAAAAA",
+    "NNNNAAAAVVVVVVVVVVVVVVVVVVVVVVVVVNNNNAAA",
+    "NNNNNVVVVVVVVVVNNNNNNNNNNVVVVVVVVVVNNNAA",
+    "NVVVVVVVVVVVVNNNNNNNNNNNNNNVVVVVVVVVVVVV",
+    "VVVVVVVVVVVWNNNNNNNNNNNNNNNNNVVVVVVVVVVV",
+    "VVVVVVVVVDNNNNNNNNNNNNNNNNNNNNNVVVVVVVVV",
+    "VVVVVVVVNDNNNNNNNNNNNNNNNNNNNNNDNVVVVVVV",
+    "VVVVVNNNNDNNNNNNNNNNNNNNNNNNNNNDNNNVVVVV",
+    "VNNNDNNNNDNNNNNNNNNNNNNNNNNNNNNDNNNNNNNN",
+    "NNNNDNNNNDNNNNNNNNNNNNNNNNNNNNNDNNNNDNNN",
+    "NNNNDNNNDDDNNNNNNNNNNNNNNNNNNNDDDNNNDNNN",
+    "NNNNDNNNDDDNNNNNNNNNNNNNNNNNNNDDDNNNDNNN",
+    "NNNDDDNNDDDNNNNNNNNNNNNNNNNNNNDDDNNDDDNN",
+    "NNNDDDNNDDDNNNNNNNNNNNNNNNNNNNDDDNNDDDNN",
+    "NNNDDDNDDDDDNNNNNNNNNNNNNNNNNDDDDDNDDDNN",
+    "NNDDDDDDDDDDNNNNNNNNNNNNNNNNNDDDDDDDDDDN",
+    "NNDDDDDDDDDDNNNNNNNNNNNNNNNNNDDDDDDDDDDN",
+    "WWDDDDDDDDDDWWWWWWWWWWWWWWWWWDDDDDDDDDDW",
+    "WDDDDDDDDDDDDWWWWWWWWWWWWWWWDDDDDDDDDDDD",
+    "WWWWWWWWWWNNNNNNNNNNNNNNNNNNNNNWWWWWWWWW",
+    "WWWWWWWWWWNNNNNNNNNNNNNNNNNNNNNWWWWWWWWW",
+    "WWWWWWWWWWNNNAAAAAAAAAAAAAAANNNWWWWWWWWW",
+    "WWWWWWWWWWNNNAAAAAAAAAAAAAAANNNWWWWWWWWW",
+    "WWWWWWWWWWNNNNNNVVVVVVVVVNNNNNNWWWWWWWWW",
+    "WWWWWWWWWWNNNNNNVVVVVVVVVNNNNNNWWWWWWWWW",
+    "WWWWWWWWWWNNNNNNNNNNNNNNNNNNNNNWWWWWWWWW"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_24_nor_0_0",
+        "color": "arctic",
+        "quantity": 77
+      },
+      {
+        "id": "level_24_nor_0_1",
+        "color": "arctic",
+        "quantity": 106
+      },
+      {
+        "id": "level_24_nor_0_2",
+        "color": "arctic",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_0_3",
+        "color": "violet",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_0_4",
+        "color": "arctic",
+        "quantity": 107
+      }
+    ],
+    [
+      {
+        "id": "level_24_nor_1_0",
+        "color": "snow",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_1_1",
+        "color": "violet",
+        "quantity": 83
+      },
+      {
+        "id": "level_24_nor_1_2",
+        "color": "arctic",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_1_3",
+        "color": "violet",
+        "quantity": 28
+      },
+      {
+        "id": "level_24_nor_1_4",
+        "color": "arctic",
+        "quantity": 102
+      }
+    ],
+    [
+      {
+        "id": "level_24_nor_2_0",
+        "color": "snow",
+        "quantity": 63
+      },
+      {
+        "id": "level_24_nor_2_1",
+        "color": "aurora",
+        "quantity": 57
+      },
+      {
+        "id": "level_24_nor_2_2",
+        "color": "pine",
+        "quantity": 45
+      },
+      {
+        "id": "level_24_nor_2_3",
+        "color": "aurora",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_2_4",
+        "color": "snow",
+        "quantity": 4
+      }
+    ],
+    [
+      {
+        "id": "level_24_nor_3_0",
+        "color": "pine",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_3_1",
+        "color": "arctic",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_3_2",
+        "color": "arctic",
+        "quantity": 107
+      },
+      {
+        "id": "level_24_nor_3_3",
+        "color": "aurora",
+        "quantity": 72
+      }
+    ]
+  ]
+}

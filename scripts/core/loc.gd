@@ -49,7 +49,11 @@ const STRINGS := {
 		"claim_reward": "+%d Coin Al",
 		"play_btn": "Oyna",
 		"locked_fmt": "Kilitli — Açmak için %d bölüm tamamla (%d/%d)",
-		"extra_slot_bought": "Anahtarla yeni yuva açıldı! (%d yuva)"
+		"extra_slot_bought": "Anahtarla yeni yuva açıldı! (%d yuva)",
+		"special_challenges_title": "Özel Zorluk Modları",
+		"special_challenges_sub": "Ekstra kurallı usta meydan okumaları · Yüksek Coin ödülü!",
+		"challenge_short": "Özel Zorluk",
+		"moves_left_fmt": "Kalan Hamle: %d"
 	},
 	"en": {
 		"loading": "Loading...",
@@ -94,7 +98,11 @@ const STRINGS := {
 		"claim_reward": "Claim +%d",
 		"play_btn": "Play",
 		"locked_fmt": "Locked — Complete %d levels to unlock (%d/%d)",
-		"extra_slot_bought": "Extra slot unlocked with key! (%d slots)"
+		"extra_slot_bought": "Extra slot unlocked with key! (%d slots)",
+		"special_challenges_title": "Special Challenge Modes",
+		"special_challenges_sub": "Master puzzles with extra rules · High Coin rewards!",
+		"challenge_short": "Challenge",
+		"moves_left_fmt": "Moves Left: %d"
 	}
 }
 

@@ -1,8 +1,8 @@
 class_name LevelPillBar
 extends Control
 
-## Stitched leather/wood level plaque ("Seviye 1 (Orta)") with golden star crest
-## and a clean stitched cream progress sub-card ("340 / 1600") tucked underneath.
+## Juicy 3D Royal-Match style Level Capsule HUD ("Seviye 1 (Orta)") with bright glossy
+## purple/blue 3D capsule, golden star crest, and shiny golden progress bar underneath.
 
 var level_text: String = "Seviye 1 (Orta)"
 var progress: float = 0.0
@@ -12,7 +12,7 @@ var _visual_progress: float = 0.0
 
 
 func _ready() -> void:
-	custom_minimum_size = Vector2(460, 138)
+	custom_minimum_size = Vector2(460, 134)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	set_process(true)
 
@@ -45,79 +45,73 @@ func _draw() -> void:
 	if w < 80.0:
 		return
 
-	# Lower tucked stitched cream progress sub-card ("340 / 1600" + star progress bar)
-	var sub_w := minf(w - 52.0, 376.0)
-	var sub_rect := Rect2(Vector2((w - sub_w) * 0.5, 68.0), Vector2(sub_w, 66.0))
+	# Lower glossy white-blue capsule holding the progress counter & shiny golden bar
+	var sub_w := minf(w - 48.0, 386.0)
+	var sub_rect := Rect2(Vector2((w - sub_w) * 0.5, 66.0), Vector2(sub_w, 62.0))
 	var sub_s := StyleBoxFlat.new()
-	sub_s.bg_color = Color("#FCF4E4")
-	sub_s.border_color = Color("#C9B08E")
+	sub_s.bg_color = Color("#F8FCFF")
+	sub_s.border_color = Color("#7CBCEB")
 	sub_s.set_border_width_all(3)
-	sub_s.border_width_bottom = 5
-	sub_s.set_corner_radius_all(18)
-	sub_s.shadow_color = Color(0.25, 0.15, 0.06, 0.18)
-	sub_s.shadow_size = 6
-	sub_s.shadow_offset = Vector2(0, 3)
+	sub_s.border_width_bottom = 7
+	sub_s.set_corner_radius_all(22)
+	sub_s.shadow_color = Color(0.14, 0.24, 0.42, 0.20)
+	sub_s.shadow_size = 8
+	sub_s.shadow_offset = Vector2(0, 4)
 	sub_s.draw(get_canvas_item(), sub_rect)
-	CraftUI.draw_dashed_rounded_rect(self, Rect2(sub_rect.position + Vector2(6, 5), sub_rect.size - Vector2(12, 12)), 12.0, Color("#BA9E7B"), 1.8)
 
-	var font := ThemeDB.fallback_font
+	var font := CraftUI.get_game_font()
 	var cnt_txt := "%d / %d" % [unraveled_count, total_count]
 	var cnt_sz := font.get_string_size(cnt_txt, HORIZONTAL_ALIGNMENT_CENTER, -1, 22)
-	draw_string(font, Vector2((w - cnt_sz.x) * 0.5, sub_rect.position.y + 30.0), cnt_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color("#57361C"))
+	draw_string(font, Vector2((w - cnt_sz.x) * 0.5, sub_rect.position.y + 28.0), cnt_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color("#24528A"))
 
-	# Clean recessed progress track inside sub-card
-	var track_r := Rect2(Vector2(sub_rect.position.x + 42.0, sub_rect.position.y + 39.0), Vector2(sub_rect.size.x - 62.0, 14.0))
+	# Recessed glossy progress track
+	var track_r := Rect2(Vector2(sub_rect.position.x + 42.0, sub_rect.position.y + 36.0), Vector2(sub_rect.size.x - 62.0, 15.0))
 	var track_s := StyleBoxFlat.new()
-	track_s.bg_color = Color("#E6D4B8")
-	track_s.border_color = Color("#C4A982")
+	track_s.bg_color = Color("#D8ECFF")
+	track_s.border_color = Color("#8BC2EC")
 	track_s.set_border_width_all(2)
-	track_s.set_corner_radius_all(7)
+	track_s.set_corner_radius_all(8)
 	track_s.draw(get_canvas_item(), track_r)
 
 	var fill_w := track_r.size.x * clampf(_visual_progress, 0.0, 1.0)
 	if fill_w > 3.0:
 		var fill_s := StyleBoxFlat.new()
-		fill_s.bg_color = Color("#F5C344")
-		fill_s.set_corner_radius_all(6)
+		fill_s.bg_color = Color("#FFB81C")
+		fill_s.set_corner_radius_all(7)
 		fill_s.draw(get_canvas_item(), Rect2(track_r.position + Vector2(1, 1), Vector2(maxf(12.0, fill_w - 2.0), track_r.size.y - 2.0)))
-		draw_rect(Rect2(track_r.position + Vector2(4, 2), Vector2(maxf(6.0, fill_w - 8.0), 3.0)), Color(1, 1, 1, 0.45), true)
+		draw_rect(Rect2(track_r.position + Vector2(4, 2), Vector2(maxf(6.0, fill_w - 8.0), 4.0)), Color(1, 1, 1, 0.55), true)
 
-	_draw_star(Vector2(sub_rect.position.x + 34.0, track_r.position.y + 7.0), 15.0, Color("#F8C944"), Color("#A66E12"))
+	_draw_star(Vector2(sub_rect.position.x + 34.0, track_r.position.y + 7.5), 16.0, Color("#FFD43B"), Color("#B56900"))
 
-	# Upper stitched leather/wood plaque ("Seviye 1 (Orta)")
+	# Upper juicy 3D glossy purple/royal capsule ("Seviye 1 (Orta)")
 	var plaque_w := minf(w - 10.0, 444.0)
-	var plaque_r := Rect2(Vector2((w - plaque_w) * 0.5, 16.0), Vector2(plaque_w, 56.0))
+	var plaque_r := Rect2(Vector2((w - plaque_w) * 0.5, 14.0), Vector2(plaque_w, 58.0))
 	var pl_s := StyleBoxFlat.new()
-	pl_s.bg_color = Color("#9F6434")
-	pl_s.border_color = Color("#613615")
-	pl_s.set_border_width_all(3)
-	pl_s.border_width_bottom = 6
-	pl_s.set_corner_radius_all(24)
-	pl_s.shadow_color = Color(0.22, 0.12, 0.05, 0.26)
-	pl_s.shadow_size = 8
-	pl_s.shadow_offset = Vector2(0, 4)
+	pl_s.bg_color = Color("#8254FF")
+	pl_s.border_color = Color("#4820B8")
+	pl_s.set_border_width_all(4)
+	pl_s.border_width_bottom = 9
+	pl_s.set_corner_radius_all(28)
+	pl_s.shadow_color = Color(0.20, 0.12, 0.46, 0.28)
+	pl_s.shadow_size = 10
+	pl_s.shadow_offset = Vector2(0, 5)
 	pl_s.draw(get_canvas_item(), plaque_r)
 
-	# Warm leather/wood grain & beveled upper highlight
-	CraftUI.draw_wood_grain(self, Rect2(plaque_r.position + Vector2(18, 10), plaque_r.size - Vector2(36, 20)), Color(0.38, 0.20, 0.08, 0.22), Color(1.0, 0.88, 0.70, 0.18))
-	draw_rect(Rect2(plaque_r.position + Vector2(22, 4), Vector2(plaque_r.size.x - 44, 4.0)), Color(1.0, 0.90, 0.75, 0.28), true)
-	CraftUI.draw_dashed_rounded_rect(self, Rect2(plaque_r.position + Vector2(8, 7), plaque_r.size - Vector2(16, 17)), 16.0, Color("#ECD0A6"), 2.1)
-
-	# Small decorative brass rivets on left & right of leather/wood plaque
-	for rx: float in [plaque_r.position.x + 22.0, plaque_r.end.x - 22.0]:
-		var rc := Vector2(rx, plaque_r.position.y + 27.0)
-		draw_circle(rc, 4.5, Color("#613615"))
-		draw_circle(rc + Vector2(-0.8, -0.8), 3.0, Color("#E8C48A"))
+	# Bright glossy top specular shine bar on the level capsule
+	var hi := StyleBoxFlat.new()
+	hi.bg_color = Color(1, 1, 1, 0.34)
+	hi.set_corner_radius_all(18)
+	hi.draw(get_canvas_item(), Rect2(plaque_r.position + Vector2(18, 5), Vector2(plaque_r.size.x - 36, 16.0)))
 
 	# Top perched golden star crest
-	_draw_star(Vector2(w * 0.5, 16.0), 17.5, Color("#FFD647"), Color("#8F5710"))
+	_draw_star(Vector2(w * 0.5, 14.0), 18.5, Color("#FFE047"), Color("#A65E00"))
 
 	# Crisp bold white outlined level title
-	var fsize := 29
+	var fsize := 30
 	var sz := font.get_string_size(level_text, HORIZONTAL_ALIGNMENT_CENTER, -1, fsize)
 	var pos := Vector2((w - sz.x) * 0.5, plaque_r.position.y + 39.0)
-	for off in [Vector2(-2, 0), Vector2(2, 0), Vector2(0, -2), Vector2(0, 2)]:
-		draw_string(font, pos + off, level_text, HORIZONTAL_ALIGNMENT_LEFT, -1, fsize, Color("#4A2610"))
+	for off in [Vector2(-2.5, 0), Vector2(2.5, 0), Vector2(0, -2.5), Vector2(0, 2.5), Vector2(0, 4)]:
+		draw_string(font, pos + off, level_text, HORIZONTAL_ALIGNMENT_LEFT, -1, fsize, Color("#36158C"))
 	draw_string(font, pos, level_text, HORIZONTAL_ALIGNMENT_LEFT, -1, fsize, Color.WHITE)
 
 
@@ -130,4 +124,4 @@ func _draw_star(center: Vector2, r: float, fill: Color, border: Color) -> void:
 	draw_colored_polygon(pts, fill)
 	var closed := PackedVector2Array(pts)
 	closed.append(pts[0])
-	draw_polyline(closed, border, 2.4, true)
+	draw_polyline(closed, border, 2.6, true)

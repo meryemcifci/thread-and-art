@@ -1,0 +1,197 @@
+{
+  "id": "challenge_01_golden_butterfly",
+  "level_number": 101,
+  "collection_id": "special_challenges",
+  "title": "Altın Kelebek",
+  "subtitle": "Özel Zorluk · Sıkı Mod",
+  "difficulty": "Özel · Sıkı Mod",
+  "level_type": "special_challenge",
+  "artwork_id": "challenge_01_golden_butterfly",
+  "coin_reward": 55,
+  "gallery_reward": {
+    "id": "gallery_golden_butterfly",
+    "title": "Altın Kelebek Halısı",
+    "description": "Sıkı Mod meydan okumasından kazanılan altın kelebek."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": true,
+    "move_limit": 0,
+    "special_mechanics": [
+      "strict_mode"
+    ]
+  },
+  "color_codes": {
+    "I": "indigo",
+    "G": "gold",
+    "O": "amber",
+    "W": "cream",
+    "R": "ruby"
+  },
+  "colors": {
+    "indigo": {
+      "name": "Kraliyet Mavi",
+      "hex": "#1E2761",
+      "highlight_hex": "#3B4899",
+      "shadow_hex": "#10163B"
+    },
+    "gold": {
+      "name": "Altın",
+      "hex": "#FFB703",
+      "highlight_hex": "#FFD96B",
+      "shadow_hex": "#C48800"
+    },
+    "amber": {
+      "name": "Turuncu",
+      "hex": "#FB8500",
+      "highlight_hex": "#FFB057",
+      "shadow_hex": "#BD6000"
+    },
+    "cream": {
+      "name": "Krem",
+      "hex": "#FFF6E5",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D9C5A3"
+    },
+    "ruby": {
+      "name": "Yakut",
+      "hex": "#D90429",
+      "highlight_hex": "#FF4D6A",
+      "shadow_hex": "#94001A"
+    }
+  },
+  "tapestry_rows": [
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIGIIIIIIIIIIGIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIGIIIIIIIIGGIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIGIIIIIIGGIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIGIIIIIGIIIIGGIIIIGIIIIIIIIIII",
+    "IIIIIIIGGGGGGGGGIIGIIGGIGGGGGGGGGIIIIIII",
+    "IIIIIIGGGGGGGGGGGIIGGGIGGGGGGGGGGGIIIIII",
+    "IIIIIGWWWGGGGGGGGGIIIIGGGGGGGGGWWWGIIIII",
+    "IIIIGGWWWRRRGGGGGGGIIGGGGGGGRRRWWWGGIIII",
+    "IIIIGGWWWRRRRGGGGGGWWGGGGGGRRRRWWWGGIIII",
+    "IIIIGGGRRRRRRRGGGGIWWIGGGGRRRRRRRGGGIIII",
+    "IIIGGGGRRRRRRRGGGGIWWIGGGGRRRRRRRGGGGIII",
+    "IIIIGGGRRRRRRRGGGGIWWIGGGGRRRRRRRGGGIIII",
+    "IIIIGGGGRRRRRGGGGGIWWIGGGGGRRRRRGGGGIIII",
+    "IIIIGGGGGRRRGGGGGGIWWIGGGGGGRRRGGGGGIIII",
+    "IIIIIGGGGGGGGGGGGGIWWIGGGGGGGGGGGGGIIIII",
+    "IIIIIIGGGGGGGGGGGIIWWIIGGGGGGGGGGGIIIIII",
+    "IIIIIIIGGGGGOGGGIIIWWIIIGGGOGGGGGIIIIIII",
+    "IIIIIIIIIOOOOOOOIIIWWIIIOOOOOOOIIIIIIIII",
+    "IIIIIIIIOOOOOOOOOIIWWIIOOOOOOOOOIIIIIIII",
+    "IIIIIIIOOOOOOOOOOOIWWIOOOOOOOOOOOIIIIIII",
+    "IIIIIIOOOOWWWOOOOOIWWIOOOOOWWWOOOOIIIIII",
+    "IIIIIIOOOWWWWWOOOOIWWIOOOOWWWWWOOOIIIIII",
+    "IIIIIIOOOWWWWWOOOOIWWIOOOOWWWWWOOOIIIIII",
+    "IIIIIIOOOWWWWWOOOOIWWIOOOOWWWWWOOOIIIIII",
+    "IIIIIIOOOOWWWOOOOOOWWOOOOOOWWWOOOOIIIIII",
+    "IIIIIIIOOOOOOOOOOOIIIIOOOOOOOOOOOIIIIIII",
+    "IIIIIIIIOOOOOOOOOIIIIIIOOOOOOOOOIIIIIIII",
+    "IIIIIIIIIOOOOOOOIIIIIIIIOOOOOOOIIIIIIIII",
+    "IIIIIIIIIIIIOIIIIIIIIIIIIIIOIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "challenge_01_0_0",
+        "color": "indigo",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_01_0_1",
+        "color": "amber",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_01_0_2",
+        "color": "gold",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_01_0_3",
+        "color": "ruby",
+        "quantity": 72
+      }
+    ],
+    [
+      {
+        "id": "challenge_01_1_0",
+        "color": "indigo",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_01_1_1",
+        "color": "indigo",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_01_1_2",
+        "color": "cream",
+        "quantity": 94
+      },
+      {
+        "id": "challenge_01_1_3",
+        "color": "gold",
+        "quantity": 63
+      }
+    ],
+    [
+      {
+        "id": "challenge_01_2_0",
+        "color": "indigo",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_01_2_1",
+        "color": "amber",
+        "quantity": 77
+      },
+      {
+        "id": "challenge_01_2_2",
+        "color": "gold",
+        "quantity": 83
+      },
+      {
+        "id": "challenge_01_2_3",
+        "color": "indigo",
+        "quantity": 115
+      }
+    ],
+    [
+      {
+        "id": "challenge_01_3_0",
+        "color": "indigo",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_01_3_1",
+        "color": "indigo",
+        "quantity": 109
+      },
+      {
+        "id": "challenge_01_3_2",
+        "color": "indigo",
+        "quantity": 109
+      },
+      {
+        "id": "challenge_01_3_3",
+        "color": "indigo",
+        "quantity": 73
+      }
+    ]
+  ]
+}

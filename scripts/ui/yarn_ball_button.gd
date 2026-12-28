@@ -1,9 +1,9 @@
 class_name YarnBallButton
 extends BaseButton
 
-## Detailed 3D yarn ball & wooden yarn spool button for the lower 4x4 fabric board.
-## Both front-row (unlocked) and back-row (waiting) items render as tactile 3D wound
-## yarn balls or wooden spools with crisp high-contrast white rounded pill counters.
+## Juicy 3D Toy-Like Cylindrical Yarn Spool & Glossy Yarn Ball button.
+## Features glossy horizontal/cylindrical specular highlights, soft ground drop-shadows,
+## wound yarn grooves, crisp bold rounded pill counters, and springy scale-bounce on tap/hover!
 
 signal spool_tapped(spool_id: String)
 
@@ -22,10 +22,11 @@ var _pulse_accum: float = 0.0
 
 
 func _ready() -> void:
-	custom_minimum_size = Vector2(168, 134)
+	custom_minimum_size = Vector2(154, 130)
 	size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	pressed.connect(_on_pressed)
+	CraftUI.attach_bounce(self)
 	set_process(false)
 
 
@@ -54,7 +55,6 @@ func setup_spool(spool_data: Dictionary, color_info: Dictionary, exposed_match: 
 	base_color = Color.html(String(color_info.get("hex", "#FF9F43")))
 	highlight_color = Color.html(String(color_info.get("highlight_hex", "#FFCA8C")))
 	shadow_color = Color.html(String(color_info.get("shadow_hex", "#CC6D14")))
-	# Mix authentic wooden spools and round 3D yarn balls across the board!
 	var h := int(spool_id.hash())
 	_use_spool_style = (absi(h) % 2 == 0)
 	mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND if is_unlocked else Control.CURSOR_ARROW
@@ -76,107 +76,107 @@ func _draw() -> void:
 	var cy := size.y * 0.52
 	var press_off := 4.0 if (button_pressed and is_unlocked) else 0.0
 
-	# Slightly muted warmth for waiting back-row spools/balls while keeping full 3D yarn detail
-	var col_base := base_color if is_unlocked else base_color.lerp(Color("#B8A58E"), 0.22)
-	var col_light := highlight_color if is_unlocked else highlight_color.lerp(Color("#D8C8B4"), 0.22)
-	var col_shadow := shadow_color if is_unlocked else shadow_color.lerp(Color("#7C6852"), 0.22)
+	var col_base := base_color if is_unlocked else base_color.lerp(Color("#B8C8D8"), 0.24)
+	var col_light := highlight_color.lightened(0.14) if is_unlocked else highlight_color.lerp(Color("#DCE6F0"), 0.24)
+	var col_shadow := shadow_color if is_unlocked else shadow_color.lerp(Color("#7C8FA4"), 0.24)
 
-	# Cozy pulsing highlight ring when unlocked & matching exposed bottom stitches
+	# Vibrant pulsing glow halo when unlocked & matching exposed bottom stitches
 	if is_exposed_match:
-		var glow_a := 0.22 + 0.16 * (0.5 + 0.5 * sin(_time * 4.8))
-		var g_col := base_color
+		var glow_a := 0.28 + 0.18 * (0.5 + 0.5 * sin(_time * 5.2))
+		var g_col := base_color.lightened(0.20)
 		g_col.a = glow_a
-		draw_circle(Vector2(cx, cy + 4.0), 58.0, g_col)
+		draw_circle(Vector2(cx, cy + 4.0), 60.0, g_col)
 
 	if _use_spool_style:
-		_draw_3d_wooden_spool(Vector2(cx, cy + press_off), col_base, col_light, col_shadow)
+		_draw_glossy_3d_spool(Vector2(cx, cy + press_off), col_base, col_light, col_shadow)
 	else:
-		_draw_3d_yarn_ball(Vector2(cx, cy + press_off), col_base, col_light, col_shadow)
+		_draw_glossy_3d_yarn_ball(Vector2(cx, cy + press_off), col_base, col_light, col_shadow)
 
-	# Crisp high-contrast white rounded pill label centered on the spool/yarn ball
 	_draw_white_pill_counter(str(remaining), Vector2(cx, cy + press_off + 2.0), 25 if is_unlocked else 23)
 
 
-func _draw_3d_wooden_spool(center: Vector2, c_base: Color, c_light: Color, c_shadow: Color) -> void:
+func _draw_glossy_3d_spool(center: Vector2, c_base: Color, c_light: Color, c_shadow: Color) -> void:
 	var top_y := center.y - 30.0
 	var bot_y := center.y + 30.0
 	var rx := 46.0
 	var ry := 15.0
-	var barrel_w := 37.0
-	var wood_top := Color("#E8BA84")
-	var wood_mid := Color("#C48A50")
-	var wood_dark := Color("#875425")
-	var outline := Color("#4A2A12")
+	var barrel_w := 38.0
+	var wood_top := Color("#FAD090")
+	var wood_mid := Color("#E09644")
+	var wood_dark := Color("#914D12")
+	var outline := Color("#4D2608")
 
-	# Soft contact drop shadow on the padded linen board
-	_draw_ellipse(Vector2(center.x + 2.0, bot_y + 8.0), rx + 5.0, ry + 3.0, Color(0.24, 0.15, 0.08, 0.24))
+	# Soft ground drop shadow
+	_draw_ellipse(Vector2(center.x + 2.0, bot_y + 9.0), rx + 6.0, ry + 4.0, Color(0.12, 0.22, 0.38, 0.24))
 
-	# Bottom turned wooden flange
-	_draw_ellipse(Vector2(center.x, bot_y + 4.5), rx, ry, wood_dark)
+	# Bottom glossy 3D wooden flange
+	_draw_ellipse(Vector2(center.x, bot_y + 5.0), rx, ry, wood_dark)
 	_draw_ellipse(Vector2(center.x, bot_y), rx, ry, wood_mid)
-	_draw_ellipse(Vector2(center.x - 8.0, bot_y - 2.0), rx * 0.55, ry * 0.45, wood_top * Color(1, 1, 1, 0.6))
+	_draw_ellipse(Vector2(center.x - 10.0, bot_y - 2.5), rx * 0.52, ry * 0.42, Color(1, 0.96, 0.86, 0.55))
 	_draw_ellipse_outline(Vector2(center.x, bot_y), rx, ry, outline, 2.8)
 
-	# Cylindrical wound yarn body with 3D cylindrical shading
+	# Cylindrical 3D wound yarn barrel with glossy specular vertical band
 	var barrel_h := bot_y - top_y
 	draw_rect(Rect2(Vector2(center.x - barrel_w, top_y), Vector2(barrel_w * 2.0, barrel_h)), c_base, true)
-	draw_rect(Rect2(Vector2(center.x - barrel_w, top_y), Vector2(barrel_w * 0.52, barrel_h)), c_light * Color(1, 1, 1, 0.42), true)
-	draw_rect(Rect2(Vector2(center.x + barrel_w * 0.35, top_y), Vector2(barrel_w * 0.65, barrel_h)), c_shadow * Color(1, 1, 1, 0.52), true)
+	draw_rect(Rect2(Vector2(center.x - barrel_w + 4.0, top_y), Vector2(barrel_w * 0.56, barrel_h)), c_light * Color(1, 1, 1, 0.55), true)
+	draw_rect(Rect2(Vector2(center.x - barrel_w + 10.0, top_y), Vector2(barrel_w * 0.22, barrel_h)), Color(1, 1, 1, 0.32), true)
+	draw_rect(Rect2(Vector2(center.x + barrel_w * 0.34, top_y), Vector2(barrel_w * 0.66, barrel_h)), c_shadow * Color(1, 1, 1, 0.52), true)
 
-	# Curved wound thread coils wrapping around the wooden spool
+	# Curved wound thread texture grooves
 	for i in range(6):
 		var cy_coil := lerpf(top_y + 8.0, bot_y - 4.0, float(i) / 5.0)
 		_draw_arc_curve(Vector2(center.x, cy_coil + 2.0), barrel_w - 1.0, 7.5, c_shadow, 2.8)
 		_draw_arc_curve(Vector2(center.x, cy_coil), barrel_w - 1.5, 7.0, c_base, 2.6)
-		_draw_arc_curve(Vector2(center.x - barrel_w * 0.20, cy_coil - 1.2), barrel_w * 0.44, 4.5, c_light * Color(1, 1, 1, 0.65), 1.8)
+		_draw_arc_curve(Vector2(center.x - barrel_w * 0.20, cy_coil - 1.3), barrel_w * 0.46, 4.5, Color(1, 1, 1, 0.48), 2.0)
 
 	draw_line(Vector2(center.x - barrel_w, top_y), Vector2(center.x - barrel_w, bot_y), outline, 2.8, true)
 	draw_line(Vector2(center.x + barrel_w, top_y), Vector2(center.x + barrel_w, bot_y), outline, 2.8, true)
 
-	# Top turned wooden flange with center spindle hole
-	_draw_ellipse(Vector2(center.x, top_y + 4.0), rx, ry, wood_dark)
+	# Top glossy 3D wooden flange with specular reflection & spindle hole
+	_draw_ellipse(Vector2(center.x, top_y + 4.5), rx, ry, wood_dark)
 	_draw_ellipse(Vector2(center.x, top_y), rx, ry, wood_top)
-	_draw_ellipse(Vector2(center.x - 10.0, top_y - 2.5), rx * 0.48, ry * 0.40, Color(1.0, 0.94, 0.82, 0.65))
+	_draw_ellipse(Vector2(center.x - 12.0, top_y - 3.0), rx * 0.46, ry * 0.38, Color(1.0, 1.0, 1.0, 0.68))
 	_draw_ellipse(Vector2(center.x, top_y), rx * 0.24, ry * 0.28, wood_dark)
 	_draw_ellipse_outline(Vector2(center.x, top_y), rx, ry, outline, 2.8)
 
 
-func _draw_3d_yarn_ball(center: Vector2, c_base: Color, c_light: Color, c_shadow: Color) -> void:
+func _draw_glossy_3d_yarn_ball(center: Vector2, c_base: Color, c_light: Color, c_shadow: Color) -> void:
 	var r := 47.0
 	var deep := c_shadow.darkened(0.26)
-	var outline := Color("#4A2A12")
+	var outline := Color("#3D2414")
 
-	# Cute dangling curly yarn tail extending to the right
+	# Playful curly yarn tail
 	var tail := PackedVector2Array([
 		center + Vector2(r * 0.55, r * 0.68),
 		center + Vector2(r * 0.88, r * 0.86),
-		center + Vector2(r * 1.12, r * 0.78)
+		center + Vector2(r * 1.10, r * 0.76)
 	])
 	draw_polyline(tail, outline, 6.2, true)
 	draw_polyline(tail, c_base, 3.6, true)
 
-	# Ground drop shadow
-	draw_circle(center + Vector2(2.0, 6.0), r * 0.96, Color(0.24, 0.15, 0.08, 0.24))
+	# Soft ground drop shadow
+	draw_circle(center + Vector2(2.0, 7.0), r * 0.96, Color(0.12, 0.22, 0.38, 0.24))
 
-	# Base plush sphere
+	# Plump 3D shaded sphere
 	draw_circle(center, r, deep)
-	draw_circle(center + Vector2(-1.8, -1.8), r * 0.94, c_base)
+	draw_circle(center + Vector2(-2.0, -2.0), r * 0.93, c_base)
 
-	# Layered criss-crossing wound yarn bundles wrapping around the sphere
+	# Layered criss-crossing wound yarn strands
 	for i in range(-2, 3):
 		var off := float(i) * 12.5
 		var chord := sqrt(maxf(8.0, r * r - off * off)) * 0.84
 		_draw_curved_strand(center + Vector2(off * 0.36, off * 0.68), chord, 0.44, c_shadow, 3.4)
-		_draw_curved_strand(center + Vector2(off * 0.36, off * 0.68 - 1.8), chord * 0.94, 0.44, c_light * Color(1, 1, 1, 0.55), 2.0)
+		_draw_curved_strand(center + Vector2(off * 0.36, off * 0.68 - 1.8), chord * 0.94, 0.44, c_light * Color(1, 1, 1, 0.60), 2.1)
 
 	for i in range(-2, 3):
 		var off := float(i) * 13.0
 		var chord := sqrt(maxf(8.0, r * r - off * off)) * 0.78
-		_draw_curved_strand(center + Vector2(-off * 0.54, off * 0.48), chord, -0.68, c_shadow * Color(1, 1, 1, 0.72), 3.0)
-		_draw_curved_strand(center + Vector2(-off * 0.54, off * 0.48 - 1.6), chord * 0.90, -0.68, c_light * Color(1, 1, 1, 0.50), 1.8)
+		_draw_curved_strand(center + Vector2(-off * 0.54, off * 0.48), chord, -0.68, c_shadow * Color(1, 1, 1, 0.70), 3.0)
+		_draw_curved_strand(center + Vector2(-off * 0.54, off * 0.48 - 1.6), chord * 0.90, -0.68, c_light * Color(1, 1, 1, 0.52), 1.9)
 
-	# Soft top-left plush specular sheen + crisp outline
-	draw_circle(center + Vector2(-15.0, -16.0), 12.0, c_light * Color(1, 1, 1, 0.46))
+	# Juicy white toy-like glossy specular highlight blobs on upper-left
+	draw_circle(center + Vector2(-16.0, -17.0), 13.5, Color(1, 1, 1, 0.45))
+	draw_circle(center + Vector2(-6.0, -26.0), 5.5, Color(1, 1, 1, 0.55))
 	draw_arc(center, r, 0.0, TAU, 30, outline, 2.8, true)
 
 
@@ -192,22 +192,22 @@ func _draw_curved_strand(mid: Vector2, half_len: float, angle: float, col: Color
 
 
 func _draw_white_pill_counter(txt: String, center_pos: Vector2, font_size: int) -> void:
-	var font := ThemeDB.fallback_font
+	var font := CraftUI.get_game_font()
 	var sz := font.get_string_size(txt, HORIZONTAL_ALIGNMENT_CENTER, -1, font_size)
 	var pw := maxf(58.0, sz.x + 22.0)
 	var ph := float(font_size) + 12.0
 	var pr := Rect2(center_pos - Vector2(pw * 0.5, ph * 0.5), Vector2(pw, ph))
 	var s := StyleBoxFlat.new()
-	s.bg_color = Color(1.0, 0.99, 0.96, 0.96) if is_unlocked else Color(0.96, 0.93, 0.87, 0.90)
-	s.border_color = Color("#5A381C")
+	s.bg_color = Color(1.0, 1.0, 1.0, 0.97) if is_unlocked else Color(0.95, 0.97, 1.0, 0.90)
+	s.border_color = Color("#2B4870")
 	s.set_border_width_all(2)
-	s.border_width_bottom = 3
-	s.set_corner_radius_all(14)
-	s.shadow_color = Color(0.20, 0.12, 0.05, 0.18)
-	s.shadow_size = 4
+	s.border_width_bottom = 4
+	s.set_corner_radius_all(15)
+	s.shadow_color = Color(0.12, 0.20, 0.34, 0.20)
+	s.shadow_size = 5
 	s.shadow_offset = Vector2(0, 2)
 	s.draw(get_canvas_item(), pr)
-	var txt_col := Color("#3A2010") if is_unlocked else Color("#6D533C")
+	var txt_col := Color("#1E3454") if is_unlocked else Color("#5C6F88")
 	draw_string(font, Vector2(center_pos.x - sz.x * 0.5, center_pos.y + sz.y * 0.28), txt, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, txt_col)
 
 

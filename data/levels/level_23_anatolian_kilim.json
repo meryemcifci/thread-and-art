@@ -1,0 +1,255 @@
+{
+  "id": "level_23_anatolian_kilim",
+  "level_number": 23,
+  "collection_id": "col_world_art",
+  "title": "Anadolu Kilim Motifi",
+  "subtitle": "Dünya Sanatı · Bölüm 5",
+  "difficulty": "Çok Zor",
+  "level_type": "designed",
+  "artwork_id": "level_23_anatolian_kilim",
+  "coin_reward": 60,
+  "gallery_reward": {
+    "id": "gallery_anatolian_kilim",
+    "title": "Anadolu Kilimi",
+    "description": "Geleneksel kök boya geometrik Anadolu dokuma halısı."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "R": "madder",
+    "I": "indigo",
+    "C": "wool",
+    "Y": "saffron",
+    "T": "teal"
+  },
+  "colors": {
+    "madder": {
+      "name": "Kök Kırmızı",
+      "hex": "#B83227",
+      "highlight_hex": "#E05A4F",
+      "shadow_hex": "#7D1D15"
+    },
+    "indigo": {
+      "name": "Çivit Mavi",
+      "hex": "#1F3A68",
+      "highlight_hex": "#43649E",
+      "shadow_hex": "#102140"
+    },
+    "wool": {
+      "name": "Yün Krem",
+      "hex": "#F7ECD5",
+      "highlight_hex": "#FFF9EC",
+      "shadow_hex": "#CFC0A3"
+    },
+    "saffron": {
+      "name": "Safran Sarı",
+      "hex": "#E6A82E",
+      "highlight_hex": "#FFCC66",
+      "shadow_hex": "#AB7614"
+    },
+    "teal": {
+      "name": "Turkuaz",
+      "hex": "#268C82",
+      "highlight_hex": "#52BDB3",
+      "shadow_hex": "#145952"
+    }
+  },
+  "tapestry_rows": [
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIYYY",
+    "YYYIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIYYY",
+    "YYYIIRRRRRRRRRRRRRRTTRRRRRRRRRRRRRRIIYYY",
+    "YYYIIRCCCCCRRRRRRRTTTTRRRRRRRCCCCCRIIYYY",
+    "YYYIIRCTTTCRRRRRRTTTTTTRRRRRRCTTTCRIIYYY",
+    "YYYIIRCTTTCRRRRRTTTCCTTTRRRRRCTTTCRIIYYY",
+    "YYYIIRCTTTCRRRRTTTCCCCTTTRRRRCTTTCRIIYYY",
+    "YYYIIRCCCCCRRRTTTCCCCCCTTTRRRCCCCCRIIYYY",
+    "YYYIIRRRRRRRRTTTCCCCCCCCTTTRRRRRRRRIIYYY",
+    "YYYIIRRRRRRRTTTCCCCIICCCCTTTRRRRRRRIIYYY",
+    "YYYIIRRRRRRTTTCCCCIIIICCCCTTTRRRRRRIIYYY",
+    "YYYIIRRRRRTTTCCCCIIIIIICCCCTTTRRRRRIIYYY",
+    "YYYIIRRRRTTTCCCCIIIIIIIICCCCTTTRRRRIIYYY",
+    "YYYIIRRRTTTCCCCIIIIYYIIIICCCCTTTRRRIIYYY",
+    "YYYIIRRTTTCCCCIIIIYYYYIIIICCCCTTTRRIIYYY",
+    "YYYIIRTTTCCCCIIIIYYYYYYIIIICCCCTTTRIIYYY",
+    "YYYIITTTCCCCIIIIYYYYYYYYIIIICCCCTTTIIYYY",
+    "YYYIITTTCCCCIIIIYYYYYYYYIIIICCCCTTTIIYYY",
+    "YYYIIRTTTCCCCIIIIYYYYYYIIIICCCCTTTRIIYYY",
+    "YYYIIRRTTTCCCCIIIIYYYYIIIICCCCTTTRRIIYYY",
+    "YYYIIRRRTTTCCCCIIIIYYIIIICCCCTTTRRRIIYYY",
+    "YYYIIRRRRTTTCCCCIIIIIIIICCCCTTTRRRRIIYYY",
+    "YYYIIRRRRRTTTCCCCIIIIIICCCCTTTRRRRRIIYYY",
+    "YYYIIRRRRRRTTTCCCCIIIICCCCTTTRRRRRRIIYYY",
+    "YYYIIRRRRRRRTTTCCCCIICCCCTTTRRRRRRRIIYYY",
+    "YYYIIRRRRRRRRTTTCCCCCCCCTTTRRRRRRRRIIYYY",
+    "YYYIIRCCCCCRRRTTTCCCCCCTTTRRRCCCCCRIIYYY",
+    "YYYIIRCTTTCRRRRTTTCCCCTTTRRRRCTTTCRIIYYY",
+    "YYYIIRCTTTCRRRRRTTTCCTTTRRRRRCTTTCRIIYYY",
+    "YYYIIRCTTTCRRRRRRTTTTTTRRRRRRCTTTCRIIYYY",
+    "YYYIIRCCCCCRRRRRRRTTTTRRRRRRRCCCCCRIIYYY",
+    "YYYIIRRRRRRRRRRRRRRTTRRRRRRRRRRRRRRIIYYY",
+    "YYYIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIYYY",
+    "YYYIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_23_ana_0_0",
+        "color": "saffron",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_0_1",
+        "color": "wool",
+        "quantity": 84
+      },
+      {
+        "id": "level_23_ana_0_2",
+        "color": "wool",
+        "quantity": 73
+      },
+      {
+        "id": "level_23_ana_0_3",
+        "color": "teal",
+        "quantity": 61
+      },
+      {
+        "id": "level_23_ana_0_4",
+        "color": "indigo",
+        "quantity": 18
+      },
+      {
+        "id": "level_23_ana_0_5",
+        "color": "wool",
+        "quantity": 15
+      },
+      {
+        "id": "level_23_ana_0_6",
+        "color": "teal",
+        "quantity": 9
+      }
+    ],
+    [
+      {
+        "id": "level_23_ana_1_0",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_1_1",
+        "color": "indigo",
+        "quantity": 77
+      },
+      {
+        "id": "level_23_ana_1_2",
+        "color": "madder",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_1_3",
+        "color": "madder",
+        "quantity": 53
+      },
+      {
+        "id": "level_23_ana_1_4",
+        "color": "saffron",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_1_5",
+        "color": "madder",
+        "quantity": 24
+      },
+      {
+        "id": "level_23_ana_1_6",
+        "color": "wool",
+        "quantity": 3
+      }
+    ],
+    [
+      {
+        "id": "level_23_ana_2_0",
+        "color": "madder",
+        "quantity": 90
+      },
+      {
+        "id": "level_23_ana_2_1",
+        "color": "saffron",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_2_2",
+        "color": "indigo",
+        "quantity": 39
+      },
+      {
+        "id": "level_23_ana_2_3",
+        "color": "wool",
+        "quantity": 57
+      },
+      {
+        "id": "level_23_ana_2_4",
+        "color": "saffron",
+        "quantity": 38
+      },
+      {
+        "id": "level_23_ana_2_5",
+        "color": "indigo",
+        "quantity": 12
+      },
+      {
+        "id": "level_23_ana_2_6",
+        "color": "madder",
+        "quantity": 3
+      }
+    ],
+    [
+      {
+        "id": "level_23_ana_3_0",
+        "color": "teal",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_3_1",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_3_2",
+        "color": "saffron",
+        "quantity": 107
+      },
+      {
+        "id": "level_23_ana_3_3",
+        "color": "madder",
+        "quantity": 43
+      },
+      {
+        "id": "level_23_ana_3_4",
+        "color": "teal",
+        "quantity": 27
+      },
+      {
+        "id": "level_23_ana_3_5",
+        "color": "saffron",
+        "quantity": 9
+      },
+      {
+        "id": "level_23_ana_3_6",
+        "color": "saffron",
+        "quantity": 9
+      }
+    ]
+  ]
+}

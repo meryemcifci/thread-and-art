@@ -1,0 +1,268 @@
+{
+  "id": "challenge_05_royal_peacock",
+  "level_number": 105,
+  "collection_id": "special_challenges",
+  "title": "Kraliyet Tavus Kuşu",
+  "subtitle": "Özel Zorluk · Usta Modu (2 Yuva + Sıkı)",
+  "difficulty": "Usta Meydan Okuma",
+  "level_type": "special_challenge",
+  "artwork_id": "challenge_05_royal_peacock",
+  "coin_reward": 110,
+  "gallery_reward": {
+    "id": "gallery_royal_peacock",
+    "title": "Kraliyet Tavus Halısı",
+    "description": "En zorlu usta meydan okumasının taçlı ödülü."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 2,
+    "storage_slots": 2,
+    "strict_color_mode": true,
+    "move_limit": 0,
+    "special_mechanics": [
+      "two_slots",
+      "strict_mode"
+    ]
+  },
+  "color_codes": {
+    "C": "cream",
+    "E": "emerald",
+    "T": "teal",
+    "B": "sapphire",
+    "Y": "gold"
+  },
+  "colors": {
+    "cream": {
+      "name": "Krem",
+      "hex": "#FAF0DC",
+      "highlight_hex": "#FFFDF7",
+      "shadow_hex": "#D6C6A7"
+    },
+    "emerald": {
+      "name": "Zümrüt",
+      "hex": "#1B8A5A",
+      "highlight_hex": "#46BA86",
+      "shadow_hex": "#0E5737"
+    },
+    "teal": {
+      "name": "Turkuaz",
+      "hex": "#2EC4B6",
+      "highlight_hex": "#72E8DD",
+      "shadow_hex": "#19857B"
+    },
+    "sapphire": {
+      "name": "Safir",
+      "hex": "#1D4ED8",
+      "highlight_hex": "#5783FA",
+      "shadow_hex": "#102E85"
+    },
+    "gold": {
+      "name": "Altın",
+      "hex": "#FFB703",
+      "highlight_hex": "#FFD96B",
+      "shadow_hex": "#C48800"
+    }
+  },
+  "tapestry_rows": [
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCYYCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCEEEEYYYYEEEECCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCEEEEEEYBBYEEEEEECCCCCCCCCCCC",
+    "CCCCCCCCCCYYYEEEEEYYYYEEEEEYYYCCCCCCCCCC",
+    "CCCCCCCCCYYBYYEEEEEYYEEEEEYYBYYCCCCCCCCC",
+    "CCCCCCCCEYBBBYETTTTTYTTTTEYBBBYECCCCCCCC",
+    "CCCCCCCCEYYBYYTTTTYTTYTTTTYYBYYECCCCCCCC",
+    "CCCCCCCEEEYYYTTTTTTTTTTTTTTYYYEEECCCCCCC",
+    "CCCCCCEEEEETTTTTTTBBBBTTTTTTTEEEEECCCCCC",
+    "CCCCCCEEEETTTTTTTTBBBYTTTTTTTTEEEECCCCCC",
+    "CCCCCEEYYYTTYYYTTBBBBYYYYYYYTTYYYEECCCCC",
+    "CCCCCEYYBYYYYBYYTTBBBYTTYYBYYYYBYYECCCCC",
+    "CCCCCEYBBBYYBBBYTTBBBBTTYBBBYYBBBYECCCCC",
+    "CCCCEEYYBYYYYBYYTTBBBBTTYYBYYYYBYYEECCCC",
+    "CCCCEEEYYYTTYYYTTTBBBBTTTYYYTTYYYEEECCCC",
+    "CCCCEEEETTTTTTTTTTBBBBTTTTTTTTTTEEEECCCC",
+    "CCCCEEEETTTTTTTTTTBBBBTTTTTTTTTTEEEECCCC",
+    "CCCCEEEETTTTTTTTTBBBBBBTTTTTTTTTEEEECCCC",
+    "CCCCEEEETTTTTTTTBBBBBBBBTTTTTTTTEEEECCCC",
+    "CCCCEEEETTTTTTTTBBBBBBBBTTTTTTTTEEEECCCC",
+    "CCCCCEEEETTTTTTTBBBBBBBBTTTTTTTEEEECCCCC",
+    "CCCCCEEEETTTTTTBBBBBBBBBBTTTTTTEEEECCCCC",
+    "CCCCCEEEEETTTTTBBBBBBBBBBTTTTTEEEEECCCCC",
+    "CCCCCCEEEETTTTTBBBBBBBBBBTTTTTEEEECCCCCC",
+    "CCCCCCEEEEETTTTBBBBBBBBBBTTTTEEEEECCCCCC",
+    "CCCCCCCEEEEETTTBBBBBBBBBBTTTEEEEECCCCCCC",
+    "CCCCCCCCCCCCCCCCBBBBBBBBCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCBBBBBBBBCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCBBBBBBBBCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCBBBBBBCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCBBBBCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "challenge_05_0_0",
+        "color": "cream",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_0_1",
+        "color": "teal",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_0_2",
+        "color": "teal",
+        "quantity": 63
+      },
+      {
+        "id": "challenge_05_0_3",
+        "color": "teal",
+        "quantity": 60
+      },
+      {
+        "id": "challenge_05_0_4",
+        "color": "gold",
+        "quantity": 28
+      },
+      {
+        "id": "challenge_05_0_5",
+        "color": "emerald",
+        "quantity": 6
+      },
+      {
+        "id": "challenge_05_0_6",
+        "color": "gold",
+        "quantity": 4
+      },
+      {
+        "id": "challenge_05_0_7",
+        "color": "gold",
+        "quantity": 3
+      }
+    ],
+    [
+      {
+        "id": "challenge_05_1_0",
+        "color": "cream",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_1_1",
+        "color": "cream",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_1_2",
+        "color": "gold",
+        "quantity": 47
+      },
+      {
+        "id": "challenge_05_1_3",
+        "color": "emerald",
+        "quantity": 71
+      },
+      {
+        "id": "challenge_05_1_4",
+        "color": "sapphire",
+        "quantity": 13
+      },
+      {
+        "id": "challenge_05_1_5",
+        "color": "cream",
+        "quantity": 32
+      },
+      {
+        "id": "challenge_05_1_6",
+        "color": "cream",
+        "quantity": 7
+      },
+      {
+        "id": "challenge_05_1_7",
+        "color": "cream",
+        "quantity": 7
+      }
+    ],
+    [
+      {
+        "id": "challenge_05_2_0",
+        "color": "cream",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_2_1",
+        "color": "cream",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_2_2",
+        "color": "sapphire",
+        "quantity": 52
+      },
+      {
+        "id": "challenge_05_2_3",
+        "color": "cream",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_2_4",
+        "color": "gold",
+        "quantity": 14
+      },
+      {
+        "id": "challenge_05_2_5",
+        "color": "teal",
+        "quantity": 2
+      },
+      {
+        "id": "challenge_05_2_6",
+        "color": "teal",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "challenge_05_3_0",
+        "color": "emerald",
+        "quantity": 103
+      },
+      {
+        "id": "challenge_05_3_1",
+        "color": "sapphire",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_05_3_2",
+        "color": "gold",
+        "quantity": 23
+      },
+      {
+        "id": "challenge_05_3_3",
+        "color": "cream",
+        "quantity": 74
+      },
+      {
+        "id": "challenge_05_3_4",
+        "color": "cream",
+        "quantity": 68
+      },
+      {
+        "id": "challenge_05_3_5",
+        "color": "emerald",
+        "quantity": 1
+      },
+      {
+        "id": "challenge_05_3_6",
+        "color": "emerald",
+        "quantity": 1
+      }
+    ]
+  ]
+}

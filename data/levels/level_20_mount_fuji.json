@@ -1,0 +1,215 @@
+{
+  "id": "level_20_mount_fuji",
+  "level_number": 20,
+  "collection_id": "col_world_art",
+  "title": "Fuji ve Kiraz Çiçeği",
+  "subtitle": "Dünya Sanatı · Bölüm 2",
+  "difficulty": "Zor",
+  "level_type": "designed",
+  "artwork_id": "level_20_mount_fuji",
+  "coin_reward": 50,
+  "gallery_reward": {
+    "id": "gallery_mount_fuji",
+    "title": "Fuji & Sakura Halısı",
+    "description": "Kızıl güneş ve kiraz çiçekleri eşliğinde Fuji Dağı."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "S": "sunrise",
+    "R": "sun",
+    "I": "indigo",
+    "W": "snow",
+    "P": "sakura"
+  },
+  "colors": {
+    "sunrise": {
+      "name": "Şafak Krem",
+      "hex": "#FCE4D6",
+      "highlight_hex": "#FFF6F0",
+      "shadow_hex": "#D9B8A5"
+    },
+    "sun": {
+      "name": "Kızıl Güneş",
+      "hex": "#E63946",
+      "highlight_hex": "#FF707B",
+      "shadow_hex": "#A81C27"
+    },
+    "indigo": {
+      "name": "Fuji Lacivert",
+      "hex": "#2B3A67",
+      "highlight_hex": "#5064A1",
+      "shadow_hex": "#182240"
+    },
+    "snow": {
+      "name": "Kar Beyaz",
+      "hex": "#FFFFFF",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D4DCE6"
+    },
+    "sakura": {
+      "name": "Sakura Pembe",
+      "hex": "#F48FB1",
+      "highlight_hex": "#FFC1D6",
+      "shadow_hex": "#BF587C"
+    }
+  },
+  "tapestry_rows": [
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSPPPSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSPPPSSSSSSPPPPPSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSPPPPPSSSSSPPWPPSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSPPWPPSSIIIPPPPPSSSSSSSSSSRRRRRSSSSSSSS",
+    "SSPPPPPIPPPISPPPSSSSSSSSSSRRRRRRRSSSSSSS",
+    "SIIPPPIPPPPPSSSSSSSSSSSSSRRRRRRRRRSSSSSS",
+    "IIIISSSPPWPPSSSSSSSSSSSSRRRRRRRRRRRSSSSS",
+    "SSSSSSSPPPPPSSSSSSSSSSSSRRRRRRRRRRRSSSSS",
+    "SSSSSPPPPPPPPSSSSSSSSSSSRRRRRRRRRRRSSSSS",
+    "SSSSPPPPPPPPPPSSSSSSSSSSRRRRRRRRRRRSSSSS",
+    "SSSSPPWPPPPWPPSSSSSSWSSSRRRRRRRRRRRSSSSS",
+    "SPPPPPPPPPPPPPSSSSSSWSSSSRRRRRRRRRSSSSSS",
+    "PPPPPPPPSSPPPSSSSSSWWWSSSSRRRRRRRSSSSSSS",
+    "PPWPPSSSSSSSSSSSSSWWWWWSSSSRRRRRSSSSSSSS",
+    "PPPPPSSSSSSSSSSSSWWWWWWWSSSSSSSSSSSSSSSS",
+    "SPPPSSSSSSSSSSSSIWWWWWWWISSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSIWWWWWWWWWSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSIWWWWWWWWWWWSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSWWWWWWWWWWWWWSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSWWWWWWWWWWWWWWWSSSSSSSSSSSS",
+    "SSSSSSSSSSSSIIIWWIIIIWWIIIIIISSSSSSSSSSS",
+    "SSSSSSSSSSSIIIIWIIIIIWIIIIIIIISSSSSSSSSS",
+    "SSSSSSSSSSIIIIIWIIIIIWIIIIIIIISSSSSSSSSS",
+    "SSSSSSSSSIIIIIIIIIIIIIIIIIIIIIISSSSSSSSS",
+    "SSSSSSSSIIIIIIIIIIIIIIIIIIIIIIIISSSSSSSS",
+    "SSSSSSSIIIIIIIIIIIIIIIIIIIIIIIIIISSSSSSS",
+    "SSSSSSSIIIIIIIIIIIIIIIIIIIIIIIIIIISSSSSS",
+    "SSSSSSIIIIIIIIIIIIIIIIIIIIIIIIIIIIISSSSS",
+    "SSSSSIIIIIIIIIIIIIIIIIIIIIIIIIIIIIISSSSS",
+    "SSSSIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIISSSS",
+    "SSSIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIISSS",
+    "SSIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIISS",
+    "SIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIS",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIWWWWWWWWWWWIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIWWWWWWWWWWWIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_20_mou_0_0",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_0_1",
+        "color": "sunrise",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_0_2",
+        "color": "sunrise",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_0_3",
+        "color": "sunrise",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_0_4",
+        "color": "indigo",
+        "quantity": 5
+      }
+    ],
+    [
+      {
+        "id": "level_20_mou_1_0",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_1_1",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_1_2",
+        "color": "sakura",
+        "quantity": 83
+      },
+      {
+        "id": "level_20_mou_1_3",
+        "color": "sun",
+        "quantity": 97
+      },
+      {
+        "id": "level_20_mou_1_4",
+        "color": "sunrise",
+        "quantity": 21
+      }
+    ],
+    [
+      {
+        "id": "level_20_mou_2_0",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_2_1",
+        "color": "sunrise",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_2_2",
+        "color": "indigo",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_2_3",
+        "color": "sunrise",
+        "quantity": 73
+      },
+      {
+        "id": "level_20_mou_2_4",
+        "color": "snow",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "level_20_mou_3_0",
+        "color": "sunrise",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_3_1",
+        "color": "snow",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_3_2",
+        "color": "sunrise",
+        "quantity": 107
+      },
+      {
+        "id": "level_20_mou_3_3",
+        "color": "sakura",
+        "quantity": 34
+      },
+      {
+        "id": "level_20_mou_3_4",
+        "color": "sakura",
+        "quantity": 2
+      }
+    ]
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "level_21_koi_pond",
+  "level_number": 21,
+  "collection_id": "col_world_art",
+  "title": "Koi Balığı Göleti",
+  "subtitle": "Dünya Sanatı · Bölüm 3",
+  "difficulty": "Çok Zor",
+  "level_type": "designed",
+  "artwork_id": "level_21_koi_pond",
+  "coin_reward": 55,
+  "gallery_reward": {
+    "id": "gallery_koi_pond",
+    "title": "Koi Göleti Halısı",
+    "description": "Nilüfer yaprakları arasında süzülen ikiz koi balıkları."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "T": "pond",
+    "O": "koi",
+    "W": "white",
+    "G": "lily",
+    "P": "lotus"
+  },
+  "colors": {
+    "pond": {
+      "name": "Gölet Turkuaz",
+      "hex": "#1D6F72",
+      "highlight_hex": "#3E9EA1",
+      "shadow_hex": "#0F474A"
+    },
+    "koi": {
+      "name": "Koi Turuncu",
+      "hex": "#F3722C",
+      "highlight_hex": "#FFA069",
+      "shadow_hex": "#B84A11"
+    },
+    "white": {
+      "name": "İnci Beyaz",
+      "hex": "#FFF9F0",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D6CEBF"
+    },
+    "lily": {
+      "name": "Nilüfer Yeşil",
+      "hex": "#43AA8B",
+      "highlight_hex": "#76D4B8",
+      "shadow_hex": "#26735C"
+    },
+    "lotus": {
+      "name": "Lotus Pembe",
+      "hex": "#F9629F",
+      "highlight_hex": "#FF9BC3",
+      "shadow_hex": "#BD336B"
+    }
+  },
+  "tapestry_rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTGGGTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTGGGGGGGTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTGGGGGGGGGTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTGGGGGGGGTTTTTTTTTTTTTTTTTTTGGGGGTTTTT",
+    "TTGGGGGGGTTTTTTTTTTTTTTTTTTTTGGGGGGGTTTT",
+    "TTGGGGGTTTTTTTTTTTTTTTTTTTTTTGGGGGGGTTTT",
+    "TTGGGGGGGGTTTTTTTTTTTTTTTTTTTGGGGGGGTTTT",
+    "TTTGGGGGGGGGTTTTTTTTTTTTTTTTTGGGGGGGTTTT",
+    "TTTGGGGGGGGGTTTTTTTTTTTTTTTTTGGGGGOGTTTT",
+    "TTTTGGGGGGGTTTOOOOOOOOOOOTTTTTGGGOOTTTTT",
+    "TTTTTTGGGTTTOOOOOWOOOWWWOOOTTTTOOOOTTTTT",
+    "TTTTTTTTTTTOOOOOWWWOOWWWOOOOTOOOOOOTTTTT",
+    "TTTTTTTTTTOOOOOWWWWWOWWWOOOOOOOOOOOTTTTT",
+    "TTTTTTTTTTTOOOOOWWWOOOOOOOOOTOOOOOOTTTTT",
+    "TTTTTTTTTTTTOOOOOWOOOOOOOOOTTTTOOOOTTTTT",
+    "TTTTTTTTTTTTTTOOOOOOOOOOOTTTTTTTTOOTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTOTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTWTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTWWTTTTTTTTWWWWWWWWWWWTTTTTTTTTTTTT",
+    "TTTTTTWWWWTTTTWWWOOOWWWOWWWWWTTTTTTTTTTT",
+    "TTTTTTWWWWWWTWWWWOOOWWOOOWWWWWTTTTTTTTTT",
+    "TTTTTTWWWWWWWWWWWOOOWOOOOOWWWWWTGGGTTTTT",
+    "TTTTTTWWWWWWTWWWWWWWWWOOOWWWWWGGGGGGGTTT",
+    "TTTTTTWWWWTTTTWWWWWWWWWOWWWWWGGGGGGGGGTT",
+    "TTTTTTWWTTTTTTTTWWWWWWWWWWWTTGGGPPPGGGTT",
+    "TTTTTTWTTTTTTTTTTTTTTTTTTTTTTTTPPPPPGGGT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTPPWPPGGGT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTPPPPPGGGT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTGGPPPGGGTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTGGGGGGGGGTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTGGGGGGGTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTGGGTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_21_koi_0_0",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_0_1",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_0_2",
+        "color": "koi",
+        "quantity": 69
+      },
+      {
+        "id": "level_21_koi_0_3",
+        "color": "pond",
+        "quantity": 56
+      },
+      {
+        "id": "level_21_koi_0_4",
+        "color": "pond",
+        "quantity": 37
+      },
+      {
+        "id": "level_21_koi_0_5",
+        "color": "lily",
+        "quantity": 24
+      },
+      {
+        "id": "level_21_koi_0_6",
+        "color": "pond",
+        "quantity": 8
+      }
+    ],
+    [
+      {
+        "id": "level_21_koi_1_0",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_1_1",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_1_2",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_1_3",
+        "color": "koi",
+        "quantity": 42
+      },
+      {
+        "id": "level_21_koi_1_4",
+        "color": "lotus",
+        "quantity": 20
+      },
+      {
+        "id": "level_21_koi_1_5",
+        "color": "pond",
+        "quantity": 25
+      },
+      {
+        "id": "level_21_koi_1_6",
+        "color": "koi",
+        "quantity": 7
+      }
+    ],
+    [
+      {
+        "id": "level_21_koi_2_0",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_2_1",
+        "color": "lily",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_2_2",
+        "color": "white",
+        "quantity": 40
+      },
+      {
+        "id": "level_21_koi_2_3",
+        "color": "pond",
+        "quantity": 100
+      },
+      {
+        "id": "level_21_koi_2_4",
+        "color": "pond",
+        "quantity": 42
+      },
+      {
+        "id": "level_21_koi_2_5",
+        "color": "white",
+        "quantity": 1
+      },
+      {
+        "id": "level_21_koi_2_6",
+        "color": "pond",
+        "quantity": 6
+      }
+    ],
+    [
+      {
+        "id": "level_21_koi_3_0",
+        "color": "white",
+        "quantity": 97
+      },
+      {
+        "id": "level_21_koi_3_1",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_3_2",
+        "color": "pond",
+        "quantity": 107
+      },
+      {
+        "id": "level_21_koi_3_3",
+        "color": "lily",
+        "quantity": 35
+      },
+      {
+        "id": "level_21_koi_3_4",
+        "color": "koi",
+        "quantity": 19
+      },
+      {
+        "id": "level_21_koi_3_5",
+        "color": "lily",
+        "quantity": 9
+      }
+    ]
+  ]
+}

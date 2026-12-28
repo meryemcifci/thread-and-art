@@ -1,0 +1,220 @@
+{
+  "id": "level_17_irises_garden",
+  "level_number": 17,
+  "collection_id": "col_vangogh",
+  "title": "İris Bahçesi",
+  "subtitle": "Van Gogh & Doğa · Bölüm 5",
+  "difficulty": "Çok Zor",
+  "level_type": "designed",
+  "artwork_id": "level_17_irises_garden",
+  "coin_reward": 50,
+  "gallery_reward": {
+    "id": "gallery_irises_garden",
+    "title": "İris Bahçesi Halısı",
+    "description": "Mor süsenler ve tek beyaz irisle bahçe tablosu."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "E": "soil",
+    "G": "leaf",
+    "V": "violet",
+    "W": "white",
+    "Y": "gold"
+  },
+  "colors": {
+    "soil": {
+      "name": "Toprak",
+      "hex": "#A45A3D",
+      "highlight_hex": "#CC8264",
+      "shadow_hex": "#703821"
+    },
+    "leaf": {
+      "name": "Yaprak Yeşil",
+      "hex": "#3A8E59",
+      "highlight_hex": "#67BD86",
+      "shadow_hex": "#215E38"
+    },
+    "violet": {
+      "name": "İris Moru",
+      "hex": "#5B4FCF",
+      "highlight_hex": "#8D82F2",
+      "shadow_hex": "#362C96"
+    },
+    "white": {
+      "name": "Beyaz İris",
+      "hex": "#FBF8F1",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D6CFC0"
+    },
+    "gold": {
+      "name": "Sarı",
+      "hex": "#F7C948",
+      "highlight_hex": "#FFE28A",
+      "shadow_hex": "#C4961C"
+    }
+  },
+  "tapestry_rows": [
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEVEEEEEEEEEEEEEEE",
+    "EEEEEEEWEEEEEEEEEEEEEEEVVVEEEEEEEEEEEEEE",
+    "EEEEEEWWWEEEEEEEEEEEEEVVVVVEEEEEEEEEEEEE",
+    "EEEEEWWWWWEEEEEVEEEEEVVVVVVVEEEEEEEEEEEE",
+    "EEEEEWWWWWGEEEVVVEEEGVVVYVVVEEGEEEEGEEEE",
+    "EEEEGWWWWWGGEVVVVVEGVVVYYYVVVGGGVEGGGEEG",
+    "EEEEWWWWWWWEVVVVVVVGGVVVYVVVEGGVVVGGEEEG",
+    "EEEWWWWYWWWWVVVYVVVGGVVVVVVVEGVVVVVGEEEG",
+    "EEEWWWYYYWWWVVYYYVVVGEEVVVEEEVVVVVVVEEEG",
+    "EEEWWWWYWWWWVVVYVVVGGEEEGGEEEVVVYVVVEEEG",
+    "EEEEWWWWWWWEVVVVVVVGGEEEGGEEVVVYYYVVVEEG",
+    "EEEEGWWWWWGEEEVVVEEGGEEEGGEEEVVVYVVVEEEG",
+    "EEEEGGEEEGGEEEGGEEEGVEEEGGEEEVVVVVVVEEEG",
+    "GGGGGGGGGGGGGGGGGGGVVVGGGGGGGGGVVVGGGGGG",
+    "GGGGGGGGGGGVGGGGGGVVVVVGGGGGGVGGGGGGGGGG",
+    "GGGGGGGGGGVVVGGGGVVVVVVVGGGGVVVGGGGGGGGG",
+    "GGGGGGGGGVVVVVGGGVVVYVVVGGGVVVVVGGGGGGGG",
+    "GGGGGGGGVVVVVVVGVVVYYYVVVGVVVVVVVGGGGGGG",
+    "GGGGGGGGVVVYVVVGGVVVYVVVGGVVVYVVVGGGGGGG",
+    "GGGGGGGVVVYYYVVVGVVVVVVVGVVVYYYVVVGGGGGG",
+    "GGGGGGGGVVVYVVVGGGGVVVGGGGVVVYVVVGGGGGGG",
+    "GGGGGGGGVVVVVVVGGGGGGGGGGGVVVVVVVGGGGGGG",
+    "GGGGGGGGGGVVVGGGGGGGGGGGGGGGVVVGGGGGGGGG",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+    "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_17_iri_0_0",
+        "color": "soil",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_0_1",
+        "color": "leaf",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_0_2",
+        "color": "soil",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_0_3",
+        "color": "soil",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_0_4",
+        "color": "soil",
+        "quantity": 59
+      },
+      {
+        "id": "level_17_iri_0_5",
+        "color": "leaf",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "level_17_iri_1_0",
+        "color": "soil",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_1_1",
+        "color": "leaf",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_1_2",
+        "color": "violet",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_1_3",
+        "color": "leaf",
+        "quantity": 51
+      },
+      {
+        "id": "level_17_iri_1_4",
+        "color": "gold",
+        "quantity": 6
+      }
+    ],
+    [
+      {
+        "id": "level_17_iri_2_0",
+        "color": "leaf",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_2_1",
+        "color": "violet",
+        "quantity": 96
+      },
+      {
+        "id": "level_17_iri_2_2",
+        "color": "gold",
+        "quantity": 29
+      },
+      {
+        "id": "level_17_iri_2_3",
+        "color": "soil",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_2_4",
+        "color": "soil",
+        "quantity": 61
+      }
+    ],
+    [
+      {
+        "id": "level_17_iri_3_0",
+        "color": "leaf",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_3_1",
+        "color": "leaf",
+        "quantity": 107
+      },
+      {
+        "id": "level_17_iri_3_2",
+        "color": "violet",
+        "quantity": 49
+      },
+      {
+        "id": "level_17_iri_3_3",
+        "color": "white",
+        "quantity": 60
+      },
+      {
+        "id": "level_17_iri_3_4",
+        "color": "violet",
+        "quantity": 11
+      }
+    ]
+  ]
+}

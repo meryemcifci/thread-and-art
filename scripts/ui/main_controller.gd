@@ -7,6 +7,8 @@ extends Control
 ## -> SettingsModal (Gear icon) & Fireworks "Harika!" Victory Screen.
 
 const UNRAVEL_TICK_INTERVAL := 0.085
+const QuestCatalogScript = preload("res://scripts/core/quest_catalog.gd")
+const QuestToastBannerScript = preload("res://scripts/ui/quest_toast_banner.gd")
 
 @onready var safe_area_margin: MarginContainer = $SafeAreaMargin
 @onready var hearts_bar: HeartsBar = %HeartsBar
@@ -29,9 +31,11 @@ var splash_screen: SplashScreen
 var home_screen: HomeScreen
 var settings_modal: SettingsModal
 var tutorial_overlays: TutorialOverlays
+var quest_toast_banner: Control
 
 var _storage_views: Array[StorageSlotView] = []
 var _spool_buttons: Dictionary = {}
+var _prev_visible_spools: Dictionary = {}
 var _feedback_timer: float = 0.0
 var _unravel_timer: float = 0.0
 var _in_home: bool = false
@@ -92,15 +96,25 @@ func _mount_craft_gameplay_chrome() -> void:
 	storage_slots_row.add_theme_constant_override("separation", 10)
 	old_storage.queue_free()
 
-	# Upgrade YarnTraySection to padded woven StitchedFabricBoard
+	# Upgrade YarnTraySection to fixed-height padded woven StitchedFabricBoard
+	# so the Artwork stage stays large & prominent and never jumps as spools deplete!
 	var yarn_vbox := yarn_balls_grid.get_parent()
 	var old_yarn_panel := yarn_vbox.get_parent()
 	var yarn_idx := old_yarn_panel.get_index()
 	var fabric_board := CraftUI.StitchedFabricBoard.new()
+	fabric_board.custom_minimum_size = Vector2(0, 462)
+	fabric_board.size_flags_vertical = Control.SIZE_SHRINK_END
+	fabric_board.clip_contents = true
 	root_vbox.add_child(fabric_board)
 	root_vbox.move_child(fabric_board, yarn_idx)
 	yarn_vbox.reparent(fabric_board)
+	yarn_balls_grid.add_theme_constant_override("h_separation", 8)
+	yarn_balls_grid.add_theme_constant_override("v_separation", 8)
 	old_yarn_panel.queue_free()
+
+	# Keep knitted artwork big and front-and-center!
+	artwork_renderer.custom_minimum_size = Vector2(0, 560)
+	artwork_renderer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 
 
 func _mount_dynamic_overlays() -> void:
@@ -124,6 +138,9 @@ func _mount_dynamic_overlays() -> void:
 	settings_modal.settings_changed.connect(_on_settings_changed)
 	settings_modal.home_confirmed.connect(_on_settings_home_confirmed)
 	settings_modal.retry_confirmed.connect(_on_settings_retry_confirmed)
+
+	quest_toast_banner = QuestToastBannerScript.new()
+	add_child(quest_toast_banner)
 
 	splash_screen = SplashScreen.new()
 	add_child(splash_screen)
@@ -233,9 +250,7 @@ func _on_level_loaded(level_data: Dictionary) -> void:
 	if _wood_tray != null:
 		_wood_tray.set_key_count(_level_keys)
 
-	var lvl_num := int(level_data.get("level_number", 1))
-	var diff := String(level_data.get("difficulty", "Orta"))
-	var pill_text := Loc.t("tutorial_short") if lvl_num == 0 else ("%s (%s)" % [Loc.t("level_n") % lvl_num, diff])
+	var pill_text := _build_level_pill_text(level_data)
 	level_pill_bar.set_level_info(
 		pill_text,
 		game_manager.puzzle_solver.get_progress_ratio(),
@@ -244,6 +259,8 @@ func _on_level_loaded(level_data: Dictionary) -> void:
 	)
 	_refresh_coins_hud()
 	booster_dock.refresh_language()
+	booster_dock.refresh_state(game_manager.save_manager)
+	_prev_visible_spools.clear()
 
 	artwork_renderer.configure(
 		level_data.get("colors", {}),
@@ -340,6 +357,16 @@ func _refresh_coins_hud() -> void:
 	coins_label.text = "  🪙 %d  " % c
 	if _coin_badge != null:
 		_coin_badge.set_coins(c)
+	if booster_dock != null:
+		booster_dock.refresh_state(game_manager.save_manager)
+
+
+func _check_quest_notifications() -> void:
+	if quest_toast_banner == null or game_manager == null:
+		return
+	for q in QuestCatalogScript.pop_newly_completed_quests(game_manager.save_manager):
+		quest_toast_banner.enqueue_quest(q)
+		audio_manager.play_sfx("star_pop")
 
 
 func _rebuild_spool_board(columns: Array) -> void:
@@ -349,27 +376,41 @@ func _rebuild_spool_board(columns: Array) -> void:
 
 	var col_count := maxi(1, columns.size())
 	yarn_balls_grid.columns = col_count
-	var max_rows := 0
-	for col in columns:
-		max_rows = maxi(max_rows, col.size())
+	# Always render 3 fixed visible rows so the board NEVER shrinks!
+	# As front spools are picked, deeper spools emerge smoothly from the bottom row.
+	const VISIBLE_ROWS := 3
+	var had_prev := not _prev_visible_spools.is_empty()
+	var next_visible: Dictionary = {}
 
 	var exposed_colors := game_manager.puzzle_solver.get_exposed_colors()
-	for r in range(max_rows):
+	for r in range(VISIBLE_ROWS):
 		for c in range(col_count):
 			var col_arr: Array = columns[c]
 			if r < col_arr.size():
 				var sp: Dictionary = col_arr[r]
+				var sp_id := String(sp.get("id", ""))
 				var btn := YarnBallButton.new()
 				yarn_balls_grid.add_child(btn)
 				var cid := String(sp.get("color", ""))
 				btn.setup_spool(sp, game_manager.yarn_manager.get_color_info(cid), exposed_colors.has(cid))
 				btn.spool_tapped.connect(_on_spool_tapped)
-				_spool_buttons[String(sp.get("id", ""))] = btn
+				_spool_buttons[sp_id] = btn
+				next_visible[sp_id] = r
+				# Smooth bottom-up emergence animation when a new spool enters from below!
+				if had_prev and not _prev_visible_spools.has(sp_id):
+					btn.modulate.a = 0.0
+					btn.scale = Vector2(0.80, 0.80)
+					btn.pivot_offset = Vector2(90, 71)
+					var tw := btn.create_tween().set_parallel(true).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+					tw.tween_property(btn, "modulate:a", 1.0, 0.24)
+					tw.tween_property(btn, "scale", Vector2.ONE, 0.28)
 			else:
 				var spacer := Control.new()
-				spacer.custom_minimum_size = Vector2(180, 142)
+				spacer.custom_minimum_size = Vector2(168, 134)
 				spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 				yarn_balls_grid.add_child(spacer)
+
+	_prev_visible_spools = next_visible
 
 
 func _update_tutorial_hand() -> void:
@@ -405,6 +446,9 @@ func _on_spool_tapped(spool_id: String) -> void:
 	if bool(res.get("valid", false)):
 		audio_manager.play_sfx("click")
 		audio_manager.vibrate(18)
+		if int(game_manager.current_rules.get("move_limit", 0)) > 0:
+			level_pill_bar.level_text = _build_level_pill_text(game_manager.current_level_data)
+			level_pill_bar.queue_redraw()
 	else:
 		audio_manager.play_sfx("error")
 		audio_manager.vibrate(45)
@@ -441,11 +485,17 @@ func _on_tapestry_pulled(slot_index: int, color_id: String, cells: Array, progre
 func _on_spools_merged(_slot_index: int, _color_id: String, _total_remaining: int) -> void:
 	audio_manager.play_sfx("merge")
 	audio_manager.vibrate(35)
+	_check_quest_notifications()
 
 
-func _on_spool_completed(_slot_index: int, _color_id: String) -> void:
+func _on_spool_completed(slot_index: int, color_id: String) -> void:
 	audio_manager.play_sfx("star_pop")
 	audio_manager.vibrate(25)
+	if slot_index >= 0 and slot_index < _storage_views.size():
+		yarn_ribbon_layer.spawn_confetti_burst(
+			_storage_views[slot_index].get_spool_top_global_pos(),
+			game_manager.yarn_manager.get_color_info(color_id)
+		)
 
 
 func _on_spools_changed(columns: Array) -> void:
@@ -512,10 +562,22 @@ func _on_settings_changed(sound: bool, music: bool, vibration: bool, language: S
 	_refresh_localized_ui()
 
 
+func _build_level_pill_text(level_data: Dictionary) -> String:
+	var lvl_num := int(level_data.get("level_number", 1))
+	var diff := String(level_data.get("difficulty", "Orta"))
+	if lvl_num == 0:
+		return Loc.t("tutorial_short")
+	if game_manager.level_manager.is_special_challenge(level_data):
+		var move_limit := int(game_manager.current_rules.get("move_limit", 0))
+		if move_limit > 0:
+			var left := maxi(0, move_limit - game_manager.moves_taken)
+			return "★ %s · %d" % [String(level_data.get("title", Loc.t("challenge_short"))), left]
+		return "★ %s" % String(level_data.get("title", Loc.t("challenge_short")))
+	return "%s (%s)" % [Loc.t("level_n") % lvl_num, diff]
+
+
 func _refresh_localized_ui() -> void:
-	var lvl_num := int(game_manager.current_level_data.get("level_number", 1))
-	var diff := String(game_manager.current_level_data.get("difficulty", "Orta"))
-	var pill_text := Loc.t("tutorial_short") if lvl_num == 0 else ("%s (%s)" % [Loc.t("level_n") % lvl_num, diff])
+	var pill_text := _build_level_pill_text(game_manager.current_level_data)
 	level_pill_bar.set_level_info(
 		pill_text,
 		game_manager.puzzle_solver.get_progress_ratio(),
@@ -567,6 +629,7 @@ func _on_level_won(stars: int, gallery_reward: Dictionary, level_data: Dictionar
 	)
 	var coin_reward := int(level_data.get("coin_reward", 25))
 	_refresh_coins_hud()
+	_check_quest_notifications()
 	level_complete_screen.show_complete(
 		stars,
 		gallery_reward,

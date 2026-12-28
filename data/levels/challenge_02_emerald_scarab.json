@@ -1,0 +1,212 @@
+{
+  "id": "challenge_02_emerald_scarab",
+  "level_number": 102,
+  "collection_id": "special_challenges",
+  "title": "Zümrüt Böceği",
+  "subtitle": "Özel Zorluk · 24 Hamle Limiti",
+  "difficulty": "Özel · 24 Hamle",
+  "level_type": "special_challenge",
+  "artwork_id": "challenge_02_emerald_scarab",
+  "coin_reward": 65,
+  "gallery_reward": {
+    "id": "gallery_emerald_scarab",
+    "title": "Zümrüt Böceği Halısı",
+    "description": "Hamle limitli meydan okumadan kazanılan antik zümrüt."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 24,
+    "special_mechanics": [
+      "move_limit"
+    ]
+  },
+  "color_codes": {
+    "S": "sand",
+    "E": "emerald",
+    "T": "turquoise",
+    "Y": "gold",
+    "R": "ruby"
+  },
+  "colors": {
+    "sand": {
+      "name": "Kum Taşı",
+      "hex": "#E9D5A1",
+      "highlight_hex": "#FAF0D2",
+      "shadow_hex": "#BFA76E"
+    },
+    "emerald": {
+      "name": "Zümrüt",
+      "hex": "#1B8A5A",
+      "highlight_hex": "#46BA86",
+      "shadow_hex": "#0E5737"
+    },
+    "turquoise": {
+      "name": "Turkuaz",
+      "hex": "#2EC4B6",
+      "highlight_hex": "#72E8DD",
+      "shadow_hex": "#19857B"
+    },
+    "gold": {
+      "name": "Firavun Altın",
+      "hex": "#F4B400",
+      "highlight_hex": "#FFD65C",
+      "shadow_hex": "#B88400"
+    },
+    "ruby": {
+      "name": "Güneş Kızıl",
+      "hex": "#D62828",
+      "highlight_hex": "#F56262",
+      "shadow_hex": "#911414"
+    }
+  },
+  "tapestry_rows": [
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSRRRRSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSRRRRRRSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSRRRRRRRRSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSRRRRRRRRSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSRRRRRRRRRRSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSRRRRRRRRSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSRRRRRRRRSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSRRRRRRSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSRRRRSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSEEEESSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSEEEEEEEESSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSEEEYYEEESSSSSSSSSSSSSSSS",
+    "SSTTTTTTTTTTTTYYYYYYYYYYYYTTTTTTTTTTTTSS",
+    "SSSSTTTTTTTTTTYYYYYYYYYYYYTTTTTTTTTTSSSS",
+    "SSSSSTTTTTTTTTYYYYYYYYYYYYTTTTTTTTTSSSSS",
+    "SSSSSSTTTTTTTTEEEEEYYEEEEETTTTTTTTSSSSSS",
+    "SSSSYYYYYYYYYYEEEEEYYEEEEEYYYYYYYYYYSSSS",
+    "SSSSYYYYYYYYYYEEEEEYYEEEEEYYYYYYYYYYSSSS",
+    "SSSSYYYYYYYYYEEEEEEYYEEEEEEYYYYYYYYYSSSS",
+    "SSSSSSSSSSTTTTEEEEEYYEEEEETTTTSSSSSSSSSS",
+    "SSSSSSSSSSSTTTEEEEEYYEEEEETTTSSSSSSSSSSS",
+    "SSSSSSSSSSSSTTEEEEEYYEEEEETTSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSTEEEEEYYEEEEETSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSEEEEEYYEEEEESSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSEEEEYYEEEESSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSEEEYYEEESSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSEEEYYEEESSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSEYYESSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "challenge_02_0_0",
+        "color": "gold",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_0_1",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_0_2",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_0_3",
+        "color": "turquoise",
+        "quantity": 22
+      },
+      {
+        "id": "challenge_02_0_4",
+        "color": "sand",
+        "quantity": 50
+      }
+    ],
+    [
+      {
+        "id": "challenge_02_1_0",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_1_1",
+        "color": "gold",
+        "quantity": 89
+      },
+      {
+        "id": "challenge_02_1_2",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_1_3",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_1_4",
+        "color": "ruby",
+        "quantity": 62
+      }
+    ],
+    [
+      {
+        "id": "challenge_02_2_0",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_2_1",
+        "color": "turquoise",
+        "quantity": 76
+      },
+      {
+        "id": "challenge_02_2_2",
+        "color": "emerald",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_2_3",
+        "color": "sand",
+        "quantity": 56
+      },
+      {
+        "id": "challenge_02_2_4",
+        "color": "gold",
+        "quantity": 20
+      }
+    ],
+    [
+      {
+        "id": "challenge_02_3_0",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_3_1",
+        "color": "sand",
+        "quantity": 115
+      },
+      {
+        "id": "challenge_02_3_2",
+        "color": "gold",
+        "quantity": 58
+      },
+      {
+        "id": "challenge_02_3_3",
+        "color": "emerald",
+        "quantity": 17
+      }
+    ]
+  ]
+}

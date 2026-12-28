@@ -41,6 +41,10 @@ func get_collections() -> Array:
 	return manifest.get("collections", []).duplicate(true)
 
 
+func get_special_challenges() -> Array:
+	return manifest.get("special_challenges", []).duplicate(true)
+
+
 func load_tutorial_level() -> Dictionary:
 	var tut: Dictionary = manifest.get("tutorial_level", {})
 	current_level_index = -1
@@ -62,6 +66,11 @@ func load_level_by_id(level_id: String) -> Dictionary:
 	for i in range(levels.size()):
 		if String(levels[i].get("id", "")) == level_id:
 			return load_level_by_index(i)
+	var challenges: Array = manifest.get("special_challenges", [])
+	for ch in challenges:
+		if String(ch.get("id", "")) == level_id:
+			current_level_index = -2
+			return load_level_from_path(String(ch.get("path", "")))
 	var tut: Dictionary = manifest.get("tutorial_level", {})
 	if String(tut.get("id", "")) == level_id:
 		return load_tutorial_level()
@@ -84,6 +93,8 @@ func load_level_from_path(path: String) -> Dictionary:
 
 
 func has_next_level() -> bool:
+	if current_level_index < -1:
+		return false
 	return current_level_index + 1 < get_designed_level_count()
 
 

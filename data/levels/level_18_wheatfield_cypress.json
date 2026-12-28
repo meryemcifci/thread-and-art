@@ -1,0 +1,220 @@
+{
+  "id": "level_18_wheatfield_cypress",
+  "level_number": 18,
+  "collection_id": "col_vangogh",
+  "title": "Selvili Buğday Tarlası",
+  "subtitle": "Van Gogh & Doğa · Bölüm 6",
+  "difficulty": "Çok Zor",
+  "level_type": "designed",
+  "artwork_id": "level_18_wheatfield_cypress",
+  "coin_reward": 55,
+  "gallery_reward": {
+    "id": "gallery_wheatfield_cypress",
+    "title": "Selvili Tarla Halısı",
+    "description": "Rüzgarlı bulutlar, altın başaklar ve görkemli selvi."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "S": "sky",
+    "W": "cloud",
+    "I": "hill",
+    "Y": "wheat",
+    "C": "cypress"
+  },
+  "colors": {
+    "sky": {
+      "name": "Gökyüzü",
+      "hex": "#4B9CD3",
+      "highlight_hex": "#84C4F0",
+      "shadow_hex": "#2B6C99"
+    },
+    "cloud": {
+      "name": "Bulut Beyaz",
+      "hex": "#F6F4E8",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D1CEBC"
+    },
+    "hill": {
+      "name": "Uzak Tepe",
+      "hex": "#3D5A80",
+      "highlight_hex": "#6989B0",
+      "shadow_hex": "#243854"
+    },
+    "wheat": {
+      "name": "Buğday Altın",
+      "hex": "#E9B949",
+      "highlight_hex": "#FAD97F",
+      "shadow_hex": "#B88922"
+    },
+    "cypress": {
+      "name": "Selvi Yeşil",
+      "hex": "#1E4D36",
+      "highlight_hex": "#3B7A5B",
+      "shadow_hex": "#0E2B1D"
+    }
+  },
+  "tapestry_rows": [
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSCSSSSSSS",
+    "SSSSSSWWWWWWWWWSSSSSSSSSSSSSSSSSCSSSSSSS",
+    "SSSWWWWWWWWWWWWWWWSSSSSSSSSSSSSSCSSSSSSS",
+    "SSWWWWWWWWWWWWWWWWWSSSSSSSSSSSSSCSSSSSSS",
+    "SWWWWWWWWWWWWWWWWWWWSSSSSSSSSSSSCSSSSSSS",
+    "SSWWWWWWWWWWWWWWWWWWWWWWWWWWWWSSCSSSSSSS",
+    "SSSWWWWWWWWWWWWWWWWWWWWWWWWWWWWWCSSSSSSS",
+    "SSSSSSWWWWWWWWWWWWWWWWWWWWWWWWWWCWSSSSSS",
+    "SSSSSSSSSSSSSSWWWWWWWWWWWWWWWWWCCCWSSSSS",
+    "SSSSSSSSSSSSSSSWWWWWWWWWWWWWWWWCCCSSSSSS",
+    "SSWWWWWWWWWSSSSSWWWWWWWWWWWWWWWCCCSSSSSS",
+    "WWWWWWWWWWWWWSSSSSSWWWWWWWWWWWSCCCSSSSSS",
+    "WWWWWWWWWWWWWWSSSSSSSSSSSSSSSSCCCCCSSSSS",
+    "WWWWWWWWWWWWWSSSSSSSSSSSSSSSSCCCCCCCSSSS",
+    "SSWWWWWWWWWSSSSSSSSSSSSSSSSSSCCCCCCCSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSCCCCCCCSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSIIIICCCCCCCCCSSS",
+    "SSSSSSSSSSSSSSSSSSSSSIIIIIIICCCCCCCCCIIS",
+    "IISSSSSSSSSSSSSSSSSIIIIIIIIICCCCCCCCCIII",
+    "IIIIISSSSSSSSSSSIIIIIIIIIIIICCCCCCCCCIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIICCCCCCCCCIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIICCCCCCCCCIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIICCCCCCCCCIII",
+    "YYYYYYCYYYYYYYYYYYYYYYYYYYYYCCCCCCCCCYYY",
+    "YYYCCCCCCCYYYYYYYYYYYYYYYYYYCCCCCCCCCYYY",
+    "WYCCCCCCCCCYWYYYWYYYWYYYWYYYCCCCCCCCCYYY",
+    "YYCCCCCCCCCYYYYYYYYYYYYYYYYYCCCCCCCCCYYY",
+    "YYCCCCCCCCCYYYYYYYYYYYYYYYYYYCCCCCCCYYYY",
+    "YWYCCCCCCCYYYWYYYWYYYWYYYWYYYCCCCCCCYWYY",
+    "YYYYYYCYYYYYYYYYYYYYYYYYYYYYYCCCCCCCYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYCCCCCCCYYYY",
+    "WYYYWYYYWYYYWYYYWYYYWYYYWYYYWCCCCCCCWYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYCCCCCCCCCYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YWYYYWYYYWYYYWYYYWYYYWYYYWYYYWYYYWYYYWYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_18_whe_0_0",
+        "color": "wheat",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_0_1",
+        "color": "wheat",
+        "quantity": 68
+      },
+      {
+        "id": "level_18_whe_0_2",
+        "color": "cypress",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_0_3",
+        "color": "hill",
+        "quantity": 33
+      },
+      {
+        "id": "level_18_whe_0_4",
+        "color": "cypress",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_0_5",
+        "color": "cloud",
+        "quantity": 3
+      }
+    ],
+    [
+      {
+        "id": "level_18_whe_1_0",
+        "color": "wheat",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_1_1",
+        "color": "hill",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_1_2",
+        "color": "cloud",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_1_3",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_1_4",
+        "color": "cloud",
+        "quantity": 20
+      }
+    ],
+    [
+      {
+        "id": "level_18_whe_2_0",
+        "color": "cloud",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_2_1",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_2_2",
+        "color": "sky",
+        "quantity": 71
+      },
+      {
+        "id": "level_18_whe_2_3",
+        "color": "cloud",
+        "quantity": 55
+      },
+      {
+        "id": "level_18_whe_2_4",
+        "color": "sky",
+        "quantity": 30
+      }
+    ],
+    [
+      {
+        "id": "level_18_whe_3_0",
+        "color": "wheat",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_3_1",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_3_2",
+        "color": "wheat",
+        "quantity": 18
+      },
+      {
+        "id": "level_18_whe_3_3",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_18_whe_3_4",
+        "color": "cypress",
+        "quantity": 18
+      }
+    ]
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": "level_12_harlequin_mask",
+  "level_number": 10,
+  "collection_id": "col_picasso",
+  "title": "Soytarı Maskesi",
+  "subtitle": "Picasso & Kübizm · Bölüm 4",
+  "difficulty": "Zor",
+  "level_type": "designed",
+  "artwork_id": "level_12_harlequin_mask",
+  "coin_reward": 40,
+  "gallery_reward": {
+    "id": "gallery_harlequin_mask",
+    "title": "Soytarı Maskesi Halısı",
+    "description": "Baklava desenli kübist tiyatro maskesi."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "R": "crimson",
+    "Y": "gold",
+    "B": "cobalt",
+    "C": "cream",
+    "D": "ink"
+  },
+  "colors": {
+    "crimson": {
+      "name": "Kızıl",
+      "hex": "#D62828",
+      "highlight_hex": "#F25C5C",
+      "shadow_hex": "#941414"
+    },
+    "gold": {
+      "name": "Altın",
+      "hex": "#F7B801",
+      "highlight_hex": "#FFD65C",
+      "shadow_hex": "#BA8700"
+    },
+    "cobalt": {
+      "name": "Kobalt",
+      "hex": "#1D4ED8",
+      "highlight_hex": "#5783FA",
+      "shadow_hex": "#102E85"
+    },
+    "cream": {
+      "name": "Fildişi",
+      "hex": "#FFF4E0",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#D9C5A3"
+    },
+    "ink": {
+      "name": "Mürekkep",
+      "hex": "#1F242D",
+      "highlight_hex": "#464F61",
+      "shadow_hex": "#0E1117"
+    }
+  },
+  "tapestry_rows": [
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "YRRRRRRRRYYRRRRRRRRYYRRRRRRRRYYRRRRRRRRY",
+    "YYRRDRRRYYYYRRRRRRYYYYRRRRRRYYYYRRRRDRYY",
+    "YYYRRDDYYYYYYRRRRYYYYYYRRRRYYYYYYRDDRYYY",
+    "YYYYRDDDDDYYYYRRYYYYYYYYRRYYYYYDDDDDYYYY",
+    "YYYYYYDDDDDDDYYYYYYYYYYYYYYYDDDDDDDYYYYY",
+    "YYYYRRDDDDDDDDDDYYYYDYYYRDDDDDDDDDDRYYYY",
+    "YYYRRRDDDDDDDDDDDDDCDBDDDDDDDDDDDDDRRYYY",
+    "YYRRRRRDDDDDDDDDDCCCDBBBDDDDDDDDDDRRRRYY",
+    "YRRRRRRDDDDDDDDCCCCCDBBBBBDDDDDDDDRRRRRY",
+    "RRRRRRRRDDDDDCCCCCCCDBBBBBBBDDDDDRRRRRRR",
+    "YRRRRRRRDDDCCCCCCCCCDBBBBBBBBBDDDRRRRRRY",
+    "YYRRRRRRDYYCCCCCCCCCDBBBBBBBBBYYDRRRRRYY",
+    "YYYRRRRYYYCCCCCCCCCCDBBBBBBBBBBYYRRRRYYY",
+    "YYYYRRYYYYCCCCCCCCCCDBBYYYYYYYBYYYRRYYYY",
+    "YYYYYYYYYCCCCDDDCCCCDBBYYDDDYYBBYYYYYYYY",
+    "YYYYRRYYYCCDDDYDDDCCRBBYYDDDYYBBYYRRYYYY",
+    "YYYRRRRYYCCDDYYYDDCCRBBYYDDDYYBBYRRRRYYY",
+    "YYRRRRRRYCCDDDYDDDCRRBBYYYYYYYBBRRRRRRYY",
+    "YRRRRRRRRCCCCDDDCCCRRBBYYYYYYYBBRRRRRRRY",
+    "RRRRRRRRCCCCCCCCCCRRRBBBBBBBBBBBBRRRRRRR",
+    "YRRRRRRRRCCCCCCCCRRRRBBBBBBBBBBBRRRRRRRY",
+    "YYRRRRRRYCCCCCCCCRRRRBBBBBBBBBBBRRRRRRYY",
+    "YYYRRRRYYCCCCCCCRRRRRBBBBBBBBBBBYRRRRYYY",
+    "YYYYRRYYYCCCCCCRRRRRRBBBBBBBBBBBYYRRYYYY",
+    "YYYYYYYYYCCCCCCCCCCCDBBBBBBBBBBBYYYYYYYY",
+    "YYYYRRYYYYCCCCCCCCCCDBBBBBBBBBBYYYRRYYYY",
+    "YYYRRRRYYYCCCCCRRRRRRRRRRRBBBBBYYRRRRYYY",
+    "YYRRRRRRYYYCCCCDDDDDDDDDDDBBBBYYRRRRRRYY",
+    "YRRRRRRRRYYCCCCRRRRRRRRRRRBBBBYRRRRRRRRY",
+    "RRRRRRRRRRRRCCCCCCCCDBBBBBBBBRRRRRRRRRRR",
+    "YRRRRRRRRYYRRCCCCCCCDBBBBBBBRYYRRRRRRRRY",
+    "YYRRRRRRYYYYRRCCCCCCDBBBBBBRYYYYRRRRRRYY",
+    "YYYRRRRYYYYYYRRRCCCCDBBBBRRYYYYYYRRRRYYY",
+    "YYYYRRYYYYYYYYRRYYYYDYYYRRYYYYYYYYRRYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "YYYYRRYYYYYYYYRRYYYYYYYYRRYYYYYYYYRRYYYY",
+    "YYYRRRRYYYYYYRRRRYYYYYYRRRRYYYYYYRRRRYYY",
+    "YYRRRRRRYYYYRRRRRRYYYYRRRRRRYYYYRRRRRRYY",
+    "YRRRRRRRRYYRRRRRRRRYYRRRRRRRRYYRRRRRRRRY"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_12_har_0_0",
+        "color": "crimson",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_0_1",
+        "color": "gold",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_0_2",
+        "color": "gold",
+        "quantity": 76
+      },
+      {
+        "id": "level_12_har_0_3",
+        "color": "crimson",
+        "quantity": 62
+      },
+      {
+        "id": "level_12_har_0_4",
+        "color": "cobalt",
+        "quantity": 85
+      },
+      {
+        "id": "level_12_har_0_5",
+        "color": "ink",
+        "quantity": 9
+      },
+      {
+        "id": "level_12_har_0_6",
+        "color": "gold",
+        "quantity": 1
+      }
+    ],
+    [
+      {
+        "id": "level_12_har_1_0",
+        "color": "gold",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_1_1",
+        "color": "crimson",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_1_2",
+        "color": "ink",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_1_3",
+        "color": "cream",
+        "quantity": 63
+      },
+      {
+        "id": "level_12_har_1_4",
+        "color": "ink",
+        "quantity": 29
+      },
+      {
+        "id": "level_12_har_1_5",
+        "color": "gold",
+        "quantity": 9
+      },
+      {
+        "id": "level_12_har_1_6",
+        "color": "crimson",
+        "quantity": 5
+      }
+    ],
+    [
+      {
+        "id": "level_12_har_2_0",
+        "color": "gold",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_2_1",
+        "color": "cream",
+        "quantity": 94
+      },
+      {
+        "id": "level_12_har_2_2",
+        "color": "cobalt",
+        "quantity": 92
+      },
+      {
+        "id": "level_12_har_2_3",
+        "color": "ink",
+        "quantity": 44
+      },
+      {
+        "id": "level_12_har_2_4",
+        "color": "crimson",
+        "quantity": 20
+      },
+      {
+        "id": "level_12_har_2_5",
+        "color": "crimson",
+        "quantity": 17
+      }
+    ],
+    [
+      {
+        "id": "level_12_har_3_0",
+        "color": "crimson",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_3_1",
+        "color": "crimson",
+        "quantity": 107
+      },
+      {
+        "id": "level_12_har_3_2",
+        "color": "gold",
+        "quantity": 50
+      },
+      {
+        "id": "level_12_har_3_3",
+        "color": "gold",
+        "quantity": 62
+      },
+      {
+        "id": "level_12_har_3_4",
+        "color": "cream",
+        "quantity": 21
+      },
+      {
+        "id": "level_12_har_3_5",
+        "color": "cobalt",
+        "quantity": 5
+      }
+    ]
+  ]
+}

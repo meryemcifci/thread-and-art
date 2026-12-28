@@ -1,0 +1,230 @@
+{
+  "id": "level_07_sleepy_owl",
+  "level_number": 3,
+  "collection_id": "col_cozy_paws",
+  "title": "Uykucu Baykuş",
+  "subtitle": "Sıcacık Patiler · Bölüm 3",
+  "difficulty": "Orta",
+  "level_type": "designed",
+  "artwork_id": "level_07_sleepy_owl",
+  "coin_reward": 30,
+  "gallery_reward": {
+    "id": "gallery_sleepy_owl",
+    "title": "Gece Baykuşu Halısı",
+    "description": "Ay ışığında dalda uyuklayan sevimli örgü baykuş."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "N": "navy",
+    "B": "brown",
+    "C": "cream",
+    "O": "orange",
+    "Y": "gold"
+  },
+  "colors": {
+    "navy": {
+      "name": "Gece Mavisi",
+      "hex": "#26466D",
+      "highlight_hex": "#4A73A3",
+      "shadow_hex": "#162B45"
+    },
+    "brown": {
+      "name": "Fındık Kahve",
+      "hex": "#8D5524",
+      "highlight_hex": "#B87B46",
+      "shadow_hex": "#5C3412"
+    },
+    "cream": {
+      "name": "Krem",
+      "hex": "#FFF1D0",
+      "highlight_hex": "#FFFBF0",
+      "shadow_hex": "#D9BE89"
+    },
+    "orange": {
+      "name": "Turuncu",
+      "hex": "#F28C28",
+      "highlight_hex": "#FFB76B",
+      "shadow_hex": "#B8610F"
+    },
+    "gold": {
+      "name": "Ay Sarısı",
+      "hex": "#FFD166",
+      "highlight_hex": "#FFE7A3",
+      "shadow_hex": "#CCA035"
+    }
+  },
+  "tapestry_rows": [
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYYNNNNNN",
+    "NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNYYNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNYYNNNNNNNN",
+    "NNNNNNNYNNNNNNNNNNNNNNNNNNNNNYYYNNNNNNNN",
+    "NNNNNNNNNNNNBNNNNNNNNNNNNNNNBYYYNNNNNNNN",
+    "NNNNNNNNNNNNBNNNNNNNNNNNNNNNBYYYYNNNNNNN",
+    "NNNNNNNNNNNNOBNNNNNNNNNNNNNBONYYYYNNNNNN",
+    "NNNNNNNNNNNBOBBNNNNNNNNNNNBBOBNYYYYYNNNN",
+    "NNNNNNNNNNNBOOBNNNNNNNNNNNBOOBNNYYYNNNNN",
+    "NNNNNNNNNNBBOOBBNNNNBNNNNBBOOBBNNNNNNNNN",
+    "NNNNNNNNNNBOOCCCCCBBBBBCCCCCOOBNNNNNNNNN",
+    "NNNNNYNNNBNNCCCCCCCBBBCCCCCCCNNBNNNNNNNN",
+    "NNNNNNNNNNNCCCCCCCCCBCCCCCCCCCNNNNNNNNNN",
+    "NNNNNNNNNNNCCCCCCCCCBCCCCCCCCCNNNNNNNNNN",
+    "NNNNNNNNNNNCNNNNNNCCBCCNNNNNNCNNNNNNNNNN",
+    "NNNNNNNNNOBCCCNNCCCCBCCCCNNCCCBONNNNNNNN",
+    "NNNNNNNNOOOCCCCCCCYYYYYCCCCCCCOOONNNNNNN",
+    "NNNNNNNOOOOOCCCCCCCYYYCCCCCCCOOOOONNNNNN",
+    "NNNNNNOOOOOOOCCCCCBYYYBCCCCCOOOOOOONNNNN",
+    "NNNNNNOOOOOOOBBBBCCCYCCCBBBBOOOOOOONNNNN",
+    "NNNNNNOOOOOOOBBCCCCCYCCCCCBBOOOOOOONNNNN",
+    "NNNNNNOOOOOOOBCCCCCCCCCCCCCBOOOOOOONNNNN",
+    "NNNNNNOOOOOOOBCCCCCCCCCCCCCBOOOOOOONNNNN",
+    "NNNNNOOOOOOOOCCCBCBCCCBCBCCCOOOOOOOONNNN",
+    "NNNNNNOOOOOOOCCCCBCCCCCBCCCCOOOOOOONNNNN",
+    "NNNNNNOOOOOOOCCCCCCCCCCCCCCCOOOOOOONNNNN",
+    "NNNNNNOOOOOOOCCCCCCBCBCCCCCCOOOOOOONNNNN",
+    "NNNNNNOOOOOOOCCCCCCCBCCCCCCCOOOOOOONNNNN",
+    "NNNNNNOOOOOOOBCBCBCCCCCBCBCBOOOOOOONNNNN",
+    "NNNNNNNOOOOOBBCCBCCCCCCCBCCBBOOOOONNNNNN",
+    "NNNNNNNNOOONNBBCCCCCCCCCCCBBNNOOONNNNNNN",
+    "NNOOOOOOOOOOOOYYYYCCCCCYYYYOOOOOOOOOOONN",
+    "BBOOOOOOOOOOOOYYYYBBCBBYYYYOOOOOOOOOOOBB",
+    "BBBBBBBBBBBBBBYYYYBBBBBYYYYBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_07_sle_0_0",
+        "color": "navy",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_0_1",
+        "color": "navy",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_0_2",
+        "color": "gold",
+        "quantity": 42
+      },
+      {
+        "id": "level_07_sle_0_3",
+        "color": "navy",
+        "quantity": 48
+      },
+      {
+        "id": "level_07_sle_0_4",
+        "color": "gold",
+        "quantity": 27
+      },
+      {
+        "id": "level_07_sle_0_5",
+        "color": "navy",
+        "quantity": 53
+      }
+    ],
+    [
+      {
+        "id": "level_07_sle_1_0",
+        "color": "brown",
+        "quantity": 98
+      },
+      {
+        "id": "level_07_sle_1_1",
+        "color": "orange",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_1_2",
+        "color": "cream",
+        "quantity": 69
+      },
+      {
+        "id": "level_07_sle_1_3",
+        "color": "cream",
+        "quantity": 55
+      },
+      {
+        "id": "level_07_sle_1_4",
+        "color": "cream",
+        "quantity": 32
+      },
+      {
+        "id": "level_07_sle_1_5",
+        "color": "orange",
+        "quantity": 10
+      }
+    ],
+    [
+      {
+        "id": "level_07_sle_2_0",
+        "color": "navy",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_2_1",
+        "color": "navy",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_2_2",
+        "color": "brown",
+        "quantity": 41
+      },
+      {
+        "id": "level_07_sle_2_3",
+        "color": "orange",
+        "quantity": 28
+      },
+      {
+        "id": "level_07_sle_2_4",
+        "color": "brown",
+        "quantity": 23
+      },
+      {
+        "id": "level_07_sle_2_5",
+        "color": "brown",
+        "quantity": 4
+      }
+    ],
+    [
+      {
+        "id": "level_07_sle_3_0",
+        "color": "orange",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_3_1",
+        "color": "navy",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_3_2",
+        "color": "cream",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_3_3",
+        "color": "navy",
+        "quantity": 107
+      },
+      {
+        "id": "level_07_sle_3_4",
+        "color": "navy",
+        "quantity": 107
+      }
+    ]
+  ]
+}

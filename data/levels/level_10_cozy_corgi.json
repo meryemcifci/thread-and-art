@@ -1,0 +1,240 @@
+{
+  "id": "level_10_cozy_corgi",
+  "level_number": 6,
+  "collection_id": "col_cozy_paws",
+  "title": "Neşeli Corgi",
+  "subtitle": "Sıcacık Patiler · Bölüm 6",
+  "difficulty": "Orta-Zor",
+  "level_type": "designed",
+  "artwork_id": "level_10_cozy_corgi",
+  "coin_reward": 35,
+  "gallery_reward": {
+    "id": "gallery_cozy_corgi",
+    "title": "Neşeli Corgi Halısı",
+    "description": "Kırmızı tasmalı gülümseyen örgü corgi."
+  },
+  "rules": {
+    "batch_size": 16,
+    "max_lives": 3,
+    "storage_slots": 3,
+    "strict_color_mode": false,
+    "move_limit": 0,
+    "special_mechanics": []
+  },
+  "color_codes": {
+    "S": "sky",
+    "G": "ginger",
+    "C": "cream",
+    "R": "crimson",
+    "D": "dark"
+  },
+  "colors": {
+    "sky": {
+      "name": "Gök Mavisi",
+      "hex": "#5AA9E6",
+      "highlight_hex": "#94CCF5",
+      "shadow_hex": "#3176B0"
+    },
+    "ginger": {
+      "name": "Altın Sarı",
+      "hex": "#E69F3E",
+      "highlight_hex": "#FFC978",
+      "shadow_hex": "#AD6D1B"
+    },
+    "cream": {
+      "name": "Krem",
+      "hex": "#FFF6E5",
+      "highlight_hex": "#FFFFFF",
+      "shadow_hex": "#DFC9A4"
+    },
+    "crimson": {
+      "name": "Kırmızı",
+      "hex": "#E63946",
+      "highlight_hex": "#FF7580",
+      "shadow_hex": "#A81D28"
+    },
+    "dark": {
+      "name": "Koyu Kahve",
+      "hex": "#3D2618",
+      "highlight_hex": "#694732",
+      "shadow_hex": "#1F120A"
+    }
+  },
+  "tapestry_rows": [
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSGSSSSSSSSSSSSSSSSSSSSSGSSSSSSSS",
+    "SSSSSSSSSGGSSSSSSSSSSSSSSSSSSSGGSSSSSSSS",
+    "SSSSSSSSSGGGSSSSSSSSSSSSSSSSSGGGSSSSSSSS",
+    "SSSSSSSSSGCGGSSSSSSSSSSSSSSSGGCGSSSSSSSS",
+    "SSSSSSSSSGCCGGSSSSSSSSSSSSSGGCCGSSSSSSSS",
+    "SSSSSSSSSGCCCGGSSSSSSSSSSSGGCCCGSSSSSSSS",
+    "SSSSSSSSGGCCCCGGSGCCCCCGSGGCCCCGGSSSSSSS",
+    "SSSSSSSSGGCCCCGGGGCCCCCGGGGCCCCGGSSSSSSS",
+    "SSSSSSSSGGCCCGGGGGCCCCCGGGGGCCCGGSSSSSSS",
+    "SSSSSSSSGGCCGGGGGGCCCCCGGGGGGCCGGSSSSSSS",
+    "SSSSSSSSGCGGGGGGGGCCCCCGGGGGGGGCGSSSSSSS",
+    "SSSSSSSSGGGGGGGGGGCCCCCGGGGGGGGGGSSSSSSS",
+    "SSSSSSSGSSGGGDDDGGCCCCCGGDDDGGGSSGSSSSSS",
+    "SSSSSSSSSSGGGDDDGCCCCCCCGDDDGGGSSSSSSSSS",
+    "SSSSSSSSSGGGGDDDCCCCCCCCCDDDGGGGSSSSSSSS",
+    "SSSSSSSSSSGGGGCCCCDDDDDCCCCGGGGSSSSSSSSS",
+    "SSSSSSSSSSGGGCCCCCDDDDDCCCCCGGGSSSSSSSSS",
+    "SSSSSSSSSSGGGCCCCCDDDDDCCCCCGGGSSSSSSSSS",
+    "SSSSSSSSSSSGGCCCCCCCRCCCCCCCGGSSSSSSSSSS",
+    "SSSSSSSSSSSSGGCCCCCRRRCCCCCGGSSSSSSSSSSS",
+    "SSSSSSSSSSSSSGGCCCRRRRRCCCGGSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSGGGCCRRRCCGGGSSSSSSSSSSSSS",
+    "SSSSSSSSSSSRRRRRRRRRRRRRRRRRRRSSSSSSSSSS",
+    "SSSSSSSSSSSRRRRRRRRGGGRRRRRRRRSSSSSSSSSS",
+    "SSSSSSSSSSSRRRRGGGGGCGGGGGRRRRSSSSSSSSSS",
+    "SSSSSSSSSSSSSGGGGCCCCCCCGGGGSSSSSSSSSSSS",
+    "SSSSSSSSSSSGGGGGCCCCCCCCCGGGGGSSSSSSSSSS",
+    "SSSSSSSSSSSGGGGCCCCCCCCCCCGGGGSSSSSSSSSS",
+    "SSSSSSSSSSGGGGCCCCCCCCCCCCCGGGGSSSSSSSSS",
+    "SSSSSSSSSSGGGGCCCCCCCCCCCCCGGGGSSSSSSSSS",
+    "SSSSSSSSSGGGGGCCCCCCCCCCCCCGGGGGSSSSSSSS",
+    "SSSSSSSSSSGGGGCCCCCCCCCCCCCGGGGSSSSSSSSS",
+    "SSSSSSSSSSGGCCCCCCCCCCCCCCCCCGGSSSSSSSSS",
+    "SSSSSSSSSSSCCCCCCCCCCCCCCCCCCCSSSSSSSSSS",
+    "SSSSSSSSSSCCCCCCCCCCCCCCCCCCCCCSSSSSSSSS",
+    "SSSSSSSSSSSCCCCCGCCCCCCCGCCCCCSSSSSSSSSS",
+    "SSSSSSSSSSSSCCCGGGGGCGGGGGCCCSSSSSSSSSSS"
+  ],
+  "spool_columns": [
+    [
+      {
+        "id": "level_10_coz_0_0",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_0_1",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_0_2",
+        "color": "sky",
+        "quantity": 102
+      },
+      {
+        "id": "level_10_coz_0_3",
+        "color": "cream",
+        "quantity": 85
+      },
+      {
+        "id": "level_10_coz_0_4",
+        "color": "sky",
+        "quantity": 61
+      },
+      {
+        "id": "level_10_coz_0_5",
+        "color": "cream",
+        "quantity": 26
+      },
+      {
+        "id": "level_10_coz_0_6",
+        "color": "sky",
+        "quantity": 18
+      }
+    ],
+    [
+      {
+        "id": "level_10_coz_1_0",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_1_1",
+        "color": "ginger",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_1_2",
+        "color": "cream",
+        "quantity": 70
+      },
+      {
+        "id": "level_10_coz_1_3",
+        "color": "sky",
+        "quantity": 64
+      },
+      {
+        "id": "level_10_coz_1_4",
+        "color": "cream",
+        "quantity": 26
+      },
+      {
+        "id": "level_10_coz_1_5",
+        "color": "sky",
+        "quantity": 14
+      }
+    ],
+    [
+      {
+        "id": "level_10_coz_2_0",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_2_1",
+        "color": "cream",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_2_2",
+        "color": "ginger",
+        "quantity": 76
+      },
+      {
+        "id": "level_10_coz_2_3",
+        "color": "dark",
+        "quantity": 27
+      },
+      {
+        "id": "level_10_coz_2_4",
+        "color": "ginger",
+        "quantity": 22
+      },
+      {
+        "id": "level_10_coz_2_5",
+        "color": "crimson",
+        "quantity": 2
+      }
+    ],
+    [
+      {
+        "id": "level_10_coz_3_0",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_3_1",
+        "color": "sky",
+        "quantity": 107
+      },
+      {
+        "id": "level_10_coz_3_2",
+        "color": "crimson",
+        "quantity": 53
+      },
+      {
+        "id": "level_10_coz_3_3",
+        "color": "ginger",
+        "quantity": 70
+      },
+      {
+        "id": "level_10_coz_3_4",
+        "color": "sky",
+        "quantity": 22
+      },
+      {
+        "id": "level_10_coz_3_5",
+        "color": "dark",
+        "quantity": 6
+      }
+    ]
+  ]
+}
